@@ -13,17 +13,17 @@
 * Talk to us and each other via our #internship Slack channel 
 * Show up at the Kickoff and onboarding meeting.
 
-What we can do better
-Sent this FAQ sooner
-Sent acceptance letters earlier
-Send the prework for developers: Javascript part of FreeCodeCamp.org
-Send invites to the Communities of Practice 
-Communicated better and more often with Brentwood School
-Provided Bios of Hack for LA members that interns would meet during the AMA
+### What we can do better
+* Sent this FAQ sooner
+* Sent acceptance letters earlier
+* Send the prework for developers: Javascript part of FreeCodeCamp.org
+* Send invites to the Communities of Practice 
+* Communicated better and more often with Brentwood School
+* Provided Bios of Hack for LA members that interns would meet during the AMA
 
-What we will do to prepare for next year
-Have interns give feedback at the end of this year to be able to show to next year’s prospective interns
-Develop calendar for running internship program
-Publish internship details (including this faq) on a dedicated internship page
-Add items to this list suggested by this year’s interns
-Prepare the outreach materials for next year by evaluating what to reuse
+### What we will do to prepare for next year?
+* Have interns give feedback at the end of this year to be able to show to next year’s prospective interns
+* Develop calendar for running internship program
+* Publish internship details (including this faq) on a dedicated internship page
+* Add items to this list suggested by this year’s interns
+* Prepare the outreach materials for next year by evaluating what to reuse
