@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the internship team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
@@ -10,8 +10,8 @@ Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up 
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki) if you haven't already read it.  
-1. Join the [INSERT PROJECT NAME HERE](https://hackforla.slack.com/archives/[INSERT-PROJECT-SLACK-ID]) Slack channel and introduce yourself.
-1. Slack our PM [INSERT PM NAME HERE](https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
+1. Join the internship (https://hackforla.slack.com/archives/#internship) Slack channel and introduce yourself.
+1. Slack our PM Ben Zytko (https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
 1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
 1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Glossary).
