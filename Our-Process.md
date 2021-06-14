@@ -5,18 +5,18 @@
 * Analized availability for interns from Doodle
 * Conducted Onboarding at a time that fit the most amount of candidates
 * Provided [deck](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gd0de62c6b7_1_0) shown during onboarding
-* Invited interns at onboarding into our slack (self invite)
+* Invited interns at onboarding into our slack ([self invite](https://hackforla.org/slack))
 * Wrote and sent acceptance letters
 
 ### What will the next step in the application process be?
 
-* Talk to us and each other via our #internship Slack channel 
+* Talk to us and each other via our [#internship Slack channel](https://hackforla.slack.com/archives/C01VAUPU788)
 * Show up at the Kickoff and onboarding meeting.
 
 ### What we can do better
 * Sent this FAQ sooner
 * Sent acceptance letters earlier
-* Send the prework for developers: Javascript part of FreeCodeCamp.org
+* Send the prework for developers: [Javascript part of FreeCodeCamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
 * Send invites to the Communities of Practice 
 * Communicated better and more often with Brentwood School
 * Provided Bios of Hack for LA members that interns would meet during the AMA
