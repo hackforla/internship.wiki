@@ -11,11 +11,8 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 1. Read [Introduction to the Project](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki) if you haven't already read it.  
 1. Join the [internship](https://app.slack.com/client/T04502KQX/C01VAUPU788) Slack channel and introduce yourself.
-1. Slack our PM Ben Zytko (https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
-1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
-1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
-1. Review the [Glossary](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at [INSERT MEETING TIMES].  You can find the link pinned in our slack channel.
+1. Slack our PM [Ben Zytko](https://hackforla.slack.com/team/https://app.slack.com/client/T04502KQX/D01U6FUM4CX) with your Gmail address.
+1. Attend our weekly meetings on Tuesdays at 1pm.  You can find the link pinned in our slack channel.
 
 
 ***
