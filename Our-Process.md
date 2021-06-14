@@ -1,1 +1,29 @@
-_This page has links and details such as links to a spreadsheet with our research, etc. and what order we did things in.  But less narrative and mostly links_
+## What we’ve done already
+* Responded to Brentwood’s call for internships (to be included opportunities sent to students).
+* Reviewed CVs of Applicants
+* Emailed welcome letter requesting doodle filling out
+* Analized availability for interns from Doodle
+* Conducted Onboarding at a time that fit the most amount of candidates
+* Provided [deck](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gd0de62c6b7_1_0) shown during onboarding
+* Invited interns at onboarding into our slack (self invite)
+* Wrote and sent acceptance letters
+
+### What will the next step in the application process be?
+
+* Talk to us and each other via our #internship Slack channel 
+* Show up at the Kickoff and onboarding meeting.
+
+What we can do better
+Sent this FAQ sooner
+Sent acceptance letters earlier
+Send the prework for developers: Javascript part of FreeCodeCamp.org
+Send invites to the Communities of Practice 
+Communicated better and more often with Brentwood School
+Provided Bios of Hack for LA members that interns would meet during the AMA
+
+What we will do to prepare for next year
+Have interns give feedback at the end of this year to be able to show to next year’s prospective interns
+Develop calendar for running internship program
+Publish internship details (including this faq) on a dedicated internship page
+Add items to this list suggested by this year’s interns
+Prepare the outreach materials for next year by evaluating what to reuse
