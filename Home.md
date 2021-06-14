@@ -2,30 +2,18 @@
 
 # Welcome to the Internship Wiki!
 
-## Project Definition
-
-This project integrates high school and college inters for a summer!
-
 ## Introduction To The Project
 
-### What is [REPLACE WITH YOUR WIKI NAME]?
-
-[ADD SHORT DESCRIPTION]
+This project lets high school and college students work at HackforLA.org for a summer!
 
 ### Why do it? 
-[ADD SHORT WHY]
- 
-### Hasn't it been done already?
-It has not been done extensively.
-  
 
-### So how is this different?
-[ADD SHORT ...]
+Learn how to work on an active development or UI/UX team and make your CV more competitive!
 
 ## Guiding Objectives
 
 ### What are our guiding objectives?
-[ADD SHORT ...]
+Fail fast, learn lots, and enjoy the experience!
 
 
 ## Project One Sheet
