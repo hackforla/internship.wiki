@@ -1,10 +1,10 @@
 **_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
 
-# Welcome to the [REPLACE WITH YOUR WIKI NAME] Wiki!
+# Welcome to the Internship Wiki!
 
 ## Project Definition
 
-[ADD DEFINITION]
+This project integrates high school and college inters for a summer!
 
 ## Introduction To The Project
 
@@ -16,7 +16,7 @@
 [ADD SHORT WHY]
  
 ### Hasn't it been done already?
-[ADD SHORT ...]
+It has not been done extensively.
   
 
 ### So how is this different?
