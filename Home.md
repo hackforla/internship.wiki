@@ -18,4 +18,4 @@ Fail fast, learn lots, and enjoy the experience!
 
 ## Project One Sheet
 
-You can access our [project one sheet here]().
+You can access our ~~[project one sheet here]()~~. (Not ready yet, we are working on it)
