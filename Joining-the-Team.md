@@ -11,7 +11,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 1. Read the [Introduction to the Project](https://github.com/hackforla/internship/wiki) if you haven't already read it.  
 1. Join the [internship](https://app.slack.com/client/T04502KQX/C01VAUPU788) Slack channel and introduce yourself.
-1. Slack our PM [Ben Zytko](https://hackforla.slack.com/team/https://app.slack.com/client/T04502KQX/D01U6FUM4CX) with your Gmail address.
+1. Slack our PM [Ben Zytko](https://hackforla.slack.com/team/U01UJ6WFZM3) with your Gmail address.
 1. Attend our weekly meetings on Tuesdays at 1pm.  You can find the link pinned in our slack channel.
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
