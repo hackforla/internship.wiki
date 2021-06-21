@@ -1,13 +1,14 @@
 ## What we’ve done already
 * Responded to Brentwood’s call for internships (to be included opportunities sent to students).
   * [Text used](https://github.com/hackforla/internship/wiki/Interns-Wanted)
-* Reviewed CVs of Applicants
-* Emailed [welcome letter](https://docs.google.com/document/d/1VrLu-pylDtPTw81hyMGY5pjbEUMhtqpMMmMrm8GRp_w/edit) requesting doodle filling out
-* Analyzed availability for interns from Doodle
-* Conducted Onboarding at a time that fit the most amount of candidates
-* Provided [deck](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gd0de62c6b7_1_0) shown during onboarding
-* Invited interns at onboarding into our slack ([self invite](https://hackforla.org/slack))
-* Wrote and sent acceptance letters
+* Reviewed CVs of Applicants (15)
+* Emailed [welcome letter](https://docs.google.com/document/d/1VrLu-pylDtPTw81hyMGY5pjbEUMhtqpMMmMrm8GRp_w/edit) requesting Doodle filling out (04/06)
+* Analyzed availability for interns from Doodle (10 respondents)
+* Conducted zoom AMA (04/16 - 9 rsvped, 8 Attended)
+* Provided [deck](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gd0de62c6b7_1_0) that was referenced (parts shown) during our AMA
+* Had prospective interns at AMA add themselves into our slack ([self invite](https://hackforla.org/slack)) where they could communicate with us at any time and get a timely response from the team
+* Polled all the interns for their specific summer availability (05/06 - received 9 responses, 2 indicated they were no longer interested)
+* Wrote and sent acceptance letters which included a link to the FAQ that we made from the AMA (06/13)
 
 ### What will the next step in the application process be?
 
