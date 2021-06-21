@@ -1,5 +1,6 @@
 ## What we’ve done already
 * Responded to Brentwood’s call for internships (to be included opportunities sent to students).
+  * [Text used](https://github.com/hackforla/internship/wiki/Interns-Wanted)
 * Reviewed CVs of Applicants
 * Emailed welcome letter requesting doodle filling out
 * Analized availability for interns from Doodle
