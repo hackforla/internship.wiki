@@ -3,7 +3,7 @@
   * [Text used](https://github.com/hackforla/internship/wiki/Interns-Wanted)
 * Reviewed CVs of Applicants
 * Emailed [welcome letter](https://docs.google.com/document/d/1VrLu-pylDtPTw81hyMGY5pjbEUMhtqpMMmMrm8GRp_w/edit) requesting doodle filling out
-* Analized availability for interns from Doodle
+* Analyzed availability for interns from Doodle
 * Conducted Onboarding at a time that fit the most amount of candidates
 * Provided [deck](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gd0de62c6b7_1_0) shown during onboarding
 * Invited interns at onboarding into our slack ([self invite](https://hackforla.org/slack))
