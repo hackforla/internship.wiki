@@ -29,3 +29,6 @@
 * Publish internship details (including this faq) on a dedicated internship page
 * Add items to this list suggested by this year’s interns
 * Prepare the outreach materials for next year by evaluating what to reuse
+
+### How we are conducting the internship
+- [Meetings](https://github.com/hackforla/internship/wiki/Meetings)
