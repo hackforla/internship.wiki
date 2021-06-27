@@ -4,3 +4,4 @@
 | ------------- | -------------               |
 | Bonnie Wolfe  | Executive Director          |
 | Bennett Zytko | Special Projects Coordinator|
+| Sakari Salminiitty| Developer |
