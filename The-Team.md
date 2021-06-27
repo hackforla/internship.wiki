@@ -2,8 +2,8 @@
 
 | Name          | Role         |
 | ------------- | -------------|
-| Bonnie Wolfe  | Executive Director|
-| Bennett Zytko | Special Projects Coordinator|
+| Bonnie Wolfe  | Agile coach/Executive Director|
+| Bennett Zytko | Project Coordinator|
 | Mateo Godoy|Developer|
 | Sakari Salminiitty|Developer|
 | Michelle Shirzadnia|Developer|
