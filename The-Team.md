@@ -11,7 +11,7 @@
 | Ben Swerdlow | AMA Perspective |
 
 
-##Interns summer 2021 (inaugural class)
+## Interns summer 2021 (inaugural class)
 | Name          | Role         |
 | ------------- | -------------|
 | Sakari Salminiitty| Front end Developer |
