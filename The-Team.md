@@ -6,3 +6,5 @@
 | Bennett Zytko | Project Coordinator |
 | Pete Plass ||
 | Dean Church | CV reviewer |
+| Dean Church | CV reviewer |
+| Dean Church | CV reviewer |
