@@ -2,7 +2,7 @@
 
 | Name          | Role         |
 | ------------- | -------------|
-| Bonnie Wolfe  | Agile coach/Executive Director|
-| Bennett Zytko | Project Coordinator|
-| Pete Plass|Front end Developer|
-| Dean Church|Front end Developer|
+| Bonnie Wolfe  | Program Design/Agile Coach |
+| Bennett Zytko | Project Coordinator |
+| Pete Plass ||
+| Dean Church | CV reviewer |
