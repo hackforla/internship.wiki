@@ -1,0 +1,5 @@
+### Tools we use on this project
+
+- [Gif making app](https://apps.apple.com/app/id1351639930) for adding animated gifs of processes to instructional material.
+- [Color picker chrome ext](http://eye-dropper.kepi.cz/)
+- [Full Page Screenshot Chrome ext](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
