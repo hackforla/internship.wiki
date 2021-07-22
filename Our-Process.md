@@ -1,4 +1,4 @@
-### Our Norms
+## Our Norms
 [Norms](Norms)
 
 ## What we’ve done already
