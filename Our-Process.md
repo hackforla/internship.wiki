@@ -14,6 +14,9 @@
 * Polled all the interns for their specific summer availability (05/06 - received 9 responses, 2 indicated they were no longer interested)
 * Wrote and sent acceptance letters which included a link to the [FAQ](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/edit) that we made from the AMA (06/13)
 * Created an [onboarding deck specific](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_937) to the Internship Program.  This deck assumes the viewer already has knowledge about what Hack for LA is/Does.
+* Onboarded each Intern.  Some of them in join sessions, some of them singly.  During this process we updated the Onboarding deck after each session in order to improve the user experience.
+* Iterated on the Hack for LA [Linkedin Deck](https://docs.google.com/presentation/d/1qEnWq4rPxZm0ZtEsa1T0HoNpjuLxvJU2SlweiLYugwo/edit#slide=id.ge1b9cfd85e_1_138)
+* Delivered Linkedin workshop every Monday at 1:00pm PDT for Interns
 
 ### What will the next step in the application process be?
 
