@@ -11,7 +11,7 @@
 * Conducted zoom AMA (04/16 - 9 rsvped, 8 Attended)
 * Provided [deck](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gd0de62c6b7_1_0) that was referenced (parts shown) during our AMA
 * Had prospective interns at AMA add themselves into our slack ([self invite](https://hackforla.org/slack)) where they could communicate with us at any time and get a timely response from the team
-* Polled all the interns for their specific summer availability (05/06 - received 9 responses, 2 indicated they were no longer interested)
+* [Polled](https://docs.google.com/forms/d/1dLnvtsApjcWHgcvzjNoBAy_5LJSZ8YJpfJNV4NkeFIM/edit) the interns for their specific summer availability (05/06 - received 9 responses, 2 indicated they were no longer interested)
 * Wrote and sent acceptance letters which included a link to the [FAQ](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/edit) that we made from the AMA (06/13)
 * Created an [onboarding deck specific](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_937) to the Internship Program.  This deck assumes the viewer already has knowledge about what Hack for LA is/Does.
 * Onboarded each Intern.  Some of them in join sessions, some of them singly.  During this process we updated the Onboarding deck after each session in order to improve the user experience.
