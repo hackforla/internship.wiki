@@ -16,7 +16,7 @@
 * Created an [onboarding deck specific](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_937) to the Internship Program.  This deck assumes the viewer already has knowledge about what Hack for LA is/Does.
 * Onboarded each Intern.  Some of them in join sessions, some of them singly.  During this process we updated the Onboarding deck after each session in order to improve the user experience.
 * Iterated on the Hack for LA [Linkedin Deck](https://docs.google.com/presentation/d/1qEnWq4rPxZm0ZtEsa1T0HoNpjuLxvJU2SlweiLYugwo/edit#slide=id.ge1b9cfd85e_1_138)
-* Delivered Linkedin workshop every Monday at 1:00pm PDT for Interns
+* Delivered Linkedin workshop every Monday at 1:00pm PDT for Interns.  See [LinkedIn page](https://github.com/hackforla/internship/wiki/Linked-Process) for more details
 * Run Internship standup M-F at 9:00am using this [issue](https://github.com/hackforla/internship/issues/9) to record their progress and have them document their hours and standup attendance 
 
 ### What will the next step in the application process be?
