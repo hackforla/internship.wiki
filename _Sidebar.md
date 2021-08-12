@@ -10,7 +10,8 @@
 [Resources](Resources)
 
 ## Our Process
-[Our Process](Our-Process)
+[Our Process Overview](Our-Process)
+[LinkedIn Process](https://github.com/hackforla/internship/wiki/Linked-Process)
 
 ## Questions?
 [FAQ](FAQ)
