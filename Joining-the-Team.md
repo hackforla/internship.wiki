@@ -9,3 +9,7 @@ Welcome to the internship team! This guide will help get you up to speed on what
 1. Make sure that you can make our meeting times. 
 1. Join the [internship](https://hackforla.slack.com/client/T04502KQX/C01VAUPU788) Slack channel and introduce yourself.
 1. Slack us in the #internship channel with your Gmail address and we will setup an onboarding session for you. 
+
+### Meeting Times
+1. All-team meeting Tuesday / Thursdays: 10 am PDT
+1. UX Meeting Tuesdays / Thursdays: 8 pm PDT
