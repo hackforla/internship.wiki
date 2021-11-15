@@ -10,4 +10,4 @@ Title: IS21 Interns
 
 
 Resources for Making new Research Plans
-- [](https://docs.google.com/document/d/1B1ZQN4DOkNukcVQefCQpT9AfkUVaIDf1QQQVHf_gFQg/copy)
+- [IP: Personas - User Stories and Journeys [Template with examples]](https://docs.google.com/document/d/1B1ZQN4DOkNukcVQefCQpT9AfkUVaIDf1QQQVHf_gFQg/copy)
