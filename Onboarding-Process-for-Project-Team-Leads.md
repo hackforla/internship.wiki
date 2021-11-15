@@ -1,5 +1,3 @@
-some content here
-
 How to add new team members to resources
 * Get their email address
   * Add them to the Google Calendar invite for team members
