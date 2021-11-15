@@ -1,4 +1,5 @@
 # How to add new team members to resources
+**(these are instructions for the PMs.  Please don't click on these links and request access)**
 * Get their email address
   * Add them to the Google Calendar invite for team members
   * Add them to the shared Google Drive
