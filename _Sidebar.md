@@ -13,6 +13,7 @@
 - [The Internship Program Overview](The-Internship-Program-Process-Overview)
 - [LinkedIn](Linked-Process)
 - [Onboarding](Onboarding-Process-for-Project-Team-Leads)
+- [Research](Research-Process)
 
 ## Questions?
 [FAQ](FAQ)
