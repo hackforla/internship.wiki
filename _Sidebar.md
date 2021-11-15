@@ -10,9 +10,9 @@
 [Resources](Resources)
 
 ## Our Process
-- [The Internship Program Process Overview](Our-Process)
-- [LinkedIn Process](https://github.com/hackforla/internship/wiki/Linked-Process)
-- [Onboarding Process] - we need to create this page
+- [The Internship Program Overview](Our-Process)
+- [LinkedIn](https://github.com/hackforla/internship/wiki/Linked-Process)
+- [Onboarding] - we need to create this page
 
 ## Questions?
 [FAQ](FAQ)
