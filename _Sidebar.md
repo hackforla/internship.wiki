@@ -12,7 +12,7 @@
 ## Our Process
 - [The Internship Program Overview](The-Internship-Program-Process-Overview)
 - [LinkedIn](Linked-Process)
-- [Onboarding](Onboarding Process)
+- [Onboarding](https://github.com/hackforla/internship/wiki/Onboarding Process)
 
 ## Questions?
 [FAQ](FAQ)
