@@ -10,7 +10,7 @@
 [Resources](Resources)
 
 ## Our Process
-- [The Intership Program Process Overview](Our-Process)
+- [The Internship Program Process Overview](Our-Process)
 - [LinkedIn Process](https://github.com/hackforla/internship/wiki/Linked-Process)
 - [Onboarding Process] - we need to create this page
 
