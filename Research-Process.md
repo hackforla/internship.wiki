@@ -4,3 +4,6 @@ Title: IS21 Interns
 - [Interview Synthesis Sheet](https://docs.google.com/spreadsheets/d/1j7DJltYPago3pZy_M-H_H_jBwOrBu6AN2LavTWTy2JU/edit#gid=1530446346)
 - [Research Slide deck](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit)
 - [Personas, User Stories and Journeys issue](https://github.com/hackforla/internship/issues/30) - change this out for the finished doc when done
+
+Research Plan #2
+Title: IS21 Interns
