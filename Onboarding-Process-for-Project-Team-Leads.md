@@ -8,5 +8,10 @@ How to add new team members to resources
 * Once they have filled out the roster, add them to the rest of the resources
   * Add them to the Figma
     * Log into the [Figma](https://www.figma.com/files/team/1022346700206546118/Internship?fuid=775836858007206739) and click the **+ Invite Member** 
-  * Add them to GitHub
+    * Add their email address (from roster)
+  * Add them to the GitHub team]
+    * Maintainers can go to [Internship-write GitHub team](https://github.com/orgs/hackforla/teams/internship-write/members)
+    * Click the **Add a member** button
+    * Paste in their GitHub handle (copy it from roster)
   * Add them to 1Password if appropriate
+    * Ask a member of the admin team
