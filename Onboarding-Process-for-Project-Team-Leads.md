@@ -1,4 +1,4 @@
-How to add new team members to resources
+# How to add new team members to resources
 * Get their email address
   * Add them to the Google Calendar invite for team members
   * Add them to the shared Google Drive
@@ -11,7 +11,8 @@ How to add new team members to resources
     * Maintainers can go to [Internship-write GitHub team](https://github.com/orgs/hackforla/teams/internship-write/members)
     * Click the **Add a member** button
     * Paste in their GitHub handle (copy it from roster)
-* If they are a PM add them to the following additional resources
+
+## If they are a PM add them to the following additional resources
   * Add them to 1Password
     * Ask a member of the admin team
   * Add a filter to the project's email account so that emails are forwarded to them
