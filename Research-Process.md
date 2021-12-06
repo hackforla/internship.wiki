@@ -8,7 +8,7 @@ Title: IS21 Interns
 - [Personas, User Stories and Journeys issue](https://github.com/hackforla/internship/issues/30) - change this out for the finished doc when done
 
 ## Research Plan #2
-Title: IS21 Interns
+Title: Hack for LA volunteers transferrable skills
 
 
 Resources for Making new Research Plans
