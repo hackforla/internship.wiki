@@ -34,7 +34,7 @@
 * Provided Bios of Hack for LA members that interns would meet during the AMA
 
 ### What we will do to prepare for next year?
-* Have interns give feedback at the end of this year to be able to show to next year’s prospective interns
+* Have interns give feedback at the end of this year to be able to show to next year’s prospective interns -  completed
 * Develop calendar for running internship program
 * Publish internship details (including this faq) on a dedicated internship page
 * Add items to this list suggested by this year’s interns
