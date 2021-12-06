@@ -1,6 +1,6 @@
 ## Introduction
 - [About the Project - WIP](Home)
-- [Project Introduction Interns](Project-Introduction-for-Interns)
+- [Project Overview for Interns](Project-Introduction-for-Interns)
 ## Our Team
 [Joining the Team](Joining-the-Team)
 
