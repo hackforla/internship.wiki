@@ -19,3 +19,5 @@
 | Sophia Ling |UI/UX designer and Front end Developer|
 | Mateo Godoy | Front end Developer |
 | Jason Uranta | Front end Developer |
+| Jack Richman | Front end Developer |
+
