@@ -17,5 +17,6 @@ Welcome to the internship team! This guide will help get you up to speed on what
 
 
 ### Meeting Times
-1. All-team meeting Tuesday / Thursdays: 10 am PDT
-1. UX Meeting Tuesdays / Thursdays: 8 pm PDT
+1. All-team meeting Tuesday on Thursdays: 10 am PST
+1. UX Meeting Tuesdays on Thursdays: 8 pm PST
+1. PM/Org Meetings Monday 9:30-11 am PST / Thursday 9:30 am PST 
