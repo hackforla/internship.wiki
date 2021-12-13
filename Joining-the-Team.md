@@ -6,7 +6,7 @@ Welcome to the internship team! This guide will help get you up to speed on what
 
 ### Let's go!
 1. Read the [Introduction to the Project](https://github.com/hackforla/internship/wiki) if you haven't already read it. 
-1. Make sure that you can make our meeting times. 
+1. Make sure that you can make our [meeting times](#meeting-times). 
 1. Join the [internship](https://hackforla.slack.com/client/T04502KQX/C01VAUPU788) Slack channel and introduce yourself.
 1. Slack us in the #internship channel with your Gmail address and we will setup an onboarding session for you which will include:
    1. Adding you to our Shared Google Drive
