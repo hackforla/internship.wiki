@@ -10,9 +10,8 @@
 
  
  
-
-## 2021 Summer Internship HfLA Delivery Team
-
+## 2021 Summer Internship (inaugural class)
+### HfLA Delivery Team
 | Name          | Role         |
 | ------------- | -------------|
 | Bonnie Wolfe  | Program Design/Agile Coach |
@@ -22,8 +21,7 @@
 | Olivia Chiong | AMA Perspective |
 | Ben Swerdlow | AMA Perspective |
 
-
-## Interns summer 2021 (inaugural class)
+### Interns summer 2021 (inaugural class)
 | Name          | Role         |
 | ------------- | -------------|
 | Sakari Salminiitty| Full Stake Developer |
