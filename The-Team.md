@@ -1,9 +1,17 @@
-## The Team
+## Current Team 
+| Bonnie Wolfe  | Program Design/Agile Coach |
+| Priyanka  | Product Manager |
+| Rabia  | Product Manager |
+| Seena  | Product Manager | 
+
+ 
+ 
+
+## 2021 Summer Internship HfLA Delivery Team
 
 | Name          | Role         |
 | ------------- | -------------|
 | Bonnie Wolfe  | Program Design/Agile Coach |
-| Bennett Zytko | Project Coordinator |
 | Pete Plass |AMA Perspective|
 | Dean Church | CV reviewer |
 | Sophia Alice | AMA Perspective |
