@@ -21,7 +21,7 @@
 | Olivia Chiong | AMA Perspective |
 | Ben Swerdlow | AMA Perspective |
 
-### Interns summer 2021 (inaugural class)
+### Interns summer 2021
 | Name          | Role         |
 | ------------- | -------------|
 | Sakari Salminiitty| Full Stake Developer |
