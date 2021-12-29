@@ -43,3 +43,4 @@
 
 ### How we are conducting the internship
 - [Meetings](https://github.com/hackforla/internship/wiki/Meetings)
+  -  Stand up [Agenda](https://github.com/hackforla/internship/issues/9)
