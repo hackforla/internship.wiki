@@ -3,7 +3,6 @@
 | Name          | Role         |
 | ------------- | -------------|
 | Bonnie Wolfe  | Program Design/Agile Coach |
-| Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka  | Product Manager |
 | Rabia  | Product Manager |
 | Seena  | Product Manager | 
