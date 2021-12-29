@@ -23,7 +23,7 @@
 ### Interns summer 2021
 | Name          | Role         |
 | ------------- | -------------|
-| Sakari Salminiitty| Full Stake Developer |
+| Sakari Salminiitty| Full Stack Developer |
 | Bennett Zytko | Project Coordinator (project management) |
 | Sophia Ling |UI/UX designer and Front end Developer|
 | Mateo Godoy | Front end Developer |
