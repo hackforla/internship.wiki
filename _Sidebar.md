@@ -12,7 +12,7 @@
     - [LinkedIn Workshops](Linked-Process)
     - [Research Conducted](Research-Process)
 
-### [Tools](Tools)
+## [Tools](Tools)
 
 ## Project Manager Resources 
 - [Onboarding](Onboarding-Process-for-Project-Team-Leads)
