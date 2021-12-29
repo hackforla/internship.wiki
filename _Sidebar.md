@@ -1,6 +1,6 @@
 ## Pick your Path
-- [Joining the Team](Joining-the-Team)
 - [Project Overview for Interns](Project-Introduction-for-Interns)
+- [Project Overview for Volunteers](Joining-the-Team)
 
 ## Our Team
 [The Team](The-Team)
