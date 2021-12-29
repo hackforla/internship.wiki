@@ -32,4 +32,4 @@ Learning to handle varying levels of instruction and supervision from none to tl
 
 ## Project One Sheet
 
-You can access our ~~[project one sheet here]()~~. (Not ready yet, we are working on it)
+[Onboarding Slide](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_638)
