@@ -2,6 +2,7 @@
 [Norms](Norms)
 
 ## What we’ve done already
+* Set up the [#internship Slack channel](https://hackforla.slack.com/archives/C01VAUPU788)
 * Responded to Brentwood’s call for internships (to be included opportunities sent to students).
   * [Text used](https://github.com/hackforla/internship/wiki/Interns-Wanted)
 * Created [spreadsheet](https://docs.google.com/spreadsheets/d/1TYV6SjB85Qygu8D8bqJZELxcumUK3IET2iH2z4j3Fu0/edit) of applicants
@@ -23,7 +24,6 @@
 
 ### What will the next step in the application process be?
 
-* Talk to us and each other via our [#internship Slack channel](https://hackforla.slack.com/archives/C01VAUPU788)
 * Show up at the Kickoff and onboarding meeting.
 
 ### What we can do better
