@@ -11,7 +11,8 @@
     - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
     - [LinkedIn Workshops](Linked-Process)
     - [Research Conducted](Research-Process)
-### Managing the Team 
+
+## Project Manager Resources 
 - [Onboarding](Onboarding-Process-for-Project-Team-Leads)
 
 
