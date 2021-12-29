@@ -1,5 +1,5 @@
 ## Pick your Path
-- [Project Overview for Interns](Project-Introduction-for-Interns)
+### [Project Overview for Interns](Project-Introduction-for-Interns)
 
 - [Project Overview for Volunteers](Volunteer-Overview)
   - [Joining the Team](Joining-the-Team)
