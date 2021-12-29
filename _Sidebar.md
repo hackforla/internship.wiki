@@ -15,8 +15,5 @@
 - [Onboarding](Onboarding-Process-for-Project-Team-Leads)
 - [Research](Research-Process)
 
-## Questions?
-[FAQ](FAQ)
-
 ## Tools
 [Tools](Tools)
