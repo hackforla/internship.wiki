@@ -1,5 +1,6 @@
 ## Pick your Path
 ### [Project Overview for Interns](Project-Introduction-for-Interns)
+  - [Resources for Interns](Resources-for-Interns)
   - [Previous cohorts](Interns-summer-2021)
 ### [Project Overview for Volunteers](Volunteer-Overview)
   - [Joining the Team](Joining-the-Team)
