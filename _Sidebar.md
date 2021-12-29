@@ -7,7 +7,7 @@
   - [Joining the Team](Joining-the-Team)
   - [The Team](The-Team)
   - [Resources for Volunteers](Resources-for-Volunteers)
-  - How we ran the Internship
+  - How we ran the first cohort
     - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
     - [LinkedIn Workshops](Linked-Process)
     - [Research](Research-Process)
