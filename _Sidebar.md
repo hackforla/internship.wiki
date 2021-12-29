@@ -1,9 +1,8 @@
-## Introduction
-- [About the Project - WIP](Home)
+## Pick your Path
+- [Joining the Team](Joining-the-Team)
 - [Project Overview for Interns](Project-Introduction-for-Interns)
-## Our Team
-[Joining the Team](Joining-the-Team)
 
+## Our Team
 [The Team](The-Team)
 
 ## Information
