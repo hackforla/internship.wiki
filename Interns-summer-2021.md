@@ -1,11 +1,11 @@
 ### Interns summer 2021
-| Name          | Role         |
-| ------------- | -------------|
-| Sakari Salminiitty| Full Stack Developer |
-| Bennett Zytko | Project Coordinator (project management) |
-| Sophia Ling |UI/UX designer and Front end Developer|
-| Mateo Godoy | Front end Developer |
-| Jason Uranta | Front end Developer |
-| Jack Richman | Front end Developer |
+| Name          | Role         |   Linkedin URL         |
+| ------------- | -------------| -----------|
+| Sakari Salminiitty| Full Stack Developer | LinkedIn |
+| Bennett Zytko | Project Coordinator (project management) | LinkedIn |
+| Sophia Ling |UI/UX designer and Front end Developer | LinkedIn |
+| Mateo Godoy | Front end Developer | LinkedIn |
+| Jason Uranta | Front end Developer | LinkedIn |
+| Jack Richman | Front end Developer | LinkedIn |
 
 [How the Internship program was delivered](The-2021-Internship-Program-Process-Overview)
