@@ -27,7 +27,7 @@
 
 
 ### What we can do better
-* Sent the FAQ sooner
+* Sent the [FAQ](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview) sooner
 * Sent acceptance letters earlier
 * Send the prework for developers: [Javascript part of FreeCodeCamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
 * Send invites to the Communities of Practice 
