@@ -9,7 +9,7 @@
   - [Resources for Volunteers](Resources-for-Volunteers)
   - How we ran the Internship
     - [The 2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
-    - [LinkedIn](Linked-Process)
+    - [LinkedIn Workshops](Linked-Process)
     - [Research](Research-Process)
 ### Managing the Team 
 - [Onboarding](Onboarding-Process-for-Project-Team-Leads)
