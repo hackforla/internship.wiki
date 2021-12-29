@@ -7,3 +7,5 @@
 | Mateo Godoy | Front end Developer |
 | Jason Uranta | Front end Developer |
 | Jack Richman | Front end Developer |
+
+[How the Internship program was delivered](The-2021-Internship-Program-Process-Overview)
