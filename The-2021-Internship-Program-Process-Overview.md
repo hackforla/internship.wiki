@@ -22,12 +22,8 @@
 * Conducted [exit interviews and research with Interns](Research-Process#research-plan-1)
 
 
-### What will the next step in the application process be?
-
-* Show up at the Kickoff and onboarding meeting.
-
 ### What we can do better
-* Sent this FAQ sooner
+* Sent the FAQ sooner
 * Sent acceptance letters earlier
 * Send the prework for developers: [Javascript part of FreeCodeCamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
 * Send invites to the Communities of Practice 
