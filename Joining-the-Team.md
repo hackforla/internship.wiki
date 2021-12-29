@@ -5,7 +5,6 @@ Welcome to the internship team overview! This guide will help get you up to spee
 ***
 
 ### Let's go!
-1. Read the project one sheet
 1. Make sure that you can make the appropriate [meeting times](#meeting-times). 
 1. Join the [internship](https://hackforla.slack.com/archives/C01VAUPU788) Slack channel and introduce yourself.
 1. Slack us in the #internship channel with your Gmail address and we will setup an onboarding session for you which will include:
