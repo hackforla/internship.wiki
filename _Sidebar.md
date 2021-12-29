@@ -10,7 +10,7 @@
   - How we ran the first cohort
     - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
     - [LinkedIn Workshops](Linked-Process)
-    - [Research](Research-Process)
+    - [Research Conducted](Research-Process)
 ### Managing the Team 
 - [Onboarding](Onboarding-Process-for-Project-Team-Leads)
 
