@@ -5,7 +5,7 @@
 ### [Project Overview for Volunteers](Volunteer-Overview)
   - [Joining the Team](Joining-the-Team)
   - [The Team](The-Team)
-  - [Resources for Volunteers](Resources)
+  - [Resources for Volunteers](Resources-for-Volunteers)
 
 
 ## Our Process
