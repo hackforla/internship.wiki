@@ -1,9 +1,9 @@
 ## Pick your Path
-### [Project Overview for Interns](Project-Introduction-for-Interns)
+### 1 [Project Overview for Interns](Project-Introduction-for-Interns)
   - [Resources for Interns](Resources-for-Interns)
   - [Previous cohorts](Interns-summer-2021)
      - [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/edit) 
-### [Project Overview for Volunteers](Volunteer-Overview)
+### 2 [Project Overview for Volunteers](Volunteer-Overview)
   - [Joining the Team](Joining-the-Team)
   - [The Team](The-Team)
   - [Resources for Volunteers](Resources-for-Volunteers)
