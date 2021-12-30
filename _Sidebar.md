@@ -17,5 +17,4 @@
 
 ## [Tools](Tools)
 
-## Project Manager Resources 
-- [Onboarding](Onboarding-Process-for-Project-Team-Leads)
+## [Project Manager Resources](Onboarding-Process-for-Project-Team-Leads)
