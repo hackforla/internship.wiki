@@ -1,7 +1,5 @@
 ## Resources
 
-More resources to be added as project progresses:
-
 Intern links
 1. [Norms](Norms)
 1. Recommended prework: [JavaScript part of FreeCodeCamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
