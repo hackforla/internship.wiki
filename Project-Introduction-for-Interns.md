@@ -11,7 +11,7 @@ Learn how to work on an active development or UI/UX team and make your CV more c
 ## Guiding Objectives
 
 ### What are our guiding objectives?
-Give a similar experience of what it will be like to work on a professional software development team and organization.
+Give a experience of what it will be like to work on a professional software development team and organization.
 
 ### Experience and Growth Areas
 #### Self managing your work
