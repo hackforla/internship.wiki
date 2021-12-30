@@ -2,7 +2,7 @@
 ### 1 [Project Overview for Interns](Project-Introduction-for-Interns)
   - [Resources for Interns](Resources-for-Interns)
   - [Previous cohorts](Interns-summer-2021)
-     - [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/edit) 
+     - [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview) 
 ### 2 [Project Overview for Volunteers](Volunteer-Overview)
   - [Joining the Team](Joining-the-Team)
   - [The Team](The-Team)
