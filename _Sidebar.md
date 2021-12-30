@@ -1,4 +1,4 @@
-## Pick your Path
+## WIKI Index
 ### 1 [Project Overview for Interns](Project-Introduction-for-Interns)
   - [Resources for Interns](Resources-for-Interns)
   - [Previous cohorts](Interns-summer-2021)
