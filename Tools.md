@@ -5,3 +5,4 @@
 - [Full Page Screenshot Chrome ext](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
 - [Markdown Cheat Sheet](https://www.markdownguide.org/basic-syntax/)
 - [WCAG Accessibility resources](https://github.com/hackforla/internship/wiki/ADA-Guide)
+- [Issue to store images used on the wiki](https://github.com/hackforla/internship/issues/4)
