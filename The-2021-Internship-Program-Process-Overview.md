@@ -1,7 +1,7 @@
 ## Our Norms
 [Norms](Norms)
 
-## What we’ve done already
+## How the Internship was conducted
 * Set up the [#internship Slack channel](https://hackforla.slack.com/archives/C01VAUPU788)
 * Responded to Brentwood’s call for internships (to be included opportunities sent to students).
   * [Text used](https://github.com/hackforla/internship/wiki/Interns-Wanted)
