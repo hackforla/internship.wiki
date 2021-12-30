@@ -12,7 +12,7 @@
 - [Resources for Volunteers](Resources-for-Volunteers)
 - How we ran the first cohort
   - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
-  - [LinkedIn Workshops](Linked-Process)
+  - [LinkedIn Workshops](LinkedIn-Process)
   - [Research Conducted](Research-Process)
 
 
