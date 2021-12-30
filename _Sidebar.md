@@ -8,7 +8,7 @@
      - [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview) 
 
 [[https://user-images.githubusercontent.com/37763229/147728773-d9524f56-28a0-436a-8bc8-16a542134add.png|width=260px|height=2px]]
-### 2 [Project Overview for Volunteers](Volunteer-Overview)
+### [Project Overview for Volunteers](Volunteer-Overview)
 [[https://user-images.githubusercontent.com/37763229/147728773-d9524f56-28a0-436a-8bc8-16a542134add.png|width=260px|height=2px]]
   - [Join](Joining-the-Team) the Team
   - Meet the [Team](The-Team)
