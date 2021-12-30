@@ -4,8 +4,8 @@
   - [Previous cohorts](Interns-summer-2021)
      - [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview) 
 ### 2 [Project Overview for Volunteers](Volunteer-Overview)
-  - [Joining the Team](Joining-the-Team)
-  - [The Team](The-Team)
+  - [Join] the Team(Joining-the-Team)
+  - Meet the [Team](The-Team)
   - [Resources for Volunteers](Resources-for-Volunteers)
   - How we ran the first cohort
     - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
