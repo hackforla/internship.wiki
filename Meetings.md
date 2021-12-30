@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/37763229/147723134-3e360ba4-14ed-47db-8d87-1c13a289d70c.png" alt="Internship Meetings" width="500"/>
+<img src="https://user-images.githubusercontent.com/37763229/147723134-3e360ba4-14ed-47db-8d87-1c13a289d70c.png" alt="Internship Meetings" width="600"/>
 
 ## Internship only meetings
 
