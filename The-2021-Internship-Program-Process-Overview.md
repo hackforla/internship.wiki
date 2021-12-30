@@ -25,6 +25,11 @@
   * Produced Slide Deck - WIP
   * Created Personas - WIP
 
+### Meetings that the Interns attended
+![Zoom Meetings for Interns During Meeting](https://user-images.githubusercontent.com/37763229/147723134-3e360ba4-14ed-47db-8d87-1c13a289d70c.png)
+- [Meetings](https://github.com/hackforla/internship/wiki/Meetings)
+  -  Stand up [Agenda](https://github.com/hackforla/internship/issues/9)
+
 
 ### What we can do better
 * Sent the [FAQ](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview) sooner
@@ -41,6 +46,4 @@
 * Add items to this list suggested by this year’s interns
 * Prepare the outreach materials for next year by evaluating what to reuse
 
-### How we are conducting the internship
-- [Meetings](https://github.com/hackforla/internship/wiki/Meetings)
-  -  Stand up [Agenda](https://github.com/hackforla/internship/issues/9)
+
