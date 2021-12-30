@@ -19,4 +19,4 @@
 
 ## Project One Sheet
 
-[Onboarding Slide](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_638)
+[one sheet](https://docs.google.com/document/d/1vovX2o0qiw4z9BUrH1Wb5RL9AzaveguQ1KMZ27nj11w/preview)
