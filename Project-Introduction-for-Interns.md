@@ -1,5 +1,5 @@
 # Welcome to the Internship Wiki!
-We are not currently accepting interns.  We will update this page when we are.
+_We are not currently accepting interns.  We will update this page when we are._
 
 ## Introduction To The Project
 
