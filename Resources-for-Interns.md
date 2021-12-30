@@ -1,4 +1,4 @@
-## Resources
+## Resources for Interns
 1. [Norms](Norms)
 1. Recommended prework: [JavaScript part of FreeCodeCamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
 1. [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview)
