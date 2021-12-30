@@ -11,9 +11,7 @@
 - 1-on-1 LinkedIn Writing
 
 ## Project Team Meetings
-Interns attend these meetings as part of their participation on the team
-
-### Weekly Meetings
+Interns attend these weekly meetings as part of their participation on the team
 - All Team
 - Product Management
 - Front End Dev
