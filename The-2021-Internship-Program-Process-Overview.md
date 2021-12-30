@@ -26,7 +26,7 @@
   * Created Personas - WIP
 
 ### Meetings that the Interns attended
-![Zoom Meetings for Interns During Meeting](https://user-images.githubusercontent.com/37763229/147723134-3e360ba4-14ed-47db-8d87-1c13a289d70c.png)
+<img src="https://user-images.githubusercontent.com/37763229/147723134-3e360ba4-14ed-47db-8d87-1c13a289d70c.png" alt="" width="200"/>
 - [Meetings](https://github.com/hackforla/internship/wiki/Meetings)
   -  Stand up [Agenda](https://github.com/hackforla/internship/issues/9)
 
