@@ -1,12 +1,12 @@
 ## WIKI Index
 
-### ![Overview for Interns](https://user-images.githubusercontent.com/37763229/147729228-0c80a959-80dc-40ca-bca4-c03c994546f7.png)
+### ![Interns](https://user-images.githubusercontent.com/37763229/147729743-d6be63fa-5b15-41ba-956e-03b8f37df33a.png)
   - [Resources for Interns](Resources-for-Interns)
   - [Previous cohorts](Interns-summer-2021)
      - [Internship AMA Summer 2021](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview) 
 
-### ![Overview for Volunteers](https://user-images.githubusercontent.com/37763229/147729230-62a5cdfb-53de-49f2-898c-ba016785fc1f.png)
-- [Overview](Volunteer-Overvie)
+### ![Volunteers](https://user-images.githubusercontent.com/37763229/147729723-1351ad43-2a3a-4501-9b4b-515218abde2f.png)
+- [Overview](Volunteer-Overview)
 - [Join](Joining-the-Team) the Team
 - Meet the [Team](The-Team)
 - [Resources for Volunteers](Resources-for-Volunteers)
