@@ -12,7 +12,7 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
 ### Expectations
 - Abide by our [Norms](Norms)
 - Contribute the number of hours agreed to (see [Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
-- Comply with the code of conduct
+- Comply with the [Hack for LA code of conduct](https://hackforla.org/conduct)
 
 
 ## Project One Sheet
