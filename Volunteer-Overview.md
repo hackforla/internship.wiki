@@ -10,8 +10,8 @@ The goal of this team is to design and execute an internship project geared towa
 As a volunteer, you too will earn the technical knowledge and people skills required to work in fast-paced open-source projects in the field of software, product development, project management, and UI/UX research. Our hope is that the hands-on experience you acquire by working in this cross-functional team will strengthen your resume and ultimately help you launch a successful career in the tech space. 
 
 ### Expectations
-- Abide by our Norms
-- Contribute the number of hours agreed to
+- Abide by our [Norms](Norms)
+- Contribute the number of hours agreed to (see [Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
 - Comply with the code of conduct
 
 
