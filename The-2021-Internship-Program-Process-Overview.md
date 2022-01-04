@@ -17,7 +17,7 @@
 * Delivered Linkedin workshop every Monday at 1:00pm PDT for Interns.  See [LinkedIn page](https://github.com/hackforla/internship/wiki/Linked-Process) for more details
 * Run Internship standup M-F at 9:00am using this [issue](https://github.com/hackforla/internship/issues/9) to record their progress and have them document their hours and standup attendance in the [Roll Call/Hours/Onboarding status](https://docs.google.com/spreadsheets/d/11KC6P07dr_DEIq5lGZ_vqyakq-rfOEBSTqqduFLiVbs/edit)
 * Conducted weekly 1-on-1 coaching meetings with each Intern.  These meetings covered soft skills during the first half of the internship and then Linkedin writing and profile building in the second half.
-* Executed Steps in the [Research Plan]((https://github.com/hackforla/internship/wiki/Research-Process#research-plan-1))
+* Executed Steps in the [Research Plan](https://github.com/hackforla/internship/wiki/Research-Process#research-plan-1)
   * Conducted exit interviews and research with Interns
   * Synthesized Results
   * Produced Slide Deck - WIP
