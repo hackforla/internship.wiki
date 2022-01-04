@@ -1,6 +1,6 @@
 # Welcome to the Internship Wiki!
 
-## Introduction To The Project
+## Introduction
 
 Welcome to Volunteer Team of the _Hack for LA Internship Project_.
 The goal of this team is to design and execute an internship project geared toward high school and college students to help them develop the hard (technical) and soft skills (workplace collaboration) required to successfully land STEM careers.   
@@ -12,6 +12,7 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
 ### Expectations
 - Abide by our [Norms](Norms)
 - Contribute the number of hours agreed to (see [Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
+  - Attend the weekly meetings for this team (different roles have different meetings)
 - Comply with the [Hack for LA code of conduct](https://hackforla.org/conduct)
 
 
