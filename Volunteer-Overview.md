@@ -16,6 +16,8 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
   - Work on the issue assigned to you
   - Update the issue with your progress
 - Comply with the [Hack for LA code of conduct](https://hackforla.org/conduct)
+- Join only one project team at Hack for LA
+- If you are coming to figure out if you want to be on our team, please let us know you are observing.
 
 
 ## Project One Sheet
