@@ -13,6 +13,8 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
 - Abide by our [Norms](Norms)
 - Contribute the number of hours agreed to (see [Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
   - Attend the weekly meetings for this team (different roles have different meetings see our [meeting times](https://github.com/hackforla/internship/wiki/Joining-the-Team#meeting-times) for details 
+  - Work on the issue assigned to you
+  - update the issue with your progress
 - Comply with the [Hack for LA code of conduct](https://hackforla.org/conduct)
 
 
