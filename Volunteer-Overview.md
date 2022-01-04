@@ -10,15 +10,6 @@ The goal of this team is to design and execute an internship project geared towa
 As a volunteer, you too will earn the technical knowledge and people skills required to work in fast-paced open-source projects in the field of software, product development, project management, and UI/UX research. Our hope is that the hands-on experience you acquire by working in this cross-functional team will strengthen your resume and ultimately help you launch a successful career in the tech space. 
 
 
-## Guiding Objectives
-
-### What are our guiding objectives?
-
-
-
-
-
-
 ## Project One Sheet
 
 [one sheet](https://docs.google.com/document/d/1vovX2o0qiw4z9BUrH1Wb5RL9AzaveguQ1KMZ27nj11w/preview)
