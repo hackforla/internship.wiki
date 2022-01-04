@@ -3,11 +3,17 @@
 | Name          | Role         |
 | ------------- | -------------|
 | Bonnie Wolfe  | Program Design/Agile Coach |
-| Priyanka  | Product Manager |
-| Rabia  | Product Manager |
-| Seena  | Product Manager | 
+| Priyanka Talwar | Product Manager |
+| Rabia Shaikh  | Product Manager |
+| Seena Iype  | Product Manager | 
+| Aditi Paul  | UX Lead | 
+| Snigdha Behara  | UX delivery lead | 
+| Maricel Dizon  | UX Researcher | 
+| Justin Lee  | UX Researcher | 
+| Tin Do  | Business Analyst | 
+| Kelly Choe   | Lead Designer | 
 
- 
+
  
 ## 2021 Summer Internship (inaugural class)
 ### HfLA Delivery Team
