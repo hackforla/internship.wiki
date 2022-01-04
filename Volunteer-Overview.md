@@ -3,7 +3,7 @@
 ## Introduction To The Project
 
 Welcome to Volunteer Team of the _Hack for LA Internship Project_.
-The goal of this team is to design and execute an internship project geared toward high school students to help them develop the technical skills required to successfully land STEM careers.   
+The goal of this team is to design and execute an internship project geared toward high school and college students to help them develop the technical skills required to successfully land STEM careers.   
 
 ### Why do it? 
 
