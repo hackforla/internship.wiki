@@ -3,7 +3,7 @@
 ### ![Interns](https://user-images.githubusercontent.com/37763229/147729743-d6be63fa-5b15-41ba-956e-03b8f37df33a.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 - [Resources for Interns](Resources-for-Interns)
-- [Previous cohorts](Interns-summer-2021)
+- [Previous cohort - 2021](Interns-summer-2021)
 
 ### ![Volunteers](https://user-images.githubusercontent.com/37763229/147729723-1351ad43-2a3a-4501-9b4b-515218abde2f.png)
 - [Overview](Volunteer-Overview)
