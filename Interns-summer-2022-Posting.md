@@ -1,0 +1,51 @@
+# HackforLA.org/Project Manager Internship Posting
+[Insert text here]
+
+**Eligibility:** Current 10th, 11th, 12th, College-age alum
+**Industry:** Tech/Nonprofit
+**Compensation:** Community Service Hours
+**Location:** Virtual
+**Number of Positions Available:** ?
+**Time Frame:** 30 hrs/week for 6 weeks starting ?
+
+#### About Hack for LA:
+Hack for LA is a project of Code for America and its official Los Angeles chapter.
+Hack for LA brings together civic-minded volunteers to build digital products, programs and services with community partners and local government to address issues in the LA region.
+
+#### About the Internship:
+The internship at Hack for LA will provide students with an opportunity to work on real life, open source projects, while collaborating with cross-functional teams. It will provide a platform to utilize their existing skills and learn new, in demand skills as they progress.
+
+As a Hack for LA Project Manager Intern, you will get an opportunity to work directly with our Executive Director, who is a seasoned entrepreneur and a Civic Tech Movement leader. As you shadow her daily routine (attending a wide variety of staff and team meetings), you will touch every functional area of our organization and gain an insight into what running a fast-paced nonprofit looks like.
+
+#### Main Responsibilities:
+* Work on a wide variety of deliverables, across a whole portfolio of civic tech projects
+* Assess and remove blockers to help drive projects forward
+* Utilize Slack/Slackbot for communication
+* Create spreadsheets in Google Sheets
+* Manage GitHub project boards
+* Create Job Aids to improve quality and quantity of team performance
+
+#### Skills Required:
+* Online communication skills
+* Problem solving
+* Innovation
+* Growth mindset
+
+#### What Professional Experience and Knowledge Will Interns Gain from Working at Your Organization?
+* You will gain confidence, competence and deliverables, comparable to having your first professional employed position.  You will:
+* Take initiative, conduct research and know when to ask for guidance
+* Work with team members who have varying levels of availability and priorities
+* Collaborate with people of all ages and skills
+* Create professional documentation and visual assets
+* Get hands-on exposure and manage multiple reporting structures and styles
+* Network outside your department
+* Find mentors
+* Receive coaching and editing help to present education and work experience on your LinkedIn profile (leaving with a fully built out profile)
+ 
+
+
+What you will bring to the Internship
+Innate understanding of:
+Youth Culture and Communication Norms
+Digital Environments
+Fresh Perspectives 
