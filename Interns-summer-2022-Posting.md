@@ -1,12 +1,23 @@
 # HackforLA.org/Project Manager Internship Posting
 [Insert text here]
 
-**Eligibility:** Current 10th, 11th, 12th, College-age alum
-**Industry:** Tech/Nonprofit
-**Compensation:** Community Service Hours
-**Location:** Virtual
-**Number of Positions Available:** ?
-**Time Frame:** 30 hrs/week for 6 weeks starting ?
+#### Eligibility
+Current 10th, 11th, 12th, College-age alum
+
+#### Industry
+Tech/Nonprofit
+
+#### Compensation
+Community Service Hours
+
+#### Location
+Virtual
+
+#### Number of Positions Available
+?
+
+#### Time Frame
+30 hrs/week for 6 weeks starting ?
 
 #### About Hack for LA:
 Hack for LA is a project of Code for America and its official Los Angeles chapter.
