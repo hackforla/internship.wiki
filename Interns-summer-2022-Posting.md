@@ -57,4 +57,4 @@ As a Hack for LA Project Manager Intern, you will get an opportunity to work dir
 Innate understanding of:
 * Youth Culture and Communication Norms
 * Digital Environments
-* Fresh Perspectives 
+ and Fresh Perspectives 
