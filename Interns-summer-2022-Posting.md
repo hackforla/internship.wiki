@@ -54,7 +54,7 @@ As a Hack for LA Project Manager Intern, you will get an opportunity to work dir
 * Receive coaching and editing help to present education and work experience on your LinkedIn profile (leaving with a fully built out profile)
  
 #### What you will bring to the Internship
-* Innate understanding of:
+Innate understanding of:
 * Youth Culture and Communication Norms
 * Digital Environments
 * Fresh Perspectives 
