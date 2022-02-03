@@ -3,7 +3,7 @@
 ## Internship only meetings
 
 ### Daily Meetings
-- Stand up (30 min-1 hour daily 4 days)
+- Stand up (15 min-1 hour daily 4 days)
   - [Stand Up Agenda](https://github.com/hackforla/internship/issues/9)
 
 ### Weekly Meetings
