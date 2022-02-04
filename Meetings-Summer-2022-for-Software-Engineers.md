@@ -4,7 +4,6 @@
 
 ### Daily Meetings
 - Stand up (15 min-1 hour daily 4 days)
-  - [Stand Up Agenda](https://github.com/hackforla/internship/issues/9)
 
 ### Weekly Meetings
 - 1-on-1 Soft Skills Coaching (15-30 min weekly)
