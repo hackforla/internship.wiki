@@ -16,6 +16,10 @@
 * Iterated on the Hack for LA [Linkedin Deck](https://docs.google.com/presentation/d/1qEnWq4rPxZm0ZtEsa1T0HoNpjuLxvJU2SlweiLYugwo/edit#slide=id.ge1b9cfd85e_1_138)
 * Delivered Linkedin workshop every Monday at 1:00pm PDT for Interns.  See [LinkedIn page](https://github.com/hackforla/internship/wiki/Linked-Process) for more details
 * Run Internship standup M-F at 9:00am using this [issue](https://github.com/hackforla/internship/issues/9) to record their progress and have them document their hours and standup attendance in the [Roll Call/Hours/Onboarding status](https://docs.google.com/spreadsheets/d/11KC6P07dr_DEIq5lGZ_vqyakq-rfOEBSTqqduFLiVbs/edit)
+* Drafted response to the BWS Sponsor Reflection Form and replied
+  * Created and Included links to summaries from all the LinkedIn profiles we helped the Interns create
+    - [IS21: Project Management Intern Value Delivered](https://docs.google.com/document/d/1-JhAoQ_ADknihfhLct_5kOmulzjpp_QllwL0lUt7UtU/edit)
+    - [IS21: Project Management Intern Value Delivered](https://docs.google.com/document/d/1PXbjABAcwpb8_83PicPHISxU9IsNXasX0yTVB6iMdck/edit#heading=h.mco89j8thjktas)
 * Conducted weekly 1-on-1 coaching meetings with each Intern.  These meetings covered soft skills during the first half of the internship and then Linkedin writing and profile building in the second half.
 * Executed Steps in the [Research Plan](https://github.com/hackforla/internship/wiki/Research-Process#research-plan-1)
   * Conducted exit interviews and research with Interns
