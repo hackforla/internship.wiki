@@ -3,7 +3,10 @@
 ## Internship only meetings
 
 ### Daily Meetings
-- Stand up (15 min-1 hour daily 4 days)
+- Stand up 
+  - Length: 15-30 min
+  - Frequency: 4 times a week
+  - Date and Times: Mondays, Tuesdays, Wednesdays & Thursdays at 11am
 
 ### Weekly Meetings (all times are PST)
 - 1-on-1 Soft Skills Coaching
