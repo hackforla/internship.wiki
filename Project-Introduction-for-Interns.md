@@ -1,5 +1,4 @@
 # Welcome to the Internship Wiki!
-_We are not currently accepting interns.  We will update this page when we are._
 
 ## Introduction To The Project
 
@@ -25,11 +24,9 @@ Learning to handle varying levels of instruction and supervision from none to tl
 - How to use Git and GitHub, Branching, etc.
 - How work assignments are structured
 - How to document your issue (an assignment)
-- How to get peer and team leadership reviews (feedback) along the way and why we do frequent checkins to improve quality and speed of deliverables.
+- How to get peer and team leadership reviews (feedback) along the way and why we do frequent check ins to improve quality and speed of deliverables.
 - How to present complicated concepts to non developers
 #### Working with people of various skill sets and ages 
-
-
 
 ## Onboarding
 
