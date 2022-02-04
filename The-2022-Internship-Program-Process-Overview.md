@@ -6,6 +6,9 @@
 - Created Landing Pages for Interns
   - [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
   - [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
+- Created Meeting Time Pages:
+  - [Meetings Summer 2022 for Software Engineers](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers) 
+  - [Meetings Summer 2022 for Project Managers](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers)
 - Updated [Intern Overview Page](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 - Created schedules for Intern meetings
   - [IS22: Software Engineering Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/19DLscC5-2Cz9yfeKglQh3q2wkIu5TDXt60xNl18sFT8/edit#gid=0)
