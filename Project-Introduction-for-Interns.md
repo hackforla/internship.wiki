@@ -1,12 +1,16 @@
 # Welcome to the Internship Wiki!
 
+## Current Internships being offered for Summer 2022
+[Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
+[Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
+
 ## Introduction To The Project
 
 This project lets high school and college students work at HackforLA.org for a summer!
 
 ### Why do it? 
 
-Learn how to work on an active development or UI/UX team and make your CV more competitive!
+Learn how to work on an active development and make your CV more competitive!
 
 ## Guiding Objectives
 
