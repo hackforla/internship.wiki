@@ -5,15 +5,35 @@
 ### Daily Meetings
 - Stand up (15 min-1 hour daily 4 days)
 
-### Weekly Meetings
-- 1-on-1 Soft Skills Coaching (15-30 min weekly)
-- LinkedIn Workshops (1 hour weekly)
-- 1-on-1 LinkedIn Writing (3 hours)
+### Weekly Meetings (all times are PST)
+- 1-on-1 Soft Skills Coaching
+  - Length: 15-30 min
+  - Frequency: weekly
+  - Date and Times: To be negotiated with Intern and Mentor
+- LinkedIn Workshops
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: ???
+- 1-on-1 LinkedIn Writing
+  - Length: 1 hour
+  - Frequency: 3 times during internship
+  - Date and Times: To be negotiated with Intern and Mentor
 - Community of Practice (1 hour weekly)
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: Wednesday 6pm
 
 ## Project Team Meetings
 Interns attend these weekly meetings as part of their participation on the team
-- All Team (2 hours)
-- Project Management meetings (from 2-4 hours weekly)
-- Software Engineering (1 hour weekly)
-- Office Hours (1 hour weekly/optional)
+- All Team
+  - Length: 2 hour
+  - Frequency: weekly
+  - Date and Times: Sundays 10am
+- Software Engineering
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: Tuesdays 7pm 
+- Office Hours (optional)
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: Thursdays 7pm
