@@ -44,4 +44,4 @@ Interns attend these weekly meetings as part of their participation on the team
   - Frequency: weekly
   - Date and Times: Thursdays 7pm*
 
-*_The below meeting times are in Pacific Time_
+*_The above meeting times are in Pacific Time_
