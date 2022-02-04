@@ -1,5 +1,7 @@
 <img src="https://user-images.githubusercontent.com/37763229/152597900-b401c570-8256-4951-9031-7958f72ce036.png" alt="Internship Meetings" width="600"/>
 
+The below meeting times are in Pacific Time
+
 ## Internship only meetings
 
 ### Daily Meetings
