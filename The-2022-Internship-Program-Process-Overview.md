@@ -6,7 +6,7 @@
 - Reviewed the 2021 Value Delivered Documents
   - [IS21: Project Management Intern Value Delivered](https://docs.google.com/document/d/1-JhAoQ_ADknihfhLct_5kOmulzjpp_QllwL0lUt7UtU/edit)
   - [IS21: Project Management Intern Value Delivered](https://docs.google.com/document/d/1PXbjABAcwpb8_83PicPHISxU9IsNXasX0yTVB6iMdck/edit#heading=h.mco89j8thjktas)
-- Created [draft postings for BWS](https://docs.google.com/document/d/14QBxiq0qSMSEDH_v6BruyAlv--RriXSkzHS4zHeCE3k/edi)
+- Created [draft postings for BWS](https://docs.google.com/document/d/14QBxiq0qSMSEDH_v6BruyAlv--RriXSkzHS4zHeCE3k/edit)
 - Created Landing Pages for Interns
   - [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
   - [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
