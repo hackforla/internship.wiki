@@ -22,7 +22,7 @@ Virtual
 Meetings are scheduled, all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see [Meetings Summer 2022 for Software Engineers](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers) for specific dates
 
 ### Computer Requirements
-Students will need to use their own computers.  All the software we use is free, however it will take up (at a minimum) 300MB of space on your hard drive.  If you do not have a computer that can accommodate that, we may be able to source a loaner, but will need to know this requirement in your application.
+Students will need to use their own computers.  All the software we use is free, however it will take up (at a minimum) 300 MB of space on your hard drive (during the internship).  If you do not have a computer that can accommodate this requirement, we may be able to source a loaner.  Please indicate in your application.
 
 #### About Hack for LA:
 Hack for LA is a project of Code for America and its official Los Angeles chapter.
