@@ -16,4 +16,4 @@
 - Updated [Intern Overview Page](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 - Created schedules for Intern meetings
   - [IS22: Software Engineering Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/19DLscC5-2Cz9yfeKglQh3q2wkIu5TDXt60xNl18sFT8/edit#gid=0)
-- Created draft of [S22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
+- Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
