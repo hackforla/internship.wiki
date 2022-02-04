@@ -10,6 +10,7 @@
 - 1-on-1 Soft Skills Coaching (15-30 min weekly)
 - LinkedIn Workshops (1 hour weekly)
 - 1-on-1 LinkedIn Writing (3 hours)
+- Community of Practice (1 hour weekly)
 
 ## Project Team Meetings
 Interns attend these weekly meetings as part of their participation on the team
