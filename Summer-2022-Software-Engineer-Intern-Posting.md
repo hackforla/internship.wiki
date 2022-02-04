@@ -19,7 +19,7 @@ Virtual
 30 hrs/week for 6 weeks starting June 20th-July 29th
 
 ### Working Hours
-Meetings are scheduled, all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see [Meetings Summer 2022 for Software Engineerss](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers)
+Meetings are scheduled, all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see [Meetings Summer 2022 for Software Engineers](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers) for specific dates
 
 #### About Hack for LA:
 Hack for LA is a project of Code for America and its official Los Angeles chapter.
