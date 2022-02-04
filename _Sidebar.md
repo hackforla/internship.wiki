@@ -10,10 +10,12 @@
 - [Join](Joining-the-Team) the Team
 - Meet the [Team](The-Team)
 - [Resources for Volunteers](Resources-for-Volunteers)
-- How we ran the first cohort
+- Cohort 2021 (First cohort)
   - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
   - [LinkedIn Workshops](LinkedIn-Process)
   - [Research Conducted](Research-Process)
+- Cohort 2022 (second cohort - currently forming)
+  - 
 
 
 ***
