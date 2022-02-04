@@ -1,9 +1,7 @@
 # HackforLA.org/Software Engineer Internship Posting
 
-[Insert text here]
-
 #### Eligibility
-Rising 10th, 10th, 11th, 12th, College-age alum
+Rising 10th, 10th, 11th, 12th, College Student, or College Age alumn of Brentwood School
 
 #### Industry
 Tech/Nonprofit
@@ -46,8 +44,6 @@ As a Hack for LA Software Engineer Intern, your tasks will include coding, debug
 * Translate UI/UX design wireframes to actual code
 * Performing technical audits
 
-
-
 #### Skills Required:
 * Experience and/or interest in Computer Science
 * General understanding or interest in/of key design principles (Front End)
@@ -58,8 +54,6 @@ As a Hack for LA Software Engineer Intern, your tasks will include coding, debug
 * Ability or interest in learning how to communicate effectively
 * Ability or interest in providing and receiving constructive critique to improve team performance
 * Positive demeanor
-
-
 
 #### What Professional Experience and Knowledge Will Interns Gain from Working at Your Organization?
 * You will gain confidence, competence and deliverables, comparable to having your first professional employed position.  You will:
