@@ -19,7 +19,7 @@ Virtual
 30 hrs/week for 6 weeks starting June 20th and ending July 29th
 
 #### Working Hours
-Meetings are scheduled*, all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see the Hack for LA Internship Wiki - Meeting Times for 2022 Software Engineering Interns -  for specific dates and times.  
+Meetings are scheduled*, all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see [Meeting Times for 2022 Software Engineering Interns](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers) -  for specific dates and times.  
 
 *Exceptions to scheduled meetings can be arranged if disclosed during the application process (e.g., last year, two of the interns needed to miss meetings for travel time to arrive at their family's vacation destination, one intern had a church time conflict and could only attend a portion of a specific weekly meeting, etc.).  Additionally, we realize that emergencies do come up and will work with you to help successfully complete the internship.
 
