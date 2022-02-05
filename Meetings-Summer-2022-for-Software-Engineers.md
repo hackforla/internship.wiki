@@ -6,7 +6,7 @@
 ## Internship only meetings
 
 ### Daily Meetings
-- Stand up 
+- [Stand up](What-is-Stand-Up)
   - Length: 15-30 min
   - Frequency: 4 times a week
   - Date and Times: Mondays, Tuesdays, Wednesdays & Thursdays at 11am*
