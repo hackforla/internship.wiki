@@ -16,6 +16,7 @@
 - Updated [Intern Overview Page](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 - Created schedules for Intern meetings
   - [IS22: Software Engineering Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/19DLscC5-2Cz9yfeKglQh3q2wkIu5TDXt60xNl18sFT8/edit#gid=0)
+ - [IS22: Project Management Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/172QH39zGVn6AYhEUelWz9EsBr6mSEH1zg-yHeMB8Pm0/edit#gid=0)
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
 
 ### To be created
@@ -23,4 +24,5 @@
   - A list of projects that the PM inters can work on so that we can figure out what their options are
   - Wording on the PM post about working hours and flexibility
 - Update the PM posting with details from the Engineering posting
+- Update PM schedule
 
