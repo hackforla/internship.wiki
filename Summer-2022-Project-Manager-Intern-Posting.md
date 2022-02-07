@@ -22,6 +22,15 @@ Virtual
 ### Working Hours
 Meetings are scheduled, all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see [Meetings Summer 2022 for Project Managers](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers) for specific dates
 
+#### Computer Requirements
+Students will need to use their own computers. All the software we use is free, you will not be expected to buy anything.  However, there is a required list:
+* Hard drive space (during the internship) for collecting images or other assets as needed.*
+* Computer must have a camera and microphone*
+* A quiet place to work from when in Zoom meetings
+* Stable internet connection
+*If you do not have a computer that can accommodate these requirements, we may be able to source a loaner. Please indicate in your application.
+
+
 #### About Hack for LA:
 Hack for LA is a project of Code for America and its official Los Angeles chapter.
 Hack for LA brings together civic-minded volunteers to build digital products, programs and services with community partners and local government to address issues in the LA region.
