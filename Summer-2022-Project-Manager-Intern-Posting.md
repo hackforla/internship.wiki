@@ -25,7 +25,7 @@ Meetings are scheduled and must be attended*.  All other work can be arranged ar
 *Exceptions to scheduled meetings can be arranged if disclosed during the application process (e.g., last year, two of the interns needed to miss meetings for travel time to arrive at their family's vacation destination, one intern had a church time conflict and could only attend a portion of a specific weekly meeting, etc.).  Additionally, we realize that emergencies do come up and will work with you to help successfully complete the internship.
 
 #### Computer Requirements
-Students will need to use their own computers. All the software we use is free, you will not be expected to buy anything.  However, there is a required list:
+Students will need to use their own computers. All the software we use is free, you will not be expected to buy anything.  However, there is a list of minimum requirements for your office tool:
 * Hard drive space (during the internship) for collecting images or other assets as needed.*
 * Computer must have a camera and microphone*
 * A quiet place to work from when in Zoom meetings
