@@ -30,6 +30,7 @@ Students will need to use their own computers. All the software we use is free, 
 * Computer must have a camera and microphone*
 * A quiet place to work from when in Zoom meetings
 * Stable internet connection
+
 *If you do not have a computer that can accommodate these requirements, we may be able to source a loaner. Please indicate in your application.
 
 
