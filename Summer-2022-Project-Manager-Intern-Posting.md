@@ -14,7 +14,7 @@ Community Service Hours
 Virtual
 
 #### Number of Positions Available
-?
+2
 
 #### Time Frame
 30 hrs/week for 6 weeks starting ?
