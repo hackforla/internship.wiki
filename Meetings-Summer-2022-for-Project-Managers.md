@@ -1,19 +1,32 @@
-<img src="https://user-images.githubusercontent.com/37763229/147723134-3e360ba4-14ed-47db-8d87-1c13a289d70c.png" alt="Internship Meetings" width="600"/>
-
 ## Internship only meetings
 
 ### Daily Meetings
-- Stand up (15 min-1 hour daily 4 days)
+- [Stand up](What-is-Stand-Up)
+  - Length: 15-30 min
+  - Frequency: 4 times a week
+  - Date and Times: Mondays, Tuesdays, Wednesdays & Thursdays at 11am*
 
 ### Weekly Meetings
-- 1-on-1 Soft Skills Coaching (15-30 min weekly)
-- LinkedIn Workshops (1 hour weekly)
-- 1-on-1 LinkedIn Writing (3 hours)
+- 1-on-1 Soft Skills Coaching
+  - Length: 15-30 min
+  - Frequency: weekly
+  - Date and Times: To be negotiated with Intern and Mentor
+- LinkedIn Workshops
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: [not yet decided]
+- 1-on-1 LinkedIn Writing
+  - Length: 1 hour
+  - Frequency: 3 times during internship
+  - Date and Times: To be negotiated with Intern and Mentor
 - Community of Practice (1 hour weekly)
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: Wednesday 6pm*
+
 
 ## Project Team Meetings
-Interns attend these weekly meetings as part of their participation on the team
-- All Team (2 hours)
-- Project Management meetings (from 2-4 hours weekly)
-- Software Engineering (1 hour weekly)
-- Office Hours (1 hour weekly/optional)
+Meetings are scheduled[1][2], all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  
+
+[1] Most of the scheduled meetings for Project Manager interns are negotiated between the Mentor and the Intern, except for project meetings, which are already scheduled.  There are several projects to choose from, and we will find the best fit (availability, and capability) for the candidate and the org when we do interviews.
+[2] Exceptions to scheduled meetings can be arranged if disclosed during the application process (e.g., last year, two of the interns needed to miss meetings for travel time to arrive at their family's vacation destination, one intern had a church time conflict and could only attend a portion of a specific weekly meeting, etc.).  Additionally, we realize that emergencies do come up and will work with you to help successfully complete the internship.
