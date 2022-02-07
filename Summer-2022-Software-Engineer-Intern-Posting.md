@@ -25,10 +25,10 @@ Meetings are scheduled*, all other work can be arranged around personal commitme
 
 #### Computer Requirements
 Students will need to use their own computers. All the software we use is free, you will be expected to buy anything.  However, there is required list
-Hard drive space  (at a minimum) 300 MB (during the internship) for Git tools (free)*
-Computer must have a camera and microphone*
-A quiet place to work from when in Zoom meetings
-Stable internet connection
+* Hard drive space  (at a minimum) 300 MB (during the internship) for Git tools (free)*
+* Computer must have a camera and microphone*
+* A quiet place to work from when in Zoom meetings
+* Stable internet connection
  
 *If you do not have a computer that can accommodate these requirements, we may be able to source a loaner. Please indicate in your application.
 
