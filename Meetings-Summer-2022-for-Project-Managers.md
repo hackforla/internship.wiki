@@ -26,10 +26,11 @@
 
 
 ## Project Team Meetings
-Meetings are scheduled[1][2], all other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  
+Meetings are scheduled and must be attended*.  All other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.
 
-[1] Most of the scheduled meetings for Project Manager interns are negotiated between the Mentor and the Intern, except for project meetings, which are already scheduled.  There are several projects to choose from, and we will find the best fit (availability, and capability) for the candidate and the org when we do interviews.
-[2] Exceptions to scheduled meetings can be arranged if disclosed during the application process (e.g., last year, two of the interns needed to miss meetings for travel time to arrive at their family's vacation destination, one intern had a church time conflict and could only attend a portion of a specific weekly meeting, etc.).  Additionally, we realize that emergencies do come up and will work with you to help successfully complete the internship.
+
+*Exceptions to scheduled meetings can be arranged if disclosed during the application process (e.g., last year, two of the interns needed to miss meetings for travel time to arrive at their family's vacation destination, one intern had a church time conflict and could only attend a portion of a specific weekly meeting, etc.).  Additionally, we realize that emergencies do come up and will work with you to help successfully complete the internship.
+
 
 
 *The above meeting times are in Pacific Time
