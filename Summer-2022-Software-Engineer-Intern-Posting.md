@@ -24,7 +24,14 @@ Meetings are scheduled*, all other work can be arranged around personal commitme
 *Exceptions to scheduled meetings can be arranged if disclosed during the application process (e.g., last year, two of the interns needed to miss meetings for travel time to arrive at their family's vacation destination, one intern had a church time conflict and could only attend a portion of a specific weekly meeting, etc.).  Additionally, we realize that emergencies do come up and will work with you to help successfully complete the internship.
 
 #### Computer Requirements
-Students will need to use their own computers.  All the software we use is free, however it will take up (at a minimum) 300 MB of space on your hard drive (during the internship).  If you do not have a computer that can accommodate this requirement, we may be able to source a loaner.  Please indicate in your application.
+Students will need to use their own computers. All the software we use is free, you will be expected to buy anything.  However, there is required list
+Hard drive space  (at a minimum) 300 MB (during the internship) for Git tools (free)*
+Computer must have a camera and microphone*
+A quiet place to work from when in Zoom meetings
+Stable internet connection
+ 
+*If you do not have a computer that can accommodate these requirements, we may be able to source a loaner. Please indicate in your application.
+
 
 #### About Hack for LA:
 Hack for LA is a project of Code for America and its official Los Angeles chapter.
