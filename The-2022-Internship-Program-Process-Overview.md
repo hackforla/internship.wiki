@@ -24,5 +24,5 @@
   - A list of projects that the PM inters can work on so that we can figure out what their options are
   - Wording on the PM post about working hours and flexibility
 - Update the PM posting with details from the Engineering posting
-- Update PM schedule
+- Update PM schedule https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers
 
