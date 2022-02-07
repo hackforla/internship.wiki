@@ -27,6 +27,21 @@
 
 
 ## Project Team Meetings
+Interns attend these weekly meetings as part of their participation on the team:
+
+- All Team
+  - Length: 2 hour
+  - Frequency: weekly
+  - Date and Times: TBD
+- Project Management
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: TBD
+- Office Hours (optional)
+  - Length: 1 hour
+  - Frequency: weekly
+  - Date and Times: TBD
+
 At the start of the internship, Mentor and intern will negotiate specific weekly meetings based on mutual availability, except for project meetings, which are already preset.  There are several projects to choose from, and we will find the best fit (availability, and capability) for the candidate and the org when we do interviews. 
 
 Meetings are scheduled and must be attended*.  All other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.
