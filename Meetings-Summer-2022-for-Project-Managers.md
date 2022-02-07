@@ -1,4 +1,5 @@
 ## Internship only meetings
+(The above meeting times are in Pacific Time)
 
 ### Daily Meetings
 - [Stand up](What-is-Stand-Up)
@@ -35,4 +36,3 @@ Meetings are scheduled and must be attended*.  All other work can be arranged ar
 
 
 
-*The above meeting times are in Pacific Time
