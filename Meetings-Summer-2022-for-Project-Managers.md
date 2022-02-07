@@ -1,5 +1,5 @@
 ## Internship only meetings
-(The above meeting times are in Pacific Time)
+(The meeting times are in Pacific Time)
 
 ### Daily Meetings
 - [Stand up](What-is-Stand-Up)
