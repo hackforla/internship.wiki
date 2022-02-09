@@ -26,7 +26,8 @@
   - Date and Times: Wednesday 6pm*
 
 
-## Project Team Meetings (the following meetings are 1 hour each and weekly unless specified differently)
+## Project Team Meetings 
+(the following meetings are 1 hour each and weekly, unless specified differently)
 * Project Intern/Org Meeting (Several times per week)
 * Project PM/Org meeting
 * Project PM meeting
