@@ -1,4 +1,6 @@
-
+Prepping for The IS22
+## Things we did in the order we did them
+(this list makes it easy for new volunteers to get up to speed fast)
 - Received Invitation from BWS
 - Reviewed Opportunity and Decided to participate
 - Asked Various Questions for clarifications (link to the issue of all our communication)
@@ -20,3 +22,5 @@
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
 - Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)
 
+## Resources we used
+[website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
