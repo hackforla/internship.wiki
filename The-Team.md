@@ -7,12 +7,15 @@
 | Rabia Shaikh  | Product Manager |
 | Seena Iype  | Product Manager | 
 | Aditi Paul  | UX Lead | 
-| Snigdha Behara  | UX delivery lead | 
-| Maricel Dizon  | UX Researcher | 
 | Justin Lee  | UX Researcher | 
 | Tin Do  | Business Analyst | 
 | Kelly Choe   | Lead Designer | 
 
+Former Team members who have contributed to making the 2022 Internship happen
+| Name          | Role         |
+| ------------- | -------------|
+| Snigdha Behara  | UX delivery lead | 
+| Maricel Dizon  | UX Researcher | 
 
  
 ## 2021 Summer Internship (inaugural class)
