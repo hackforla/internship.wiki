@@ -26,7 +26,12 @@
   - Date and Times: Wednesday 6pm*
 
 
-## Project Team Meetings
+## Project Team Meetings (the following meetings are 1 hour each and weekly unless specified differently)
+* Project Intern/Org Meeting (Several times per week)
+* Project PM/Org meeting
+* Project PM meeting
+* Project Team meeting
+
 At the start of the internship, Mentor and intern will negotiate specific weekly meetings based on mutual availability, except for project meetings, which are already preset. There are several projects to choose from, and we will find the best fit (availability, and capability) for the candidate and the org when we do interviews.
 
 Meetings are scheduled and must be attended*.  All other work can be arranged around personal commitments, such as family dinners, as long as the total number of hours are logged.  Please see the Hack for LA Internship Wiki - Meeting Times for 2022 Project Manager Interns -  for specific dates and times.
