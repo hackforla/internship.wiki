@@ -22,5 +22,17 @@ Prepping for The IS22
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
 - Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)
 
-## Resources we used
+## External Links
 [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
+
+## Communicating with Students
+### Times when its ok to communicate with Interns
+ (Brentwood Blocks these out)
+- Contact Time: 
+   - Mondays 12:10 p.m. - 1:35 p.m.
+   - Wednesdays 11:55 a.m. - 1:25 p.m.
+   -Thursdays 1:20 p.m. - 1:40 p.m.
+- Late Start:
+   - Wednesdays 8:00 a.m. - 9:20 a.m.
+- Activities: 
+  - Thursdays 9:05 a.m. - 9:35 a.m. 
