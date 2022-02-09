@@ -18,5 +18,5 @@
   - [IS22: Software Engineering Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/19DLscC5-2Cz9yfeKglQh3q2wkIu5TDXt60xNl18sFT8/edit#gid=0)
   - [IS22: Project Management Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/172QH39zGVn6AYhEUelWz9EsBr6mSEH1zg-yHeMB8Pm0/edit#gid=0)
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
-- Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
+- Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)
 
