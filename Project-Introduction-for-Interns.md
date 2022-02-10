@@ -34,4 +34,5 @@ Learning to handle varying levels of instruction and supervision from none to tl
 
 ## Onboarding
 
-[Onboarding Slide](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_638)
+[Onboarding Slides from IS21](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.ge0667f7372_1_638)
+[Onboarding Slides from IS22] coming soon
