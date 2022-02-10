@@ -6,6 +6,7 @@
 - [Previous cohort - 2021](Interns-summer-2021)
 
 ### ![Volunteers](https://user-images.githubusercontent.com/37763229/147729723-1351ad43-2a3a-4501-9b4b-515218abde2f.png)
+(People making the internship program happen)
 - [Overview](Volunteer-Overview)
 - [Join](Joining-the-Team) the Team
 - Meet the [Team](The-Team)
