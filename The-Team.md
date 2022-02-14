@@ -5,7 +5,8 @@
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
 | Rabia Shaikh  | Product Manager |
-| Seena Iype  | Product Manager | 
+| Seena Iype  | Product Manager |
+| Bilkish Gautham  | Product Manager | 
 | Grace Amaogu  | Product Manager | 
 | Aditi Paul  | UX Lead | 
 | Justin Lee  | UX Researcher | 
