@@ -6,6 +6,7 @@
 | Priyanka Talwar | Product Manager |
 | Rabia Shaikh  | Product Manager |
 | Seena Iype  | Product Manager | 
+| Grace Amaogu  | Product Manager | 
 | Aditi Paul  | UX Lead | 
 | Justin Lee  | UX Researcher | 
 | Tin Do  | Business Analyst | 
