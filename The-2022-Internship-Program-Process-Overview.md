@@ -41,4 +41,5 @@ Prepping for The IS22
 
 ## Things to improve for next year
 - Edit the AMA and publish during this year, so its ready for next year.
-- Evaluate service hours and non profit labels and work with Brentwood to make sure Internship is desireable.
+- Evaluate service hours and non profit labels and work with Brentwood to make sure Internship is desirable.
+- Ask partners to allow us to review the posting (24 hours) before they notify students.
