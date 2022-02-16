@@ -21,6 +21,7 @@ Prepping for The IS22
   - [IS22: Project Management Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/172QH39zGVn6AYhEUelWz9EsBr6mSEH1zg-yHeMB8Pm0/edit#gid=0)
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
 - Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)
+- Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once its complete
 
 ## External Links
 [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
