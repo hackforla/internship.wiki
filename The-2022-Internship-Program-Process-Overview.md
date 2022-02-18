@@ -23,6 +23,7 @@ Prepping for The IS22
 - Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)
 - Started working on AMA draft
 - Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once its complete https://github.com/hackforla/internship/issues/114
+- Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
 
 ## External Links
 [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
