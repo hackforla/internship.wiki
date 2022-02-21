@@ -4,6 +4,12 @@
 - [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
 - [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
 
+## Ask me anything Zoom sessions
+### Upcoming
+- 2022-02-21 6:00pm PST [Register](https://zoom.us/meeting/register/tJIodeuqrzorGdA8yZshs0OWzNPHzpWJ1WUK)
+### Past
+- 2022-02-16 11:30am PST
+
 ## Introduction To The Project
 
 This project lets high school and college students work at HackforLA.org for a summer!
