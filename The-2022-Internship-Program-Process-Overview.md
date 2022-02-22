@@ -34,6 +34,7 @@ Prepping for The IS22
 
 ## External Links
 [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
+[BWS IS22 Brochure](https://resources.finalsite.net/images/v1642542729/brentwoodca/nhuvyzhlwkgcvuzad25d/SummerInternshipBrochure2022.pdf)
 
 ## Communicating with Students
 ### Times when its ok to communicate with Interns
