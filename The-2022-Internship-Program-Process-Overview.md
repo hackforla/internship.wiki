@@ -21,6 +21,9 @@ Prepping for The IS22
   - [IS22: Project Management Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/172QH39zGVn6AYhEUelWz9EsBr6mSEH1zg-yHeMB8Pm0/edit#gid=0)
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
 - Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)
+- Reached out to potential partners (link to the issue)
+  - CrossRoads and Marlborough showed interest
+  - Created a [list](https://docs.google.com/document/d/1U1CS6lDg-buD72dSHBn24gXxepyrqliF7919UWOI1jM/edit) of requirements from BWS's application process with their permission
 - Started working on AMA draft
 - Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once its complete https://github.com/hackforla/internship/issues/114
 - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
