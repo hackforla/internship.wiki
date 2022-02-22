@@ -33,8 +33,8 @@ Prepping for The IS22
 - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
 
 ## External Links
-[website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
-[BWS IS22 Brochure](https://resources.finalsite.net/images/v1642542729/brentwoodca/nhuvyzhlwkgcvuzad25d/SummerInternshipBrochure2022.pdf)
+- [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
+- [BWS IS22 Brochure](https://resources.finalsite.net/images/v1642542729/brentwoodca/nhuvyzhlwkgcvuzad25d/SummerInternshipBrochure2022.pdf)
 
 ## Communicating with Students
 ### Times when its ok to communicate with Interns
