@@ -25,6 +25,9 @@ Prepping for The IS22
   - CrossRoads and Marlborough showed interest
   - Created a [list](https://docs.google.com/document/d/1U1CS6lDg-buD72dSHBn24gXxepyrqliF7919UWOI1jM/edit) of requirements from BWS's application process with their permission
   - Emailed Marlborough the list of requirements
+- Scheduled [AMA](https://github.com/hackforla/internship/issues/119)
+  - AMA for BWS 
+  - AMA for BWS and other partners (Crossroads and Marlborough)
 - Started working on AMA draft
 - Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once its complete https://github.com/hackforla/internship/issues/114
 - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
