@@ -8,8 +8,9 @@
 | Seena Iype  | Product Manager |
 | Bilkish Gautham  | Product Manager | 
 | Grace Amaogu  | Product Manager | 
-| Aditi Paul  | UX Lead | 
+| Aditi Paul  | UX Co-Lead | 
 | Justin Lee  | UX Researcher | 
+| Maria Sailo | UX Co-Lead |
 | Tin Do  | Business Analyst | 
 | Kelly Choe   | Lead Designer | 
 
