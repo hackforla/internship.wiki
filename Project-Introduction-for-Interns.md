@@ -6,9 +6,10 @@
 
 ## Ask me anything Zoom sessions
 ### Upcoming
-- 2022-02-21 6:00pm PST [Register](https://zoom.us/meeting/register/tJIodeuqrzorGdA8yZshs0OWzNPHzpWJ1WUK)
+-  none currently scheduled
 ### Past
 - 2022-02-16 11:30am PST
+- 2022-02-21 6:00pm PST
 
 ## Introduction To The Project
 
