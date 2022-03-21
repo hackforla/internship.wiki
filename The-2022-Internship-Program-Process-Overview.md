@@ -31,6 +31,14 @@ Prepping for The IS22
 - Started working on AMA draft
 - Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once its complete https://github.com/hackforla/internship/issues/114
 - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
+- First AMA was held on Wednesday, February 16th at 1 pm PST for BWS (two BWS students attended)
+- An additional AMA was held on Monday 21st at 6 pm for BWS, Marlborough and Xroads (1 Marlborough student and 2 BWS students attended)
+- Received first application from Marlborough student on Monday February 21st
+- Received 4 BWS applications on Thursday February 24th
+- Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
+- All scheduled interviews were held via Zoom between March 14th and 19th except one
+- Reached out to Xroads with an extended deadline of April 3rd
+- Reached out to Windward school after Emily's introduction
 
 ## External Links
 - [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
