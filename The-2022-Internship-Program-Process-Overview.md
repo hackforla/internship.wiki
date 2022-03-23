@@ -27,7 +27,7 @@ Prepping for The IS22
   - Emailed Marlborough the list of requirements
 - Ask Me Anything (AMA) Prep
   - Scheduled AMA for BWS, Crossroads and Marlborough [AMA issue](https://github.com/hackforla/internship/issues/119) 
-  - Started working on AMA draft
+  - Created [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
     - Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once it's complete https://github.com/hackforla/internship/issues/114
   - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
   - Held AMAs
