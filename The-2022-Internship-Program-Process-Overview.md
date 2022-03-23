@@ -25,13 +25,14 @@ Prepping for The IS22
   - CrossRoads and Marlborough showed interest
   - Created a [list](https://docs.google.com/document/d/1U1CS6lDg-buD72dSHBn24gXxepyrqliF7919UWOI1jM/edit) of requirements from BWS's application process with their permission
   - Emailed Marlborough the list of requirements
-- Scheduled [AMA](https://github.com/hackforla/internship/issues/119)
-  - AMA for BWS 
-  - AMA for BWS and other partners (Crossroads and Marlborough)
-- Started working on AMA draft
-- Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once its complete https://github.com/hackforla/internship/issues/114
-- Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
-- First AMA was held on Wednesday, February 16th at 1 pm PST for BWS (two BWS students attended)
+- Ask Me Anything (AMA) Prep
+  - Scheduled AMA for BWS, Crossroads and Marlborough [AMA issue](https://github.com/hackforla/internship/issues/119) for 
+    - AMA for BWS 
+    - AMA for BWS and other partners (Crossroads and Marlborough)
+   - Started working on AMA draft
+    - Reviewed the BWS/Hack for LA posting and identified we will need an update to the AMA section once it's complete https://github.com/hackforla/internship/issues/114
+  - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
+  - First AMA was held on Wednesday, February 16th at 1 pm PST for BWS (two BWS students attended)
 - An additional AMA was held on Monday 21st at 6 pm for BWS, Marlborough and Xroads (1 Marlborough student and 2 BWS students attended)
 - Received student applications
   - first application from Marlborough student on Monday February 21st
