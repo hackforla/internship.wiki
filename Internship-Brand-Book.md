@@ -11,6 +11,15 @@ The Internship project provides an opportunity for students to work in the field
 ### Tagline
 Where learning STEMS from doing
 
+### Attributes
+* Supportive
+* Collaborative
+* Practical 
+* Innovative
+* Structured / Adaptive
+* Inclusive
+* Fun 
+
 ### Brand Values
 * Supportive: We incorporate mentorship into our culture. It supports through defined interaction with peers, pros and managers
 * Collaboration: We share ideas and knowledge on diverse cross functional teams to make better software.
