@@ -11,8 +11,9 @@
 - 2022-02-16 11:30am PST
 - 2022-02-21 6:00pm PST
 
-### FAQ
+### More Details
 - [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
+- Lear more about Hack for LA by visiting our website [hackforla.org](https://hackforla.org)
 
 ## Introduction To The Project
 
