@@ -36,7 +36,7 @@ Prepping for The IS22
   - first application from Marlborough student on Monday February 21st
   - Received 4 BWS applications on Thursday February 24th
 - Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
-- All scheduled interviews were held via Zoom between March 14th and 19th except one
+- All scheduled interviews were held via Zoom between March 14th and 19th (one was missed, and rescheduled for the 22nd)
 - Reached out to Xroads with an extended deadline of April 3rd
 - Reached out to Windward school after Emily's introduction
 
