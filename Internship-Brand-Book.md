@@ -29,9 +29,10 @@ Where learning STEMS from doing
 * Structured / Adaptive: We believe a program should be structured to reach your goals, and adaptive to your learning methodologies and creative thinking.
 * Inclusivity: We create a place of kindness, generosity and belonging, where you can feel welcome and confident irrespective of age, skill, background, and experience.
 
-### Figma Files
+### Additional files
 - [Internship project Figma file](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=0%3A1)
 - [FigJam Brand Exercise](https://www.figma.com/file/VgxjTXP3PJhzZxMeMURf2f/Branding-Exercise?node-id=0%3A1) -  for Brand Identity
+- [Kelly's notes about building a brand book](https://docs.google.com/document/d/1TiymWJCs0kPsi3JFgUX2VDFuJM6RgdyqpJBGX36-Q2A/edit)
 
 #### Related issues
 - [Brand Values](https://github.com/hackforla/internship/issues/68#issuecomment-998150906)
