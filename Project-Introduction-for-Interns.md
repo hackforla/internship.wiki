@@ -13,7 +13,7 @@
 
 ### More Details
 - [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
-- Lear more about Hack for LA by visiting our website [hackforla.org](https://hackforla.org)
+- Learn more about Hack for LA by visiting our website [hackforla.org](https://hackforla.org)
 
 ## Introduction To The Project
 
