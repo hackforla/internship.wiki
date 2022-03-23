@@ -15,3 +15,7 @@ Where learning STEMS from doing
 * Innovative: We use Agile techniques, open source and ethical structures to achieve extraordinary results.
 * Structured / Adaptive: We believe a program should be structured to reach your goals, and adaptive to your learning methodologies and creative thinking.
 * Inclusivity: We create a place of kindness, generosity and belonging, where you can feel welcome and confident irrespective of age, skill, background, and experience.
+
+### Figma Files
+- [Internship project Figma file](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=0%3A1)
+- [FigJam Brand Exercise](https://www.figma.com/file/VgxjTXP3PJhzZxMeMURf2f/Branding-Exercise?node-id=0%3A1) -  for Brand Identity
