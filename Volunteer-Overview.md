@@ -20,6 +20,6 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
 - If you are coming to our meetings to figure out if you want to be on our team, please let us know you are observing.
 
 
-## Project One Sheet
-
-[one sheet](https://docs.google.com/document/d/1vovX2o0qiw4z9BUrH1Wb5RL9AzaveguQ1KMZ27nj11w/preview)
+## Learn more
+- [project one sheet](https://docs.google.com/document/d/1vovX2o0qiw4z9BUrH1Wb5RL9AzaveguQ1KMZ27nj11w/preview)
+- [Brand Book project](Internship-Brand-Book) - WIP
