@@ -32,3 +32,15 @@ Where learning STEMS from doing
 ### Figma Files
 - [Internship project Figma file](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=0%3A1)
 - [FigJam Brand Exercise](https://www.figma.com/file/VgxjTXP3PJhzZxMeMURf2f/Branding-Exercise?node-id=0%3A1) -  for Brand Identity
+
+#### Related issues
+- [Brand Values](https://github.com/hackforla/internship/issues/68#issuecomment-998150906)
+- #96 
+- [All issues with the branding label](https://github.com/hackforla/internship/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+branding%22)
+- #97
+
+### Related work that is ready to be done or is being done: 
+- [ ] C&C Analysis: Paid Internship placement (example: Intern works) [#84](https://github.com/hackforla/internship/issues/84) 
+- [ ] Google search our brand attributes and taglines- to see results. [#98](https://github.com/hackforla/internship/issues/98)
+- [ ] Refine the mission statement [#99](https://github.com/hackforla/internship/issues/99)
+- [ ] We need to finish use cases [#97](https://github.com/hackforla/internship/issues/97)
