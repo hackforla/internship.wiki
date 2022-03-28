@@ -8,17 +8,22 @@
 | Seena Iype  | Product Manager |
 | Bilkish Gautham  | Product Manager | 
 | Grace Amaogu  | Product Manager | 
-| Aditi Paul  | UX Co-Lead | 
+| Susan Zhuang  | UI Designer | 
+| Cherilyn Seetho  | UI Designer | 
 | Justin Lee  | UX Researcher | 
+| Martha Alter Hines  | UX Researcher |
+| Aditi Paul  | UX Co-Lead | 
 | Maria Sailo | UX Co-Lead |
 | Tin Do  | Business Analyst | 
-| Kelly Choe   | Lead Designer | 
+
 
 Former Team members who have contributed to making the 2022 Internship happen
 | Name          | Role         |
 | ------------- | -------------|
 | Snigdha Behara  | UX delivery lead | 
 | Maricel Dizon  | UX Researcher | 
+| Michelle Tran  | UX Researcher | 
+| Kelly Choe   | Lead Designer | 
 
  
 ## 2021 Summer Internship (inaugural class)
