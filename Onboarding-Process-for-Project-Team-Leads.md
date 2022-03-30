@@ -14,9 +14,5 @@
     * Paste in their GitHub handle (copy it from roster)
 
 ## If they are a PM add them to the following additional resources
-  * Add them to 1Password
-    * Ask a member of the admin team
-  * Add a filter to the project's email account so that emails are forwarded to them
-  * Add them as a Maintainer on the Internship-write GitHub team
-    * Ask a member of the admin team
+* Use this issue [Onboard & Offboard: Product](https://github.com/hackforla/internship/issues/123)
 
