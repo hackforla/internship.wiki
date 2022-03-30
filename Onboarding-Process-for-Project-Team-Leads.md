@@ -13,6 +13,6 @@
     * Click the **Add a member** button
     * Paste in their GitHub handle (copy it from roster)
 
-## If they are a PM add them to the following additional resources
+## PM onboarding
 * Use this issue [Onboard & Offboard: Product](https://github.com/hackforla/internship/issues/123)
 
