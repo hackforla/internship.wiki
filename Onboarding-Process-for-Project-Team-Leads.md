@@ -4,6 +4,6 @@
 ### Use these issues
 
 * [Onboard & Offboard: General Team members](https://github.com/hackforla/internship/issues/153)
-* [Onboard and Offboard : UI/UX Lead](Onboard and Offboard : UI/UX Lead #124)
+* [Onboard and Offboard: UI/UX Lead](https://github.com/hackforla/internship/issues/124)
 * [Onboard & Offboard: Product](https://github.com/hackforla/internship/issues/123)
 
