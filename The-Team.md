@@ -11,7 +11,6 @@
 | Susan Zhuang  | UI Designer | 
 | Cherilyn Seetho  | UI Designer | 
 | Justin Lee  | UX Researcher | 
-| Martha Alter Hines  | UX Researcher |
 | Aditi Paul  | UX Co-Lead | 
 | Maria Sailo | UX Co-Lead |
 | Tin Do  | Business Analyst | 
