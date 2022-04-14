@@ -9,7 +9,8 @@
 - [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
 - [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
 
-## [What is the Hack for LA Internship Project?](Hack-for-LA-Internship-Project-Overview)
+## What is the Hack for LA Internship Project?
+- [Hack for LA Internship Project Overview](Hack-for-LA-Internship-Project-Overview)
 
 ## Onboarding
 
