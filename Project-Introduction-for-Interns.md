@@ -1,20 +1,13 @@
 # Welcome to the Internship Wiki!
 
-## Current Internships being offered for Summer 2022
-- [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
-- [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
-
-## Ask me anything Zoom sessions
-### Upcoming
--  none currently scheduled
-### Past
-- 2022-02-16 11:30am PST
-- 2022-02-21 6:00pm PST
-
-### More Details
+## Information for All Interns
 - [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
 - [IS22: AMA Slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit#slide=id.gea24f90547_0_3)
 - Learn more about Hack for LA by visiting our website [hackforla.org](https://hackforla.org)
+
+## Current Internships being offered for Summer 2022
+- [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
+- [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
 
 ## Introduction To The Project
 
@@ -47,3 +40,10 @@ Learning to handle varying levels of instruction and supervision from none to tl
 ## Onboarding
 
 [Onboarding Slides from IS22] coming soon
+
+## Ask me anything Zoom sessions
+### Upcoming
+-  none currently scheduled
+### Past
+- 2022-02-16 11:30am PST
+- 2022-02-21 6:00pm PST
