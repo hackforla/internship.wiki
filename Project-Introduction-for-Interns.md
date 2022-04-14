@@ -4,6 +4,7 @@
 - [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
 - [IS22: AMA Slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit#slide=id.gea24f90547_0_3)
 - Learn more about Hack for LA by visiting our website [hackforla.org](https://hackforla.org)
+- [Types of Meetings](https://github.com/hackforla/internship/wiki/Meetings#meetings-by-type)
 
 ## Current Internships being offered for Summer 2022
 - [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
