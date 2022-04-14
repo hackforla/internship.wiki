@@ -9,7 +9,7 @@
 - [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
   -  [Software Engineer Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers)
 - [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
-  -  [Software Engineer Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers)
+  -  [Project Manager Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers)
 
 ## What is the Hack for LA Internship Project?
 - [Hack for LA Internship Project Overview](Hack-for-LA-Internship-Project-Overview)
