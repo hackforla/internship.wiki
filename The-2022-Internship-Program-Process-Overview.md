@@ -39,18 +39,17 @@ Prepping for The IS22
   - Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
   - All scheduled interviews were held via Zoom between March 14th and 19th (1 interview was rescheduled for the 22nd)
 - Application Deadline Extention
-  - Reached out to Xroads with an extended deadline of April 3rd
-  - Further Extended the application deadline further to April 29th for Xroads
+  - 2022-03-18: Reached out to Xroads with an extended deadline of April 3rd
+  - 2022-04-08: Further Extended the application deadline to April 22th for Xroads
 - New Partner Outreach
   - Reached out to Windward school after Emily's introduction (sent both email and vmail, have not received response by 2022-04-20)
-- Reached out to Harvard-West Lake through the contact provided by Emily. They acknowledged and we are waiting for a meeting confirmation as  of April 20th
-- We sent out acceptance emails with acceptance letters attached on April 13th
-  - We used Mail Merge for the process
-  - There were a few glitches that we had to work around
-- 2 students from BWS have accepted our offers as of April 20th
-- a rising 10th grader reached out to us after our Service Hours presentation at BWS
-  - they are not eligible to join through the BWS process but the school is okay with us accepting them as an independent candidate
-  - emailed the candidate and waiting for a response as of April 20th
+  - Reached out to Harvard-West Lake through the contact provided by Emily. They acknowledged and we are working on setting up a meeting
+- Acceptance Emails
+  - We sent our acceptance emails with acceptance letters attached on April 13th using the google mail merge process
+  - 2 students from BWS have accepted our offers as of April 20th
+  - a rising 10th grader reached out to us after our Service Hours presentation at BWS
+    - they are not eligible to join through the BWS process but the school is okay with us accepting them as an independent candidate
+      - emailed the candidate and waiting for a response as of April 20th
 
 ## External Links
 - [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
