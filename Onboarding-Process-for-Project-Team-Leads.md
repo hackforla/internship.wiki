@@ -29,4 +29,4 @@
 * Link to project's Figma:
   *  [Internship Figma File](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file)
 * Link to project's Miro:
-  * We do not currently have one (April, 20th 2022)
+  * We do not have one as of April, 20th 2022
