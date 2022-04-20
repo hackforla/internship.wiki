@@ -9,7 +9,7 @@
 - [Google Drive](https://drive.google.com/drive/u/0/folders/1z3I2SLQzYWBHIypNZO-sTdSO0A8c5pvt)
 
 ### Research
-- [Overview](Overview)
+- [Research Output Overview](Research-Output-Overview)
 
 #### Additional Resources that don't have specific links
 - Zoom
