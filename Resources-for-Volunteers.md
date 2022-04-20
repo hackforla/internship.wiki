@@ -12,7 +12,7 @@
 - [Research Output Overview](Research-Output-Overview)
 
 ### Design
-- 
+- [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
 
 #### Additional Resources that don't have specific links
 - Zoom
