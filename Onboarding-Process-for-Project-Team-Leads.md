@@ -28,3 +28,5 @@
   * [GitHub Team URL](https://github.com/hackforla/internship)
 * Link to project's Figma:
   *  [Internship Figma File](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file)
+* Link to project's Miro:
+  * We do not currently have one (April, 20th 2022)
