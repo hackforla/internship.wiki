@@ -7,7 +7,7 @@
 * [Onboard and Offboard: UI/UX Lead](https://github.com/hackforla/internship/issues/124)
 * [Onboard & Offboard: Product](https://github.com/hackforla/internship/issues/123)
 
-### Resources for Onboarding
+# Resources for Onboarding
 
 * Name of project's Slack channel(s):
   * #internship
