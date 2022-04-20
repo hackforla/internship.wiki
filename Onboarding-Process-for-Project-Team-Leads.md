@@ -7,14 +7,24 @@
 * [Onboard and Offboard: UI/UX Lead](https://github.com/hackforla/internship/issues/124)
 * [Onboard & Offboard: Product](https://github.com/hackforla/internship/issues/123)
 
-### Resources for Onboarding 
-* Name of project's Slack channel(s)
-* Times/days of all your team's meetings
-* Team roster link
-* Name of project's 1password vault(s)
-* Project's HfLA email address(s)
-* Project's Google Drive link - old
-* Project's Google Drive link - new
-* Project's GitHub team URL (you likely won't know this, and we will help you find it)
-* Link to project Figma
-* Link to project Miro
+### Resources for Onboarding
+
+* Name of project's Slack channel(s):
+  * #internship
+* Meeting times:
+  * All-team meeting Thursdays: 10 am PST
+  * Research Meeting Tuesdays: 3 pm PST (only researchers need to attend)
+  * BA Meeting Tuesdays: 2 pm PST (only BA's need to attend)
+  * PM/Org Meetings Monday 9:30-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
+* Link to team roster:
+  * [Team Roster](https://docs.google.com/spreadsheets/d/1G6IgfvTdfnJRPbqxPkqfQ3dOSf8nvYqy0JVifhY6QdU/edit?usp=sharing)
+* Name of project's 1password vault(s):
+  * Internship Program
+* Project's HfLA email address(es):
+  * internship@hackforla.org
+* Project's Google Drive link:
+  * [Internship Shared Google Drive](https://drive.google.com/drive/folders/0ACgRrPVkhnrvUk9PVA)
+* Project's GitHub team URL:
+  * [GitHub Team URL](https://github.com/hackforla/internship)
+* Link to project's Figma:
+  *  [Internship Figma File](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file)
