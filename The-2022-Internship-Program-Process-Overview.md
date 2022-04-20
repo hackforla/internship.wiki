@@ -36,9 +36,18 @@ Prepping for The IS22
   - first application from Marlborough student on Monday February 21st
   - Received 4 BWS applications on Thursday February 24th
 - Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
-- All scheduled interviews were held via Zoom between March 14th and 19th (one was missed, and rescheduled for the 22nd)
+- All scheduled interviews were held via Zoom between March 14th and 19th (1 interview was rescheduled for the 22nd)
 - Reached out to Xroads with an extended deadline of April 3rd
 - Reached out to Windward school after Emily's introduction
+- Extended the application deadline further to April 29th for Xrdst 
+- Reached out to Harvard-West Lake through the contact provided by Emily. They acknowledged and we are waiting for a meeting confirmation as  of April 20th
+- We sent out acceptance emails with acceptance letters attached on April 13th
+  - We used Mail Merge for the process
+  - There were a few glitches that we had to work around
+- 2 students from BWS have accepted our offers as of April 20th
+- a rising 10th grader reached out to us after our Service Hours presentation at BWS
+  - they are not eligible to join through the BWS process but the school is okay with us accepting them as an independent candidate
+  - emailed the candidate and waiting for a response as of April 20th
 
 ## External Links
 - [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
