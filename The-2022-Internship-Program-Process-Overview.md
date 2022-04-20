@@ -35,11 +35,14 @@ Prepping for The IS22
 - Received student applications
   - first application from Marlborough student on Monday February 21st
   - Received 4 BWS applications on Thursday February 24th
-- Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
-- All scheduled interviews were held via Zoom between March 14th and 19th (1 interview was rescheduled for the 22nd)
-- Reached out to Xroads with an extended deadline of April 3rd
-- Reached out to Windward school after Emily's introduction
-- Extended the application deadline further to April 29th for Xrdst 
+- Interviews
+  - Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
+  - All scheduled interviews were held via Zoom between March 14th and 19th (1 interview was rescheduled for the 22nd)
+- Application Deadline Extention
+  - Reached out to Xroads with an extended deadline of April 3rd
+  - Further Extended the application deadline further to April 29th for Xroads
+- New Partner Outreach
+  - Reached out to Windward school after Emily's introduction (sent both email and vmail, have not received response by 2022-04-20)
 - Reached out to Harvard-West Lake through the contact provided by Emily. They acknowledged and we are waiting for a meeting confirmation as  of April 20th
 - We sent out acceptance emails with acceptance letters attached on April 13th
   - We used Mail Merge for the process
