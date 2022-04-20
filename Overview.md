@@ -15,4 +15,4 @@ This page will house all the research done by the Internship team.  It's current
 ### Research not yet started
 
 ### Template
-- [WIKI Template for Research](research-wiki-template)
+[WIKI Template for Research](research-wiki-template)
