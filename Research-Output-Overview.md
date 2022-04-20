@@ -1,4 +1,4 @@
-# Overview
+# Research Output Overview
 This page will house all the research done by the Internship team.  It's currently a work in progress; help us get all the current research onto the wiki
 
 ## Steps
