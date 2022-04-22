@@ -25,7 +25,7 @@
 * Project's Google Drive link:
   * [Internship Shared Google Drive](https://drive.google.com/drive/folders/0ACgRrPVkhnrvUk9PVA)
 * Project's GitHub team URL:
-  * [GitHub Team URL](https://github.com/hackforla/internship)
+  * [GitHub Team URL](https://github.com/orgs/hackforla/teams/internship)
 * Link to project's Figma:
   *  [Internship Figma File](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file)
 * Link to project's Miro:
