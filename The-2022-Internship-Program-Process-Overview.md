@@ -47,6 +47,11 @@ Prepping for The IS22
 - New Partner Outreach
   - Reached out to Windward school after Emily's introduction (sent both email and vmail, have not received response by 2022-04-20)
   - Reached out to Harvard-West Lake through the contact provided by Emily. They acknowledged and we are working on setting up a meeting
+  - UCLA students sent Bonnie emails asking for internship positions. Reached out to UCLA to figure out next steps
+    - 2022-04-01: First email sent to re-establish communication with UCLA on how to proceed with their students
+    - 2022-04-06: Confirmed which listing category to enlist on and requested to update and add new information to our listing on their website
+    - 2022-04-13: Received internship timeline from UCLA
+    - 2022-04-22: Received email from 1 UCLA student interested in internship
 - Acceptance Emails
   - We sent our acceptance emails with acceptance letters attached on April 13th using the google mail merge process
   - 2 students from BWS have accepted our offers as of April 20th
