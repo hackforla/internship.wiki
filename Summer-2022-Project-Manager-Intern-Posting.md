@@ -1,4 +1,4 @@
-# HackforLA.org/Project Manager Internship Posting
+# HackforLA.org Project Manager Internship Posting
 
 #### Eligibility
 Rising 10th, 11th, 12th, College-age alum
