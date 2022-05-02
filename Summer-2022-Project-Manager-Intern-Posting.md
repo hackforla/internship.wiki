@@ -2,7 +2,7 @@
 [Insert text here]
 
 #### Eligibility
-Current 10th, 11th, 12th, College-age alum
+Rising 10th, 11th, 12th, College-age alum
 
 #### Industry
 Tech/Nonprofit
