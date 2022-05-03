@@ -21,7 +21,7 @@ Prepping for The IS22
   - [IS22: Software Engineering Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/19DLscC5-2Cz9yfeKglQh3q2wkIu5TDXt60xNl18sFT8/edit#gid=0)
   - [IS22: Project Management Interns Weekly meeting schedule](https://docs.google.com/spreadsheets/d/172QH39zGVn6AYhEUelWz9EsBr6mSEH1zg-yHeMB8Pm0/edit#gid=0)
 - Created draft of [IS22 Timeline/Milestones](https://docs.google.com/spreadsheets/d/1rELYpwDNs_HQSkQvjr0JX2UmHBSKJD6PT1XXoHk9Phs/edit#gid=0)
-- Created new [meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)and descriptions of what each type of meeting is about
+- Created new [Meetings page](Meetings) that will have links to role specific meeting pages (volunteers, pm interns, engineering interns)and descriptions of what each type of meeting is about
 - Reached out to potential partners (link to the issue)
   - CrossRoads and Marlborough showed interest
   - Created a [list](https://docs.google.com/document/d/1U1CS6lDg-buD72dSHBn24gXxepyrqliF7919UWOI1jM/edit) of requirements from BWS's application process with their permission
@@ -31,22 +31,24 @@ Prepping for The IS22
   - Created [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
   - Created an [AMA slide deck](https://docs.google.com/presentation/d/1Uy3c1ZbWbytllA1KqL4pu3LI5ma8IDxwLQSjRe3h0g0/edit) to use if necessary
   - Held AMAs
-    - 2022-02-16 Wednesday 1 pm PST for BWS (two BWS students attended)
-    - 2022-02-21 Monday 6 pm (1 Marlborough student and 2 BWS students attended)
+    - 2022-02-16, Wednesday, 1 pm PST for BWS (two BWS students attended)
+    - 2022-02-21, Monday, 6 pm (1 Marlborough student and 2 BWS students attended)
 - Received student applications
-  - first application from Marlborough student on Monday February 21st
-  - Received 4 BWS applications on Thursday February 24th
-  - Received the independent BWS student's application on Wendesdy April 20th
+  - first application from Marlborough student on Monday, February 21st
+  - Received 4 BWS applications on Thursday, February 24th
+  - Received the independent BWS student's application on Wednesday, April 20th
 - Interviews
   - Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
   - All scheduled interviews were held via Zoom between March 14th and 19th (1 interview was rescheduled for the 22nd)
-- Application Deadline Extention
-  - 2022-03-18: Reached out to Xroads with an extended deadline of April 3rd
-  - 2022-04-08: Further Extended the application deadline to April 22th for Xroads
+- Application Deadline Extension
+  - 2022-03-18: Reached out to Xrds with an extended deadline of April 3rd
+  - 2022-04-08: Further Extended the application deadline to April 22nd for Xrds
   - 2022-04-25: Have not received any applications from Xrds
 - New Partner Outreach
   - Reached out to Windward school after Emily's introduction (sent both email and vmail, have not received response by 2022-04-20)
-  - Reached out to Harvard-West Lake through the contact provided by Emily. They acknowledged and we are working on setting up a meeting
+  - Reached out to Harvard-West Lake through the contact provided by Emily. Bonnie met with HW Works director and agreed to send details of all HfLA opportunities.  
+    - 2022-05-02: Created and sent [HfLA: workforce development opportunities for HW](https://docs.google.com/document/d/1SR-KjiH48Ii0A-JfMTYTcs3_j43AMEfkyCUjJMJ582w/edit) 
+    - 2022-05-02: Created and sent [HfLA IS22: 2022 Summer Internship Application Process](https://docs.google.com/document/d/15GIGTjLbymzz7OYjJ_UUHYOvBS15pwGVrCTscDeP2zw/edit) overview
   - UCLA students sent Bonnie emails asking for internship positions. Reached out to UCLA to figure out next steps
     - 2022-04-01: First email sent to re-establish communication with UCLA on how to proceed with their students
     - 2022-04-06: Confirmed which listing category to enlist on and requested to update and add new information to our listing on their website
@@ -56,8 +58,9 @@ Prepping for The IS22
   - We sent our acceptance emails with acceptance letters attached on April 13th using the google mail merge process
   - 2 students from BWS have accepted our offers as of April 20th
   - a rising 10th grader reached out to us after our Service Hours presentation at BWS
-    - they are not eligible to join through the BWS process but the school is okay with us accepting them as an independent candidate
+    - they are not eligible to join through the BWS process.  The school is okay with us accepting them as an independent candidate
       - emailed the candidate and waiting for a response as of April 20th (Please check under Received student applications)
+
 
 ## External Links
 - [website for BWS internship](http://www.bwscampus.com/alumni/career-resources/summer-internship-opportunities)
