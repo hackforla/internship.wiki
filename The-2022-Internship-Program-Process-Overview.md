@@ -46,7 +46,7 @@ Prepping for The IS22
   - 2022-04-25: Have not received any applications from Xrds
 - New Partner Outreach
   - Reached out to Windward school after Emily's introduction (sent both email and vmail, have not received response by 2022-04-20)
-  - Reached out to Harvard-West Lake through the contact provided by Emily. Bonnie met with HW Works director and agreed to send details of all HfLA opportunities.  
+  - Reached out to Harvard-Westlake through the contact provided by Emily. Bonnie met with HW Works director and agreed to send details of all HfLA opportunities.  See [HW/Internship Communication log](https://github.com/hackforla/internship/issues/175) issue
     - 2022-05-02: Created and sent [HfLA: workforce development opportunities for HW](https://docs.google.com/document/d/1SR-KjiH48Ii0A-JfMTYTcs3_j43AMEfkyCUjJMJ582w/edit) 
     - 2022-05-02: Created and sent [HfLA IS22: 2022 Summer Internship Application Process](https://docs.google.com/document/d/15GIGTjLbymzz7OYjJ_UUHYOvBS15pwGVrCTscDeP2zw/edit) overview
   - UCLA students sent Bonnie emails asking for internship positions. Reached out to UCLA to figure out next steps
