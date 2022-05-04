@@ -1,7 +1,7 @@
 # HackforLA.org Software Engineer Internship Posting
 
 #### Eligibility
-Rising 10th, 10th, 11th, 12th, College Student, or College Age alumn of Brentwood, Marlborough and Crossroads Schools
+Rising 10th, 10th, 11th, 12th, College Student, or College Age alum of Brentwood, Marlborough and Crossroads Schools, UCLA Cognitive Science Students
 
 #### Industry
 Tech/Nonprofit
