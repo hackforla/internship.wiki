@@ -72,7 +72,7 @@ As a Hack for LA Software Engineer Intern, your tasks will include coding, debug
 * Take initiative, conduct research and know when to ask for guidance
 * Work with team members who have varying levels of availability and priorities
 * Collaborate with people of all ages and skills
-* Create professional documentation and visual assets
+* Create professional documentation and visual assets, including, but not limited to [making guides](https://github.com/hackforla/internship/wiki/Making-a-guide)
 * Get hands-on exposure and manage multiple reporting structures and styles
 * Network outside your department
 * Find mentors
