@@ -60,7 +60,7 @@ As a Hack for LA Software Engineer Intern, your tasks will include coding, debug
 * Experience and/or interest in Computer Science
 * General understanding or interest in/of key design principles (Front End)
 * Proficiency or interest in learning HTML, CSS, JavaScript and jQuery
-  * If you don't already know JavaScript, please see our [IS22:SI Prework page]
+  * If you don't already know JavaScript, please see our [IS22:SI Prework page](https://github.com/hackforla/internship/wiki/IS22:SI-Prework-page)
 * Experience or interest in graphic design applications such as Figma (Front End)
 * Experience or interest in responsive and adaptive design
 * Good problem-solving skills
