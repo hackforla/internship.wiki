@@ -26,6 +26,9 @@ In fact, the less you know about a process or practice, the better.  Experts oft
 Helps you connect with other project leads that can provide mentorship & practice taking inventory
 
 ## Where to start
+[GP: How to Gather Examples and Interview Teams](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/)
+
+### Finding Examples
 We will teach you how to find the content in 
 * GitHub:
   * Wiki
@@ -33,7 +36,7 @@ We will teach you how to find the content in
   * Project Board link cards
 * Slack
 
-## How to get Mentors to talk to you
+### How to get Mentors to talk to you
 * Busy people who have their own work to do are sometimes hard to reach.  We will teach you the winning soft skills that will make you successful at this task and in your career.
 * We provide help with what questions will move the conversation forward.
 
