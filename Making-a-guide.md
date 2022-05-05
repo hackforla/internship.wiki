@@ -44,7 +44,7 @@ We will teach you how to find the content in
 Sometimes guide issues are passed from volunteer to volunteer, with each new assignee moving it forward a little more.
 
 # But I really want to spend all my time coding!
-There are lots of opportunities to code things (from classes, to boot camps, etc.).  There are very few opportunities to work directly with Senior Tech Leads on making instructions and documentation and then proving it out.  And getting that real world knowledge that is a big part of being a successful coder.
+There are lots of opportunities to code things (from classes, to boot camps, etc.).  There are very few opportunities to work directly with Senior Tech Leads on making instructions and documentation and then testing the instructions with real users (usually involves coding).  And getting that real world knowledge is a big part of being a successful coder.  
 
 ## Example 
 The Docker guide issue requires the person writing it to do some or all of the following:
