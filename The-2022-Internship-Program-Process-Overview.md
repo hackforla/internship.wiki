@@ -49,6 +49,8 @@ Prepping for The IS22
   - Reached out to Harvard-Westlake through the contact provided by Emily. Bonnie met with HW Works director and agreed to send details of all HfLA opportunities.  See [HW/Internship Communication log](https://github.com/hackforla/internship/issues/175) issue
     - 2022-05-02: Created and sent [HfLA: workforce development opportunities for HW](https://docs.google.com/document/d/1SR-KjiH48Ii0A-JfMTYTcs3_j43AMEfkyCUjJMJ582w/edit) 
     - 2022-05-02: Created and sent [HfLA IS22: 2022 Summer Internship Application Process](https://docs.google.com/document/d/15GIGTjLbymzz7OYjJ_UUHYOvBS15pwGVrCTscDeP2zw/edit) overview
+    - 2022-04-22: Received email from 1 HW student interested in internship
+    - 2022-05-02: Received email from 1 HW student interested in service hours opportunities
   - UCLA students sent Bonnie emails asking for internship positions. Reached out to UCLA to figure out next steps
     - 2022-04-01: First email sent to re-establish communication with UCLA on how to proceed with their students
     - 2022-04-06: Confirmed which listing category to enlist on and requested to update and add new information to our listing on their website
