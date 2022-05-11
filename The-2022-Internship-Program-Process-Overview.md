@@ -37,13 +37,20 @@ Prepping for The IS22
   - first application from Marlborough student on Monday, February 21st
   - Received 4 BWS applications on Thursday, February 24th
   - Received the independent BWS student's application on Wednesday, April 20th
+  - Received application from Bolsa Grande High School student (for the PM role) on Friday, April 29th
+  - Received application from a UCLA student on Wednesday, May 4th
+  - Received application from a HW student on Wednesday, May 4th
 - Interviews
   - Set up Calendly for intern interviews and sent emails to each student asking them to book a slot
   - All scheduled interviews were held via Zoom between March 14th and 19th (1 interview was rescheduled for the 22nd)
+  - Interviewed independent BWS canditate on Saturday, April 30th
+  - Interviewed Princeton Candidate on Tuesday, May 3rd
+  - Interviewed Bolsa Grande High School candidate on Saturday, May 7th
 - Application Deadline Extension
   - 2022-03-18: Reached out to Xrds with an extended deadline of April 3rd
   - 2022-04-08: Further Extended the application deadline to April 22nd for Xrds
   - 2022-04-25: Have not received any applications from Xrds
+  - 2022-04-26: Informed that no students have applied
 - New Partner Outreach
   - Reached out to Windward school after Emily's introduction (sent both email and vmail, have not received response by 2022-04-20)
   - Reached out to Harvard-Westlake through the contact provided by Emily. Bonnie met with HW Works director and agreed to send details of all HfLA opportunities.  See [HW/Internship Communication log](https://github.com/hackforla/internship/issues/175) issue
