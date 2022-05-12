@@ -14,7 +14,7 @@
 
 - Letterhead (links)
 - Email signature (links)
-![image](https://user-images.githubusercontent.com/37763229/168136883-fa6e5d76-05aa-4bae-9d59-d737781bdc61.png)
+  - ![image](https://user-images.githubusercontent.com/37763229/168136883-fa6e5d76-05aa-4bae-9d59-d737781bdc61.png)
 
 ## Relevant Issues:
 
