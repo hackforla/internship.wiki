@@ -10,6 +10,7 @@
 | Grace Amaogu  | Product Manager | 
 | Susan Zhuang  | UI Designer | 
 | Prakhar Singh  | UI/UX Designer | 
+| Alejandra Arevalo  | UI/UX Designer | 
 | Cherilyn Seetho  | UI Designer | 
 | Justin Lee  | UX Researcher | 
 | Aditi Paul  | UX Co-Lead | 
