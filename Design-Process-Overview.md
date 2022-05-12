@@ -6,7 +6,7 @@
 ## What needs to be done:
 
 - We need a color palette
-- We need a design system
+- We need a [design system](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A11)
 - We need a website
 
 
