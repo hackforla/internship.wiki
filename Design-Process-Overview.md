@@ -1,8 +1,11 @@
 ## Where are in the design process:
-### Logo and Favicon
-- We have a finished logo: <img width="482" alt="Finalized Logo" src="https://user-images.githubusercontent.com/29762834/165822892-edadce5d-9c69-42e1-80d3-ec18e7b37fa4.png" width=50px>
+### Logo & Favicon
+- Logo <img width="482" alt="Finalized Logo" src="https://user-images.githubusercontent.com/29762834/165822892-edadce5d-9c69-42e1-80d3-ec18e7b37fa4.png" width=50px>
+- Favicon
 - We used usabilityhub to test out two versions.  See [Usability testing for Logo design
 ](https://github.com/hackforla/internship/issues/151) issue for details
+
+### Favicon
 
 ## What needs to be done:
 
