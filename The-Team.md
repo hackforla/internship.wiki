@@ -13,7 +13,6 @@
 | Alejandra Arevalo  | UI/UX Designer | 
 | Cherilyn Seetho  | UI Designer | 
 | Christine El Ouardani  | UX Co-Lead | 
-| Justin Lee  | UX Researcher | 
 | Aditi Paul  | UX Co-Lead | 
 | Maria Sailo | UX Co-Lead |
 | Tin Do  | Business Analyst | 
@@ -26,6 +25,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Maricel Dizon  | UX Researcher | 
 | Michelle Tran  | UX Researcher | 
 | Kelly Choe   | Lead Designer | 
+| Justin Lee  | UX Researcher | 
 
  
 ## 2021 Summer Internship (inaugural class)
