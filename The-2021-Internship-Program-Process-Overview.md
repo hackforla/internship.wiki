@@ -21,7 +21,7 @@
 * Drafted response to the BWS Sponsor Reflection Form and replied
   * Created and Included links to summaries from all the LinkedIn profiles we helped the Interns create
     - [IS21: Project Management Intern Value Delivered](https://docs.google.com/document/d/1-JhAoQ_ADknihfhLct_5kOmulzjpp_QllwL0lUt7UtU/edit)
-    - [IS21: Project Management Intern Value Delivered](https://docs.google.com/document/d/1PXbjABAcwpb8_83PicPHISxU9IsNXasX0yTVB6iMdck/edit#heading=h.mco89j8thjktas)
+    - [IS21: UI/UX and Software Engineering Intern Value Delivered](https://docs.google.com/document/d/1PXbjABAcwpb8_83PicPHISxU9IsNXasX0yTVB6iMdck/edit#heading=h.mco89j8thjktas)
 * Conducted weekly 1-on-1 coaching meetings with each Intern.  These meetings covered soft skills during the first half of the internship and then Linkedin writing and profile building in the second half.
 * Executed Steps in the [Research Plan](https://github.com/hackforla/internship/wiki/Research-Process#research-plan-1)
   * Conducted exit interviews and research with Interns
