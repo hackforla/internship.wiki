@@ -12,6 +12,7 @@
 | Prakhar Singh  | UI/UX Designer | 
 | Alejandra Arevalo  | UI/UX Designer | 
 | Cherilyn Seetho  | UI Designer | 
+| Christine El Ouardani  | UX Co-Lead | 
 | Justin Lee  | UX Researcher | 
 | Aditi Paul  | UX Co-Lead | 
 | Maria Sailo | UX Co-Lead |
