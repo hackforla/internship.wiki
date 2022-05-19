@@ -13,6 +13,7 @@
 - We need a color palette
 - We need a [design system](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A11)
 - We need a website
+- Finish the Brand Book.  See [Brand Book Overview](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
 
 
 ## Current Branded Assets:
