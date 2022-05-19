@@ -9,7 +9,8 @@
 
 #### Logo without Tagline
 
-#### Additional variations of logo
+#### Additional variations of logo for placement on other websites or printed materials
+- Work is in the prioritized Backlog [Comparative Research: logos in sponsorship section of other websites](https://github.com/hackforla/internship/issues/173)
 
 ### Desktop Screens
 - not yet started
