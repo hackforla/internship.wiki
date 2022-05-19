@@ -15,6 +15,9 @@
 ### Design
 - [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
 
+### Development
+- [If you see a security update warning Internship GitHub](https://github.com/hackforla/internship/wiki/Security-Updates)
+
 #### Additional Resources that don't have specific links
 - Zoom
 - 1 Password
