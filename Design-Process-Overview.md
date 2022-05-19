@@ -4,7 +4,7 @@
 ![image](https://user-images.githubusercontent.com/37763229/169384495-bdaf196d-535b-47db-baba-893d5bd203e4.png)
 
 
-### Logo
+### Logo ([Logo on Mobile and Desktop](https://github.com/hackforla/internship/wiki/Design-System:-Mobile-and-Desktop)
 <img width="482" alt="Finalized Logo" src="https://user-images.githubusercontent.com/29762834/165822892-edadce5d-9c69-42e1-80d3-ec18e7b37fa4.png" width=50px>
 
 ### Favicon ([Favicon History](https://github.com/hackforla/internship/wiki/Design-System:-Favicon))
