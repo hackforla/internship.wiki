@@ -8,3 +8,6 @@ Design System: Palette
 ## History
 - Work with Cherilyn, see all the comments to understand how it evolved [#132](https://github.com/hackforla/internship/issues/132
 - Latest work by Cherilyn, see issue [#132 comment, palette C](https://github.com/hackforla/internship/issues/132#issuecomment-1118852137)
+
+## Remaining work
+- We need to revise the logo to match the color palette and add a complimentary green to our palette
