@@ -4,7 +4,7 @@
    My estimated ETA for completing this issue:
     ```
 
-- Progress Reports: Copy the below and put it in the issue once you have been assigned to the issue at least 5 days (we check weekly), or sooner if you have something to report.  If you finish this issue before 5 days are reached, Yeah!!, do it on your next issue.  This update should be done every week for every issue.  
+- Progress Reports: Copy the below and put it in the issue once you have been assigned to the issue at least 5 days (we check weekly), or sooner if you have something to report.  If possible, try to update before team meeting (it makes the meetings go faster).  If you finish this issue before 5 days are reached, Yeah!!, do it on your next issue.  This update should be done every week for every issue.  
     ```
     Provide Update
     1. Progress
