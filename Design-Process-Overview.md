@@ -8,7 +8,7 @@
 <img width="482" alt="Finalized Logo" src="https://user-images.githubusercontent.com/29762834/165822892-edadce5d-9c69-42e1-80d3-ec18e7b37fa4.png" width=50px>
 
 ### Favicon ([Favicon History](https://github.com/hackforla/internship/wiki/Design-System:-Favicon))
-Favicon ![Favicon](https://user-images.githubusercontent.com/37763229/168140760-84726278-f74c-421b-8782-4ad998b98098.png)
+![Favicon](https://user-images.githubusercontent.com/37763229/168140760-84726278-f74c-421b-8782-4ad998b98098.png)
 
 ### Email signature ([Design-System:-Email-Signature](https://github.com/hackforla/internship/wiki/Design-System:-Email-Signature))
 ![image](https://user-images.githubusercontent.com/37763229/168136883-fa6e5d76-05aa-4bae-9d59-d737781bdc61.png)
