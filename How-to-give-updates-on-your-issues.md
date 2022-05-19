@@ -1,6 +1,5 @@
 - Estimate: Copy the below and put it in the "good first issue" that you picked.
- Check this box when you have completed this task so that we can identify if you understood the instructions and know what to do on all subsequent issues upon assignment.
-    ```
+     ```
    Availability for this week:
    My estimated ETA for completing this issue:
     ```
