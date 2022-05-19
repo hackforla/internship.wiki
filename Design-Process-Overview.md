@@ -4,11 +4,10 @@
 - Favicon ![Favicon](https://user-images.githubusercontent.com/37763229/168140760-84726278-f74c-421b-8782-4ad998b98098.png)
 - [Favicon History](https://github.com/hackforla/internship/wiki/Design-System:-Favicon)
 
-### Favicon
+### Color Palette
+- See [Design System: Color Palette](https://github.com/hackforla/internship/wiki/Design-System:-Palette)
 
 ## What needs to be done:
-
-- We need a color palette
 - We need a [design system](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A11)
 - We need a website
 - Finish the Brand Book.  See [Brand Book Overview](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
