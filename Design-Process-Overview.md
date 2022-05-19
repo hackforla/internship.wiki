@@ -5,6 +5,7 @@
 - [Favicon History](https://github.com/hackforla/internship/wiki/Design-System:-Favicon)
 
 ### Color Palette
+- 
 - See [Design System: Color Palette](https://github.com/hackforla/internship/wiki/Design-System:-Palette)
 
 ## What needs to be done:
