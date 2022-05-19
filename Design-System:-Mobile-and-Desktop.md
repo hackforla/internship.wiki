@@ -1,10 +1,18 @@
-Design System: Mobile and Desktop
+## Design System: Mobile and Desktop
 
+### Logo
+<img width="482" alt="Finalized Logo" src="https://user-images.githubusercontent.com/29762834/165822892-edadce5d-9c69-42e1-80d3-ec18e7b37fa4.png" width=50px>
 
-## Figma 
+### Desktop Screens
+- not yet started
+
+### Mobile Screens
+- not yet started
+
+#### Figma 
 - [Figma, Mobile and Desktop test](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A26) 
 
-## History
+#### History
 - [Figma, Color Mood Board Presentation, 2022-05-02](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A17) 
 - Current Issue [#170](https://github.com/hackforla/internship/issues/170)
 
