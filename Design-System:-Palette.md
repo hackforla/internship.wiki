@@ -1,5 +1,7 @@
 Design System: Palette
 
+![image](https://user-images.githubusercontent.com/37763229/169384495-bdaf196d-535b-47db-baba-893d5bd203e4.png)
+
 ## Figma 
 - [Figma, Color Mood Board Presentation, 2022-05-02](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A17) 
 - 
