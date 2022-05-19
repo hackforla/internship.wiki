@@ -12,7 +12,7 @@
   - Date and Times: Mondays, Tuesdays, Wednesdays & Thursdays at 11am*
 
 ### Weekly Meetings
-- [1-on-1 Soft Skills Coaching](Soft-Skills-Coaching)
+- [1-on-1 Soft Skills Coaching](https://github.com/hackforla/internship/wiki/Meetings:-Soft-Skills-Coaching)
   - Length: 15-30 min
   - Frequency: weekly
   - Date and Times: To be negotiated with Intern and Mentor
