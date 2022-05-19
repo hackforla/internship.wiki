@@ -10,4 +10,4 @@ Design System: Palette
 - Latest work by Cherilyn, see issue [#132 comment, palette C](https://github.com/hackforla/internship/issues/132#issuecomment-1118852137)
 
 ## Remaining work
-- We need to revise the logo to match the color palette and add a complimentary green to our palette
+- We need to add a green (similar to the green of the logo but more suited) and the Gray from our logo to our palette and revise the logo to match
