@@ -21,7 +21,7 @@ Welcome to the internship team overview! This guide will help get you up to spee
 1. PM/Org Meetings Monday 9:30-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
 
 ### Role
-- Research
+- [Research](Research)
 - [Design](https://github.com/hackforla/internship/wiki/Role:-Design)
 - Product
 - Business Analyst / Data Science
