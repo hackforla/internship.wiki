@@ -6,7 +6,7 @@
 ## Internship only meetings
 (The meeting times are in Pacific Time)
 ### Daily Meetings
-- [Stand up](What-is-Stand-Up)
+- [Stand up](https://github.com/hackforla/internship/wiki/Meeting:-Stand-Up)
   - Length: 15-30 min
   - Frequency: 4 times a week
   - Date and Times: Mondays, Tuesdays, Wednesdays & Thursdays at 11am*
