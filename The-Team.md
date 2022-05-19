@@ -8,7 +8,7 @@
 | Seena Iype  | Product Manager |
 | Bilkish Gautham  | Product Manager | 
 | Grace Amaogu  | Product Manager | 
-| Annie Troung | Product Manager |
+| Annie Truong | Product Manager |
 | Prakhar Singh  | UI/UX Designer | 
 | Alejandra Arevalo  | UI/UX Designer | 
 | Christine El Ouardani  | UX Co-Lead | 
