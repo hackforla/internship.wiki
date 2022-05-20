@@ -31,3 +31,6 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 ### Presentation of Findings	
 
 ### Action Items Spreadsheet
+
+#### Issues that are dependent on Research being completed
+- [Write guidance for how to make recommendations for interns](https://github.com/hackforla/internship/issues/47)
