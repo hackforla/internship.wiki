@@ -14,15 +14,6 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 ## Current Status
 
 ## Outstanding task items
-- [x] Develop a research plan draft 
-   - [ ] make a copy of the template
-   - [ ] Use guide to customize the document
-- [ ] Brainstorm questions
-- [ ] Draft a interview questions and guide
-- [ ] Create new issues for the following
-   - [ ] Schedule meetings with HfLA volunteers
-   - [ ] Conduct Interviews and transcribe
-   - [ ] Generate insights
 
 ## Assets
 
