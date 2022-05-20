@@ -14,6 +14,7 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 ## Current Status
 
 ## Outstanding task items
+- See Issue [Research Plan: LinkedIn Recommendation #147](https://github.com/hackforla/internship/issues/147)
 
 ## Assets
 - [WIP: List of people who have Hack For LA on their LinkedIn Profile](https://docs.google.com/spreadsheets/d/1LITkDq6XewgI-GoDyCRZaHZf8Jx3O8gnoeFXGDhCAws/edit#gid=0) - Includes: recommendation (y/n), peer/supervisor
