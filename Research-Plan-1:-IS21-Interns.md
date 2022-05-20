@@ -13,6 +13,7 @@
 ## Current Status
 
 ## Outstanding task items
+- [Finish Research Plan 1](https://github.com/hackforla/internship/issues/53) - the presentation of findings slide deck needs to be updated to match the new slide template and logo.  Currently in the Icebox because templates are not completed.
 
 ## Assets
 
