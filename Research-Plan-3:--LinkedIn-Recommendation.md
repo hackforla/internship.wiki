@@ -34,3 +34,6 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 
 #### Issues that are dependent on Research being completed
 - [Write guidance for how to make recommendations for interns #47](https://github.com/hackforla/internship/issues/47)
+
+### Related Issues
+- [feature: RP3](https://github.com/hackforla/internship/labels/feature%3A%20RP3)
