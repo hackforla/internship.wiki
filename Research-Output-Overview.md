@@ -10,10 +10,15 @@ This page will house all the research done by the Internship team.  It's current
 1. Link the new page under the relevant section of Research Documents 
 
 ## Research Documents
+
 #### Completed Research
+
 #### In Progress Research
 - [LinkedIn Recommendations](https://github.com/hackforla/internship/wiki/Research:-LinkedIn-Recommendations)
+
 #### Research being audited
+-[Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
+
 #### Research not yet started
 
 ## Template
