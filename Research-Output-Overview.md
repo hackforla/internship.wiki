@@ -19,6 +19,7 @@ This page will house all the research done by the Internship team.  It's current
 #### Research being audited
 - [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
+- [Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
 
 #### Research not yet started
 - [IP: Personas - User Stories and Journeys [Template with examples]](https://docs.google.com/document/d/1B1ZQN4DOkNukcVQefCQpT9AfkUVaIDf1QQQVHf_gFQg/copy) - A list of persons can be found in this document and we will need research plans to be able to create them
