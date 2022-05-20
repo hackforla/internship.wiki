@@ -17,7 +17,7 @@ This page will house all the research done by the Internship team.  It's current
 - [LinkedIn Recommendations](https://github.com/hackforla/internship/wiki/Research:-LinkedIn-Recommendations)
 
 #### Research being audited
--[Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
+- [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 
 #### Research not yet started
 
