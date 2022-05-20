@@ -1,0 +1,33 @@
+# Research Plan 1: IS21 Interns
+
+## Research Date: 
+
+## Summary of Research 
+
+### Question
+
+### Purpose
+
+### Methods
+
+## Current Status
+
+## Outstanding task items
+
+## Assets
+
+### Research Plan (including Audience Identification documentation)
+- [Research Plan](https://docs.google.com/document/d/1t98oH0tAFTsiRm8QI75l93thdwjTxQMvXigmVFs7AbA/edit)
+
+### Scripts
+
+### Interview recordings & Transcripts
+
+### Synthesis (Miro or Figjam)
+- [Interview Synthesis Sheet](https://docs.google.com/spreadsheets/d/1j7DJltYPago3pZy_M-H_H_jBwOrBu6AN2LavTWTy2JU/edit#gid=1530446346)
+
+### Presentation of Findings	
+- [Research Slide deck](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit)
+- [Personas, User Stories and Journeys issue](https://github.com/hackforla/internship/issues/30) - change this out for the finished doc when done
+
+### Action Items Spreadsheet
