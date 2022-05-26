@@ -22,7 +22,8 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
 - [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention]
 - [Research Plan 5: Brand / website Audience Alignment]
-- [Research Plan 6: Onboarding]
+- [Research Plan 6: Onboarding Interns]
+- [Research Plan 6: Onboarding Team members]
 
 
 #### Research not yet started
