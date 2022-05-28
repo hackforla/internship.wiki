@@ -16,6 +16,12 @@
 
 ## Outstanding task items
 
+---
+### Related Wiki Pages
+- [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
+- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
+
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
