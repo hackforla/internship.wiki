@@ -21,7 +21,7 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
 - [Research Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
 - [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention](https://github.com/hackforla/internship/wiki/Research-Plan-4:-Hypothesis:-HfLA-Internship-leads-to-stem-retention)
-- [Research Plan 5: Brand / website Audience Alignment]
+- [Research Plan 5: Brand / website Audience Alignment](https://github.com/hackforla/internship/wiki/Research-Plan-5:-Brand---website-Audience-Alignment)
 - [Research Plan 6: Onboarding Interns]
 - [Research Plan 7: Onboarding Team members]
 
