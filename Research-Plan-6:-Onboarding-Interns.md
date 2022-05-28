@@ -11,6 +11,8 @@
 ### Methods
 
 ## Current Status
+## All Issues
+- Label: [Feature: RP6](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22feature%3A+RP6%22+is%3Aclosed)
 
 ## Outstanding task items
 
