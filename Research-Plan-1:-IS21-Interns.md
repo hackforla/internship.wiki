@@ -34,3 +34,8 @@
 - [Personas, User Stories and Journeys issue](https://github.com/hackforla/internship/issues/30) - change this out for the finished doc when done
 
 ### Action Items Spreadsheet
+---
+### Related Wiki Pages
+- [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
+- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
