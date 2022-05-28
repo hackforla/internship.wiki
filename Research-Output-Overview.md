@@ -39,3 +39,7 @@ This page will house all the research done by the Internship team.  It's current
 
 ## Template
 [WIKI Template for Research](research-wiki-template)
+
+---
+### Related Wiki Pages
+- [Research Home page](Research)
