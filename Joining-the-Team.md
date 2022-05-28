@@ -26,7 +26,3 @@ Welcome to the internship team overview! This guide will help get you up to spee
 - Product
 - Business Analyst / Data Science
 - Developer
-
----
-### Related Wiki Pages
-- [Research Home page](Research)
