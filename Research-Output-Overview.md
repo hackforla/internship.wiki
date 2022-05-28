@@ -16,6 +16,12 @@ This page will house all the research done by the Internship team.  It's current
 #### In Progress Research
 - [LinkedIn Recommendations](https://github.com/hackforla/internship/wiki/Research:-LinkedIn-Recommendations)
 
+---
+### Related Wiki Pages
+- [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
+- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
+
 #### Research being audited
 - [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
