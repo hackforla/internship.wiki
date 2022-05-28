@@ -28,6 +28,8 @@ This page will house all the research done by the Internship team.  It's current
 
 #### Research not yet started
 - [IP: Personas - User Stories and Journeys [Template with examples]](https://docs.google.com/document/d/1B1ZQN4DOkNukcVQefCQpT9AfkUVaIDf1QQQVHf_gFQg/copy) - A list of persons can be found in this document and we will need research plans to be able to create them
+### Issue Links
+- [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
 
 ## Template
 [WIKI Template for Research](research-wiki-template)
