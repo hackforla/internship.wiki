@@ -19,7 +19,7 @@
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-- (https://docs.google.com/document/d/15jkt2K0k3amrMMCHopNwurRrZpFyXDFhsjZ1YZ0qP9o/edit)
+- [Research Plan](https://docs.google.com/document/d/15jkt2K0k3amrMMCHopNwurRrZpFyXDFhsjZ1YZ0qP9o/edit)
 
 ### Scripts
 
