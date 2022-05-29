@@ -30,8 +30,10 @@
 - [Interview Synthesis Sheet](https://docs.google.com/spreadsheets/d/1j7DJltYPago3pZy_M-H_H_jBwOrBu6AN2LavTWTy2JU/edit#gid=1530446346)
 
 ### Presentation of Findings	
-- [Research Slide deck](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit)
+- [Research Slide Deck](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit)
+- [Research Slide Deck Appendix](https://docs.google.com/presentation/d/1BbSJckVD6eADkm4t1w551u4kqKp1ZBWnXDgecGaY4JE/edit#slide=id.geffd08cc61_0_0)
 - [Personas, User Stories and Journeys issue](https://github.com/hackforla/internship/issues/30) - change this out for the finished doc when done
+
 
 ### Action Items Spreadsheet
 ---
