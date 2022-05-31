@@ -24,5 +24,5 @@ Welcome to the internship team overview! This guide will help get you up to spee
 - [Research](Research)
 - [Design](https://github.com/hackforla/internship/wiki/Role:-Design)
 - Product
-- Business Analyst / Data Science
+- [Business Analyst / Data Science](Business-Analyst-Data-Science)
 - Developer
