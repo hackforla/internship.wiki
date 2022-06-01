@@ -9,12 +9,13 @@
 | Bilkish Gautham  | Product Manager | 
 | Grace Amaogu  | Product Manager | 
 | Annie Truong | Product Manager |
+| Elizabeth Pierotti | Product Manager | 
 | Prakhar Singh  | UI/UX Designer | 
 | Alejandra Arevalo  | UI/UX Designer | 
-| Christine El Ouardani  | UX Co-Lead | 
-| Aditi Paul  | UX Co-Lead | 
-| Maria Sailo | UX Co-Lead |
+| Christine El Ouardani  | UX Lead | 
+| Aditi Paul  | UX Researcher | 
 | Tin Do  | Business Analyst | 
+
 
 
 Former Team members who have contributed to making the 2022 Internship happen
@@ -27,7 +28,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Kelly Choe   | Lead Designer |
 | Susan Zhuang  | UI Designer | 
 | Cherilyn Seetho  | UI Designer |  
- 
+| Maria Sailo  | UX Researcher |
 
  
 ## 2021 Summer Internship (inaugural class)
