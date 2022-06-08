@@ -18,10 +18,10 @@ Internship: June 20th-July 29th, 2022
 - One time meeting (2 hour),  Mentor offboarding
 
 #### Weekly meetings (2.5 hours max)
-- Weekly 1 hour, mentor and interns attend linkedin workshop
-- Weekly 15-30,  soft skills coaching with mentor and Intern
-- Weekly 30 min, mentor helps intern with their linkedin profile
-- Weekly  30 mentor standup with Org
+- Weekly 1 hour, mentor and interns attend LinkedIn workshop series
+- Weekly 15-30,  soft skills coaching between mentor and Intern
+- Weekly 30 min, mentor helps intern with their LinkedIn profile
+- Weekly 30 mentor standup with Org
 
 ### Requirements
 - Have LinkedIn profile (does not have to be in good shape)
