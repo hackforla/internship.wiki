@@ -21,11 +21,11 @@ Within 12 hours you are able to upload the video to our drive (a form will be pr
 1. You are interested in what happens after the interview and have some availability to do post work (training for that will be held later.  Dates TBD).
 
 ### FAQ
-Q: Can you record the training, and I'll watch it later?
+#### Q: Can you record the training, and I'll watch it later?
 A: The training has an interactive component that is required for you to be prepared; it will not be recorded.
 
-Q: Can I do the interview with the Students at another time?
+#### Q: Can I do the interview with the Students at another time?
 A: We need to have them all interviewed at the same time, in order to achieve a consistent result.
 
-Q: I have other questions, who  should I contact?
+#### Q: I have other questions, who  should I contact?
 A: Please contact [@Christine El Ouardani](https://hackforla.slack.com/team/U036N7DJRF0)
