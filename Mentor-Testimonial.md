@@ -11,7 +11,7 @@ My Mentor Motivations
 
 Why Do I mentor?
 
-1. Motivations for me to seek out mentees:
+Motivations for me to seek out mentees:
 2. The opportunity to connect in a meaningful exchange of value with individual members of younger generations.
 3. Payback for the mentorships and Coaching that I have received along my personal and professional journey.
 4. To engage in conversations about the Future of Work from fresh perspectives.
