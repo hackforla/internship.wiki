@@ -9,7 +9,7 @@
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors)
 - [Currently taking Applications](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort)
 
-### ![Wiki_menu_Volunteers_sm](https://user-images.githubusercontent.com/37763229/173144061-61ad7d74-5836-47cb-b3ba-a7d6e8f7d7e7.png)
+### ![Wiki_menu_Volunteers_sm](Wiki_menu_Volunteers_t2_sm](https://user-images.githubusercontent.com/37763229/173146717-ca8087d4-cba5-4438-98f5-320a2fabd4f7.png)
 (People making the internship program happen)
 - [Overview](Volunteer-Overview)
 - [Join](Joining-the-Team) the Team
