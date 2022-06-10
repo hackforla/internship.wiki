@@ -1,5 +1,5 @@
 #### Dean Church
-[Dean Church](https://www.linkedin.com/in/deanchurch/) is a Hack for LA volunteer who mentors LA area high school students through the 
+[Dean Church](https://www.linkedin.com/in/deanchurch/) is a Hack for LA volunteer who mentors local first generation college students (both in high school and college) through the following organizations and programs
 - [PledgeLA/UCLA Riordan Mentors Program](https://pledgela.org/our-impact/)
 - [United Way Orange Country/United for Student Success](https://www.unitedwayoc.org/how-we-are-doing-more/united-for-student-success/)
 - [Hack for LA](https://hackforla.org)
