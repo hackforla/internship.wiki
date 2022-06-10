@@ -1,6 +1,4 @@
-
-reviewing mentor applications 
-
+## Mentors Overview
 
 ### Dates
 
