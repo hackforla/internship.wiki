@@ -7,8 +7,6 @@
 #### Read about what he says motivates him to be a mentor.
 
 ```
-My Mentor Motivations
-
 Why Do I mentor?
 
 Motivations for me to seek out mentees:
