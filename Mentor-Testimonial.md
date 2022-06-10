@@ -15,4 +15,8 @@ Why Do I mentor?
 7. To have my ideas and approaches challenged in a safe and open environment.
 8. My belief in the power to attract serendipity via the building of non-traditional networks of interest.
 
+Thanks for asking.
+Cheers,
+Dean
+
 ```
