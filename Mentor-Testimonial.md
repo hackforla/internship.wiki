@@ -3,7 +3,8 @@ Dean Church is a Hack for LA volunteer who mentors LA area high school students 
 - [PledgeLA/UCLA Riordan Mentors Program](https://pledgela.org/our-impact/)
 - [United Way Orange Country/United for Student Success](https://www.unitedwayoc.org/how-we-are-doing-more/united-for-student-success/)
 - [Hack for LA](https://hackforla.org)
-Read about what he says motivates him to be a mentor.
+
+#### Read about what he says motivates him to be a mentor.
 
 ```
 My Mentor Motivations
