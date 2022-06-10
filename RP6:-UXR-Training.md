@@ -10,7 +10,7 @@ Wednesday, June 15th 5-6pm PST
 Monday, June 20th at 12-1pm (noon) PST
 
 #### Cleanup
-Within 12 hours you are able to upload the video to our drive (a form will be provided)
+Within 6 hours you are able to upload the video to our drive (a form will be provided)
 
 
 ### Prerequisites
