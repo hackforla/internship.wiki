@@ -10,6 +10,7 @@
 - [Program Details (apply here)](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort)
 - [Requirements](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors#requirements)
 - [Who are the Interns ](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors#who-are-the-interns)
+- [Benefits of being a mentor](Benefits-of-being-a-mentor)
 
 ### ![Wiki_menu_Volunteers_sm](https://user-images.githubusercontent.com/37763229/173146717-ca8087d4-cba5-4438-98f5-320a2fabd4f7.png)
 (People making the internship program happen)
