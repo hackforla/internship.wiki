@@ -10,7 +10,7 @@
 - Is currently employed
 - Is a software engineer or Product / Program / Project Manager
 - Can attend onboarding and offboarding
-- Can meet hourly commitment (see current [time expectations](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#time-expectations)
+- Can meet hourly commitment (see current [time expectations](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#time-expectations))
 
 ### Who are the Interns
 - High school STEM or college students with interest in computer science and software development 
