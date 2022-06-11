@@ -8,7 +8,7 @@
 - Have LinkedIn profile (does not have to be in good shape)
 - Has been at Hack for LA in the last two years
 - Is currently employed
-- Has the experience we are [looking for](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#who-we-are-looking-for)
+- Has the experience we are [looking for currently](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#who-we-are-looking-for)
 - Can attend onboarding and offboarding
 - Can meet hourly commitment (see current [time expectations](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#time-expectations))
 
