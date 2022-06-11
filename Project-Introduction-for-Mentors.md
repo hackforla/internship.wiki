@@ -12,10 +12,7 @@
 - Can attend onboarding and offboarding
 - Can meet hourly commitment (see current [time expectations](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#time-expectations))
 
-### Who are the Interns
-- High school STEM or college students with interest in computer science and software development 
-- Varying levels of experience in software development 
-- Most interns are located in LA 
+### [Who are Hack for LA Interns?](https://github.com/hackforla/internship/wiki/Who-are-Hack-for-LA-Interns)
 
 ### [Benefits of being a mentor](https://github.com/hackforla/internship/wiki/Mentor:-Benefits-of-Mentoring)
 
