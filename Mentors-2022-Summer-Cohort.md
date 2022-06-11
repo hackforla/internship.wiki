@@ -7,7 +7,7 @@ We are looking for mentors :ninja: for our Hack for LA Remote Summer Internship 
 #### Who we are looking for 
 - Software Engineers
 - Product / Program / Project Managers
-
+---
 ### If  you are interested in being a mentor please
 * confirm that you meet the [requirements](https://github.com/hackforla/internship/wiki/Mentor:-Requirements) 
 * confirm that the [dates and times expectations](https://github.com/hackforla/internship/wiki/Mentors:-2022-Dates-and-Time-Expectations) work for you
