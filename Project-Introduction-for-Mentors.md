@@ -2,7 +2,7 @@
 
 ### [2022 Summer Program Mentor Details](Mentors-2022-Summer-Cohort)
 
-### [Who are Hack for LA Interns?](Who-are-Hack-for-LA-Interns)
+### [Hack for LA Interns](Who-are-Hack-for-LA-Interns)
 
 ### [Benefits of being a mentor](https://github.com/hackforla/internship/wiki/Mentor:-Benefits-of-Mentoring)
 
