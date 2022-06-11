@@ -10,7 +10,7 @@
 - Is currently employed
 - Is a software engineer or Product / Program / Project Manager
 - Can attend onboarding and offboarding
-- Can meet hourly commitment of 2.5 hours a week for 6 weeks from June 20th - July 29th
+- Can meet hourly commitment
 
 ### Who are the Interns
 - High school STEM or college students with interest in computer science and software development 
