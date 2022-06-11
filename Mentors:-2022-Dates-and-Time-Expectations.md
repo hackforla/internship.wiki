@@ -8,7 +8,7 @@
 Internship: June 20th-July 29th, 2022
 
 ### Time Expectations
-When you apply, we will get your availability and organize the following meetings based on group availability
+When you fill out the mentor interest form, we will get your individual availability and organize the following meetings based on group availability
 
 #### One time meetings
 - One time meeting (2 hour),  Mentor onboarding
