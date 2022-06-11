@@ -6,4 +6,4 @@
 
 ### [Benefits of being a mentor](https://github.com/hackforla/internship/wiki/Mentor:-Benefits-of-Mentoring)
 
-### [See our Wiki from the perspective of the Interns](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
+### [See our program from the Interns perspective](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
