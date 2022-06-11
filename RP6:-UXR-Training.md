@@ -2,6 +2,9 @@
 
 Hack for LA's Internship project 2022 Summer Cohort of Interns are starting this month.  We want you to help us interview them.
 
+- Read the details below
+- Fill out the [UXR Interest form](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform)
+
 ### Dates
 #### Training 
 Wednesday, June 15th 5-6pm PST
