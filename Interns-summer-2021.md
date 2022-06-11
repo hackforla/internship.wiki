@@ -7,5 +7,3 @@
 | Mateo Godoy | Front end Developer | [LinkedIn](https://linkedin.com/in/mateogodoy) |
 | Jason Uranta | Front end Developer | [LinkedIn](https://www.linkedin.com/in/jasonuranta/) |
 | Jack Richman | Front end Developer | [LinkedIn](https://www.linkedin.com/in/jack-richman/) |
-
-[How the Internship program was delivered](The-2021-Internship-Program-Process-Overview)
