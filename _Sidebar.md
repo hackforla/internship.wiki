@@ -11,8 +11,8 @@
 - [Requirements](https://github.com/hackforla/internship/wiki/Mentor:-Requirements)
 - [Who are the Interns ](Who-are-Hack-for-LA-Interns)
 - [Benefits of being a mentor](https://github.com/hackforla/internship/wiki/Mentor:-Benefits-of-Mentoring)
-- [Dates](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#dates)
-- [Time Expectations](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#time-expectations)
+- [Dates](https://github.com/hackforla/internship/wiki/Mentors:-2022-Dates-and-Time-Expectations#dates)
+- [Time Expectations](https://github.com/hackforla/internship/wiki/Mentors:-2022-Dates-and-Time-Expectations#time-expectations)
 
 ### ![Wiki_menu_Volunteers_sm](https://user-images.githubusercontent.com/37763229/173146717-ca8087d4-cba5-4438-98f5-320a2fabd4f7.png)
 (People making the internship program happen)
