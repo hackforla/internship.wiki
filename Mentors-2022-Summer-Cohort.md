@@ -8,6 +8,10 @@ We are looking for mentors for our Hack for Summer Internship program for studen
 
 ## Program Details
 
+### Who we are looking for 
+- Software Engineer
+- Product / Program / Project Manager
+
 ### Dates
 
 #### Application Deadlines
