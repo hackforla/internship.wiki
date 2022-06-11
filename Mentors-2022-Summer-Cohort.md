@@ -6,7 +6,7 @@ We are looking for mentors :ninja: for our Hack for Summer Internship program fo
 
 ### If  you are interested in being a mentor please
 * confirm that you meet the [requirements](https://github.com/hackforla/internship/wiki/Mentor:-Requirements) 
-* confirm that the [dates and times expectations](Mentors:-2022-Dates-and-Time-Expectations) work for you
+* confirm that the [dates and times expectations](https://github.com/hackforla/internship/wiki/Mentors:-2022-Dates-and-Time-Expectations) work for you
 * review the details below 
 * let us know you are interested by filling out our [Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfsNGqbrqHbGkNHVvNTsgnyT1d3BbT57-8BbdFv-BdX8P4P_A/viewform)
 
