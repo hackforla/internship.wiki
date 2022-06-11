@@ -5,4 +5,4 @@
 - Be part of a well run and impactful program
 - [Read what one of our Hack for LA volunteers has to say about mentoring](https://github.com/hackforla/internship/wiki/Mentor-Testimonial:-Dean-Church)
 
-**Join us now [Program Details (apply here)](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort)**
+🎆 **Join us now [Program Details (apply here)](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort)** 
