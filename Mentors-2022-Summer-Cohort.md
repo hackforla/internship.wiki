@@ -33,3 +33,6 @@ Internship: June 20th-July 29th, 2022
 - Weekly 30 min, mentor helps intern with their LinkedIn profile
 - Weekly 30 mentor standup with Org
 
+### Logistics of mentorship
+- Remote (on Zoom)
+
