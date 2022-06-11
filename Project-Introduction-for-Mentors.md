@@ -8,7 +8,7 @@
 - Have LinkedIn profile (does not have to be in good shape)
 - Has been at Hack for LA in the last two years
 - Is currently employed
-- Is a software engineer
+- Is a software engineer or Product / Program / Project Manager
 - Can attend onboarding and offboarding
 - Can meet hourly commitment of 2.5 hours a week for 6 weeks from June 20th - July 29th
 
