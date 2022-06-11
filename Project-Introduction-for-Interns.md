@@ -1,5 +1,5 @@
 ## What is the Hack for LA Internship Project?
-- [Hack for LA Internship Project Overview](Hack-for-LA-Internship-Project-Overview)
+- [Tech Work Experience Project Overview](Hack-for-LA-Internship-Project-Overview)
 
 ## Information for All Interns
 - [IS22 FAQ](https://docs.google.com/document/d/1TpacAma_vmAZ4MGq_VAQme22BsgKm1DW5rFBhYgm6vM/edit#heading=h.o31w6jmip2eh)
