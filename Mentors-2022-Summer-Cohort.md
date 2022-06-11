@@ -11,8 +11,8 @@ We are looking for mentors for our Hack for Summer Internship program for studen
 ### Dates
 
 #### Application Deadlines
-- first deadline 2022-06-16 (we will start processing mentor applications on this date and making matches)
-- extended deadline 2022-06-19 (we are accepting mentorship applications through this date unless we make all the matches first)
+- first deadline 2022-06-16 (we will start processing mentor interest forms on this date and making matches)
+- extended deadline 2022-06-19 (we are accepting mentorship interest form through this date unless we make all the matches first)
 
 #### Summer Internship Cohort
 Internship: June 20th-July 29th, 2022
