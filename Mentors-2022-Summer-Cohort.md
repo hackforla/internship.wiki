@@ -12,8 +12,8 @@ We are looking for mentors :ninja: for our Hack for Summer Internship program fo
 ## Program Details
 
 ### Who we are looking for 
-- Software Engineer
-- Product / Program / Project Manager
+- Software Engineers
+- Product / Program / Project Managers
 
 ### Dates
 
