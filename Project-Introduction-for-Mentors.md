@@ -4,7 +4,7 @@
 ### See our Wiki from the perspective of the Interns
 - [Intern Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 
-### [Requirements](https://github.com/hackforla/internship/wiki/Mentor:-Requirements)
+### [Program Details]()
 
 ### [Who are Hack for LA Interns?](https://github.com/hackforla/internship/wiki/Who-are-Hack-for-LA-Interns)
 
