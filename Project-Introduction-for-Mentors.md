@@ -9,6 +9,3 @@
 ### [Who are Hack for LA Interns?](https://github.com/hackforla/internship/wiki/Who-are-Hack-for-LA-Interns)
 
 ### [Benefits of being a mentor](https://github.com/hackforla/internship/wiki/Mentor:-Benefits-of-Mentoring)
-
-### Logistics of mentorship
-- Remote (on Zoom)
