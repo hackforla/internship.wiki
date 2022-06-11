@@ -9,7 +9,7 @@
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors)
 - [Program Details (apply here)](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort)
 - [Requirements](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors#requirements)
-- [Who are the Interns ](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors#who-are-the-interns)
+- [Who are the Interns ](Who-are-Hack-for-LA-Interns)
 - [Benefits of being a mentor](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors#benefits-of-being-a-mentor)
 - [Dates](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#dates)
 - [Time Expectations](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort#time-expectations)
