@@ -12,7 +12,7 @@ Monday, June 20th at 12-1pm (noon) PST
 #### Cleanup
 Within 6 hours you are able to upload the video to our drive (a form will be provided)
 
-### Ongoing work after the interviews (optional)
+#### Ongoing work after the interviews (optional)
 If you are interested in continuing, we would love to have you for any part of the work, more details to be provided later
 
 
