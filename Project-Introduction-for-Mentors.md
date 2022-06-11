@@ -1,6 +1,6 @@
 ### [Hack for LA Internship Project Overview](Hack-for-LA-Internship-Project-Overview)
 
-### [2022 Summer Program Details](Mentors-2022-Summer-Cohort)
+### [2022 Summer Program Mentor Details](Mentors-2022-Summer-Cohort)
 
 ### [Who are Hack for LA Interns?](Who-are-Hack-for-LA-Interns)
 
