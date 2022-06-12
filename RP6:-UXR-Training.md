@@ -7,7 +7,7 @@ Hack for LA's Internship project 2022 Summer Cohort of Interns are starting this
 
 ### Dates
 #### Training 
-Wednesday, June 15th 5-6pm PST
+Wednesday, June 15th 5-7pm PST
 
 #### Interviews
 Monday, June 20th at 12-1pm (noon) PST
