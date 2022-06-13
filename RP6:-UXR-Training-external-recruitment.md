@@ -4,7 +4,7 @@ Hack for LA's Internship project 2022 Summer Cohort of Interns are starting this
 
 - Read the details below
 - Fill out the [UXR Interest form](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform)
-- If you want to know more about Hack for LA visit our website https://hackforla.org
+- If you want to know more about Hack for LA visit our website https://hackforla.org (We are a 100% volunteer civic tech organization)
 - If you want to learn more about the Internship Project, see our [overview](https://github.com/hackforla/internship/wiki)
 
 ### Dates
