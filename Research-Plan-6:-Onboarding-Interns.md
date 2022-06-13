@@ -17,6 +17,8 @@
 ## Outstanding task items
 
 ## Assets
+- [Recruitment for UXRs-Internal HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
+- [Recruitment for UXRs-External HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
 
 ### Research Plan (including Audience Identification documentation)
 
