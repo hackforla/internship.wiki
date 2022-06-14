@@ -21,7 +21,7 @@
 - [Recruitment for UXRs-External HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training-external-recruitment)
 
 ### Research Plan (including Audience Identification documentation)
-
+- [TWE–Research–IS22 Total Research Plan Overview- WIP](https://docs.google.com/document/d/1IrxRUvIUtR-v6EJLQIczfgs6QA3aAfvUIO-lCZDNmd0/edit)
 ### Scripts
 
 ### Interview recordings & Transcripts
