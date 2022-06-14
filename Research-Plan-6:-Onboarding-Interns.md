@@ -24,6 +24,7 @@
 - [TWE Interview Instructions](https://docs.google.com/document/d/1I1rpMIrUw7uySYUA3zVhVIM38c2m6EPf8-nRWV9Xgis/edit)
 - [Google Form TWE Onboarding Interview Script](https://docs.google.com/forms/d/17MC9FRH3ToYvM4BFEZGxJHdOVAl1CeJw96xQpqSCLG8/edit)
 - [BOP Interview Upload Form](https://docs.google.com/forms/d/e/1FAIpQLSd_eQ6u06IySOLpkf1Qgv_B9py4XhRiW_DmO4o1ckHvcaFPvA/viewform)
+- [Informed Consent Form](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/edit)
 
 
 - [Recruitment for UXRs-Internal HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
