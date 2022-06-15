@@ -30,6 +30,7 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 5: Brand / website Audience Alignment](https://github.com/hackforla/internship/wiki/Research-Plan-5:-Brand---website-Audience-Alignment)
 - [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 - [Research Plan 7: Onboarding Team members](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-Team-members)
+- [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8:-Mentor-Intake-Interviews)
 
 
 #### Research not yet started
