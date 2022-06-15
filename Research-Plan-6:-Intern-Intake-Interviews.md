@@ -33,13 +33,14 @@
 - [TWE RP6 Intern Intake Interview Training-IS 22 Slides](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
 - [TWE RP6 Intern Intake Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
 - [TWE RP6 Intern Intake Interview Script/Form - Practice Copy](https://docs.google.com/forms/d/e/1FAIpQLSeukVnzqTUx-6s1qB44tRsaq6VfbZve8WmYGj65yuuyVOG7yg/viewform?usp=pp_url&entry.998411156=Mugtaba&entry.963624865=1&entry.618797341=No)
+
 ### Easy Retro
 - From the training
   - [TWE: UXR Intake Interview Instructions Q&A](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/3f10c27c-eb1f-4d6f-91ec-5ca0cc1b7c8e)
   - [TWE: UXR Interview Practice Q&A](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/f0870d06-9ad8-4f19-88f8-fd7d34c61c9b)
 - Use on Monday, June 20th during interviews with Interns
   - [TWE: UXR Interview Clarifications](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/b3edd739-b713-4513-8480-88c9c03067ae)
-
+- [TWE: RP6: Intern Intake Interview Session Table, rollcall](https://docs.google.com/spreadsheets/d/11agqyxXr-sD_nCbUQJoh49NACqr9GiThd25lGe6ajQw/edit#gid=0)
 ### Who interviewed Who
 - [TWE: RP6: Intern Intake Interview Session Table](https://docs.google.com/spreadsheets/d/11agqyxXr-sD_nCbUQJoh49NACqr9GiThd25lGe6ajQw/edit#gid=1585831764)
 
