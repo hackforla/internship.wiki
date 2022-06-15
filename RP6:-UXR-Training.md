@@ -20,7 +20,8 @@ If you are interested in continuing, we would love to have you for any part of t
 
 
 ### Prerequisites
-1. You are available at both the times listed here.
+1. Have attended a Hack for LA onboarding meeting by 2022-06-14
+You are available at both the times listed here.
 1. You are able to record to your local computer an interview of up to an hour (540 MB).
 1. You have a quiet place to conduct the interview and do the recording.
 1. Your speaking voice is clear and will be easy for the interviewee to understand.
