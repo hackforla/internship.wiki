@@ -1,6 +1,6 @@
 # Research Plan 6: Intern Intake Interviews
 
-## Research Date: 
+## Research Date: June 20th, 2022
 
 ## Summary of Research 
 
