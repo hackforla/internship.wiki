@@ -29,7 +29,7 @@
 
 ### Training
 - [TWE RP6 Intern Intake Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
-- [TWE: RP6: Intern Intake Interview Training-IS 22](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
+- [TWE RP6 Intern Intake Interview Training-IS 22](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
 
 ### Interview recordings & Transcripts
 
