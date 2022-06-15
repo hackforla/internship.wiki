@@ -8,7 +8,7 @@ Hack for LA's Internship project 2022 Summer Cohort of Interns are starting this
 
 ### Dates
 #### Hack for LA Onboarding
-Monday, June 13th 6-8pm PST [Register](https://us02web.zoom.us/meeting/register/tZApdeyrrj8jG9yZRYn3EW6e5-R4T4rIV0w5)
+Monday, June 13th 6-8pm PST [Register](https://us02web.zoom.us/meeting/register/tZApdeyrrj8jG9yZRYn3EW6e5-R4T4rIV0w5) - this has past and is now closed.  To see future onboardings go to https://meetup.com/hackforla/events
 
 #### Training 
 Wednesday, June 15th 5-7pm PST
