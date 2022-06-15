@@ -40,6 +40,9 @@
 - Use on Monday, June 20th during interviews with Interns
   - [TWE: UXR Interview Clarifications](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/b3edd739-b713-4513-8480-88c9c03067ae)
 
+### Who interviewed Who
+- [TWE: RP6: Intern Intake Interview Session Table](https://docs.google.com/spreadsheets/d/11agqyxXr-sD_nCbUQJoh49NACqr9GiThd25lGe6ajQw/edit)
+
 ### Interview recordings & Transcripts
 
 ### Synthesis (Miro or Figjam)
