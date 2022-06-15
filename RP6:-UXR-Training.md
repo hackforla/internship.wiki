@@ -5,6 +5,7 @@ Hack for LA's Internship project 2022 Summer Cohort of Interns are starting this
 - You are eligible if you have already attended a Hack for LA onboarding
 - Read the details below
 - Fill out the [UXR Interest form](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform)
+- Message us in the [#internship](https://hackforla.slack.com/archives/C01VAUPU788) slack channel
 
 ### Dates
 #### Training 
