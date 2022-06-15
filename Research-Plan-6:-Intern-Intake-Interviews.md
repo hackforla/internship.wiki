@@ -32,6 +32,7 @@
 ### Training
 - [TWE RP6 Intern Intake Interview Training-IS 22 Slides](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
 - [TWE RP6 Intern Intake Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
+- [TWE RP6 Intern Intake Interview Script/Form - Practice Copy](https://docs.google.com/forms/d/1vexD63mcumwqFwD2bmwz6Dc_Q2XkAu5wwnb285jdvkQ/edit?usp=sharing)
 ### Easy Retro
 - From the training
   - [TWE: UXR Intake Interview Instructions Q&A](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/3f10c27c-eb1f-4d6f-91ec-5ca0cc1b7c8e)
