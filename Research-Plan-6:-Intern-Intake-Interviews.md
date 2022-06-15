@@ -1,4 +1,4 @@
-# Research Plan 6: Onboarding Interns
+# Research Plan 6: Intern Intake Interviews
 
 ## Research Date: 
 
@@ -23,9 +23,9 @@
 ### Research Plan (including Audience Identification documentation)
 - [TWE–Research–IS22 Total Research Plan Overview- WIP](https://docs.google.com/document/d/1IrxRUvIUtR-v6EJLQIczfgs6QA3aAfvUIO-lCZDNmd0/edit)
 ### Scripts
-- [Google Form TWE Onboarding Interview Script](https://docs.google.com/forms/d/17MC9FRH3ToYvM4BFEZGxJHdOVAl1CeJw96xQpqSCLG8/edit)
-- [TWE RP6 Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
-- [TWE RP6 Interview Upload Form](https://docs.google.com/forms/d/e/1FAIpQLSfZ-SJAPQQECS_fH3AhDydAc06OpXu6JwjHfSuH6mpupiKb6A/viewform)
+- [TWE RP6 Intern Intake Interview Script/Form](https://docs.google.com/forms/d/17MC9FRH3ToYvM4BFEZGxJHdOVAl1CeJw96xQpqSCLG8/edit)
+- [TWE RP6 Intern Intake Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
+- [TWE RP6 Intern Intake Interview Upload Form](https://docs.google.com/forms/d/e/1FAIpQLSfZ-SJAPQQECS_fH3AhDydAc06OpXu6JwjHfSuH6mpupiKb6A/viewform)
 - [Informed Consent Form](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/edit)
 
 ### Interview recordings & Transcripts
