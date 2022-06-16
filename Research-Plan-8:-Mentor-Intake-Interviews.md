@@ -18,6 +18,8 @@
 - [search in issue tab for mentor](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aopen+mentor)
 ## Outstanding task items
 
+https://github.com/hackforla/internship/issues/208
+
 ## Assets
 
 Google Drive Folder
