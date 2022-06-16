@@ -5,4 +5,4 @@
 - Is a Software Engineer or Product / Program / Project Manager
 - Can meet [time expectations](https://github.com/hackforla/internship/wiki/Mentors:-2022-Dates-and-Time-Expectations)
 - Has a stable internet connection and ability to turn camera and microphone on
-- Are comfortable on Zoom
+- Is comfortable on Zoom
