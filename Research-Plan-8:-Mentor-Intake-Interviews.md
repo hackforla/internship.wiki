@@ -31,6 +31,9 @@ https://docs.google.com/spreadsheets/d/164RGPJK3b5IdmWhici-d8Qss1_PvGPL5gwsEHujx
 TWE: RP8: Notes about Potential Research
 https://docs.google.com/document/d/1dnz80FVNTH8lTIBGsdM0cMT8tfmE5YjtXIeAPiGO_Cc/edit
 
+Recording from Training 2022-06-16
+https://drive.google.com/drive/folders/1yUWlrT8IA7FxAMmS7Z6QhCa7slQ8d42h
+
 
 ### Research Plan (including Audience Identification documentation)
 
