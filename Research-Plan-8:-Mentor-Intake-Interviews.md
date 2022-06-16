@@ -25,6 +25,13 @@
 Google Drive Folder
 https://drive.google.com/drive/folders/1v1MPBJsWSl_xoHJ2ntCO53AZlNziciNn
 
+Resume Content Building Tool
+https://docs.google.com/spreadsheets/d/164RGPJK3b5IdmWhici-d8Qss1_PvGPL5gwsEHujxTfQ/edit#gid=1559833848
+
+TWE: RP8: Notes about Potential Research
+https://docs.google.com/document/d/1dnz80FVNTH8lTIBGsdM0cMT8tfmE5YjtXIeAPiGO_Cc/edit
+
+
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
