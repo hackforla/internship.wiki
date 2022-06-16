@@ -33,6 +33,7 @@
 - [TWE RP6 Intern Intake Interview Training-IS 22 Slides](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
 - [TWE RP6 Intern Intake Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
 - [TWE RP6 Intern Intake Interview Script/Form - Practice Copy](https://docs.google.com/forms/d/e/1FAIpQLSeukVnzqTUx-6s1qB44tRsaq6VfbZve8WmYGj65yuuyVOG7yg/viewform?usp=pp_url&entry.998411156=Mugtaba&entry.963624865=1&entry.618797341=No)
+- [Recording Folder](https://docs.google.com/spreadsheets/d/1G6IgfvTdfnJRPbqxPkqfQ3dOSf8nvYqy0JVifhY6QdU/edit#gid=1806338047)
 
 ### Easy Retro
 - From the training
