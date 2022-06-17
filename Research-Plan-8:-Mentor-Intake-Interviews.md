@@ -26,14 +26,12 @@
 * [Slidedeck for Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
 
 ### Additional Resources
-Resume Content Building Tool
-https://docs.google.com/spreadsheets/d/164RGPJK3b5IdmWhici-d8Qss1_PvGPL5gwsEHujxTfQ/edit#gid=1559833848
-
-Recording from Training 2022-06-16
-https://drive.google.com/drive/folders/1yUWlrT8IA7FxAMmS7Z6QhCa7slQ8d42h
+* [Resume Content Building Tool](https://docs.google.com/spreadsheets/d/164RGPJK3b5IdmWhici-d8Qss1_PvGPL5gwsEHujxTfQ/edit#gid=1559833848)
+* [Recording from Intern Interviewer Training 2022-06-16](https://drive.google.com/drive/folders/1yUWlrT8IA7FxAMmS7Z6QhCa7slQ8d42h)
 
 
 ### Research Plan (including Audience Identification documentation)
+* [Mentor Post-Onboarding Survey](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit?usp=sharing)
 
 ### Scripts
 
