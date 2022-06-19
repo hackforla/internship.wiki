@@ -15,6 +15,7 @@ This page will house all the research done by the Internship team.  It's current
 
 #### In Progress Research
 - [LinkedIn Recommendations](https://github.com/hackforla/internship/wiki/Research:-LinkedIn-Recommendations)
+- [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 
 ---
 ### Related Wiki Pages
@@ -28,7 +29,6 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
 - [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention](https://github.com/hackforla/internship/wiki/Research-Plan-4:-Hypothesis:-HfLA-Internship-leads-to-stem-retention)
 - [Research Plan 5: Brand / website Audience Alignment](https://github.com/hackforla/internship/wiki/Research-Plan-5:-Brand---website-Audience-Alignment)
-- [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 - [Research Plan 7: Onboarding Team members](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-Team-members)
 - [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8:-Mentor-Intake-Interviews)
 
