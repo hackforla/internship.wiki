@@ -1,7 +1,6 @@
 ### Dates
 
 #### Application Deadlines
-- first deadline 2022-06-16 (we will start processing mentor interest forms on this date and making matches)
 - extended deadline 2022-06-21 (we are accepting mentorship interest form through this date unless we make all the matches first)
 
 #### Summer Internship Cohort
