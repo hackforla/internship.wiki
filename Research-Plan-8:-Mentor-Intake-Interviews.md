@@ -24,7 +24,7 @@
 * [Google Drive Folder](https://drive.google.com/drive/folders/1v1MPBJsWSl_xoHJ2ntCO53AZlNziciNn)
 * [TWE: RP8: Notes about Potential Research](https://docs.google.com/document/d/1dnz80FVNTH8lTIBGsdM0cMT8tfmE5YjtXIeAPiGO_Cc/edit)
 * [Slidedeck for Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
-Mentor Research Plans: https://docs.google.com/document/d/123ylPvkIlpGyHssOXNpWoxeD2isf3iS6LzYlJ-PKLB4/edit#
+* Mentor Research Plans: https://docs.google.com/document/d/123ylPvkIlpGyHssOXNpWoxeD2isf3iS6LzYlJ-PKLB4/edit#
 
 
 ### Additional Resources
