@@ -4,6 +4,7 @@
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 - [Resources for Interns](Resources-for-Interns)
 - [Previous cohort - 2021](Interns-summer-2021)
+- [Current cohort - 2022](Interns-summer-2022)
 
 ### ![Wiki_menu_Mentors_t2_sm](https://user-images.githubusercontent.com/37763229/173146720-e6370305-b98b-4a35-9894-44c10dd9dd87.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors)
