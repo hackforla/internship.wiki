@@ -3,7 +3,7 @@
 | ------------------ | ----------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | Asher Engelberg    | Software Engineer | [Folder](https://drive.google.com/drive/folders/1rbCVF9zrSPoUIGwnlT2Jjd1fsiVGAvmi/) |                                                                  |
 | Beckett O'Brien    | Software Engineer | [Folder](https://drive.google.com/drive/folders/1E4lN9cQfcTu2aTx3Gr9LiQoK0V549iE0/) |                                                                  |
-| Brian Heng         | Project Manager   | [Folder](https://drive.google.com/drive/folders/1ikz9tjS7bhwW3HMjVKsfXob2zPUnEhki/) |                                                                  |
+| Brian Chen         | Project Manager   | [Folder](https://drive.google.com/drive/folders/1ikz9tjS7bhwW3HMjVKsfXob2zPUnEhki/) |                                                                  |
 | Charity Lai        | Project Manager   | [Folder](https://drive.google.com/drive/folders/18GC0WocaMEcryg7yRvATlALoTawx0zRf/) |                                                                  |
 | Clayton Brossia    | Software Engineer | [Folder](https://drive.google.com/drive/folders/13VrbwDBNb2cTGXYssqNrxMPAKyN4L-dH/) | [LinkedIn](https://www.linkedin.com/in/clayton-brossia/)         |
 | Lily Arjomand      | Software Engineer | [Folder](https://drive.google.com/drive/folders/19NKeX2Ee_DZzOcLvwgbrPDlqIIvxcMN6/) | [LinkedIn](https://www.linkedin.com/in/lily-arjomand-719866237/) |
