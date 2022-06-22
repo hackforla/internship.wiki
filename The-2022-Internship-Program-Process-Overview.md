@@ -99,3 +99,4 @@ Prepping for The IS22
 - Ask partners the following
   - to allow us to review the posting (24 hours) before they notify students.
   - Why they choose the dates for the internship postings in Feb instead of matching the college internship posting schedule.
+- Develop parental consent form for interns under the age of 18.
