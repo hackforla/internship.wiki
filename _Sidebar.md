@@ -9,7 +9,7 @@
 ### ![Parents/Guardian](https://user-images.githubusercontent.com/44823677/175355544-2eb98070-2aa0-456d-9261-c110f80e1a3d.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians)
 
-### ![Mentors](https://user-images.githubusercontent.com/37763229/173146720-e6370305-b98b-4a35-9894-44c10dd9dd87.png)
+### ![Mentors](https://user-images.githubusercontent.com/44823677/175355545-9f30330d-ab6e-4cfb-9ca0-db7b70725725.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors)
 - [Program Details (apply here)](https://github.com/hackforla/internship/wiki/Mentors-2022-Summer-Cohort)
 - [Requirements](https://github.com/hackforla/internship/wiki/Mentor:-Requirements)
