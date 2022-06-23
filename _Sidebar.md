@@ -8,8 +8,6 @@
 
 ### Parents/Guardian
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians)
-- [FAQ for Parents/Guardians](https://github.com/hackforla/internship/wiki/Parent-and-Guardian-Frequently-Asked-Questions)
-- [Parent Resources](https://github.com/hackforla/internship/wiki/Parent-and-Guardian-Resources)
 
 ### ![Wiki_menu_Mentors_t2_sm](https://user-images.githubusercontent.com/37763229/173146720-e6370305-b98b-4a35-9894-44c10dd9dd87.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors)
