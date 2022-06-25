@@ -1,3 +1,9 @@
 ## Information for Parents and Guardians
+
+### Consent
 - [Parental Consent Request Email](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/preview)
+- Consent message in each survey given to interns
+  - In order to do [name of survey], we would like to gather your feedback on [program component].  Your participation in this survey is entirely voluntary.  Your responses will be anonymized for later use in program improvement, planning, fundraising and marketing
+  - Would you like to participate in this [name of survey]?
+## Research 
 - [IS22 Intern Intake Interview Research Plan](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview)
