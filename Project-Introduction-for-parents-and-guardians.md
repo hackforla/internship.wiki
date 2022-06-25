@@ -8,7 +8,7 @@
 <details>
 <summary>Screenshot of survey template we use</summary>
 
-<img src="https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png" alt="same as text above" wide=300px>
+<img src="https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png" alt="same as text above" wide=150px>
 </details>
 
 ## Research 
