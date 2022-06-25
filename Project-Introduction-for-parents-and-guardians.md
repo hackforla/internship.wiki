@@ -7,8 +7,9 @@
   - Would you like to participate in this [name of survey]?
 <details>
 <summary>Screenshot of survey template we use</summary>
-![image](https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png)
 
+<img src="https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png" alt="same as text above")
 </details>
+
 ## Research 
 - [IS22 Intern Intake Interview Research Plan](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview)
