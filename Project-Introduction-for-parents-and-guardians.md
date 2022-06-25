@@ -13,6 +13,6 @@
 
 ## Research 
 - [IS22 Intern Intake Interview](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview)
-- [IS22 LinkedIn Workshops Exit Surveys]
+- Draft (not completed) [IS22 LinkedIn Workshops Exit Surveys](https://docs.google.com/document/d/1DL8RCNWoVrokNxTm-Z6CS3D0k0e7_KQRJij_-pvqU-s/preview)
 - [IS22 End of Week Surveys]
 - [IS22 Intern Exit Survey]
