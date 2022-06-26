@@ -1,4 +1,4 @@
-### Research Plans
+### Intern Research Plans & Goals
 
 Below we have detailed all of the research we intend to collect during the 2022 TWE Internship. 
 
