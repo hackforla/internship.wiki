@@ -12,7 +12,7 @@
 * With advance notice, we may record certain sessions of the LinkedIn workshop and the stand-up meetings.
 * The mentorship component of the program, will match an intern with a mentor for 1-on-1 coaching sessions, and we will both interview the mentors and ask for feedback periodically. _- This program has not yet been rolled out._
 
-Details about the [Intern Research Plans and Goals](Intern-Research-Plans-and-Goals).
+    Read more details about the [Intern Research Plans and Goals](Intern-Research-Plans-and-Goals).
 
 #### Consent
 - [Parental Consent Request Email](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/preview)
