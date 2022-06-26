@@ -20,7 +20,7 @@
 
 ### Research 
 - [IS22 Intern Intake Interview](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview)
-- Draft (not completed) [IS22 LinkedIn Workshops Exit Surveys](https://docs.google.com/document/d/1DL8RCNWoVrokNxTm-Z6CS3D0k0e7_KQRJij_-pvqU-s/preview) - (1-2 min surveys after every workshop)
+- Draft (not completed) [IS22 LinkedIn Workshops Exit Survey Research Plan](https://docs.google.com/document/d/1DL8RCNWoVrokNxTm-Z6CS3D0k0e7_KQRJij_-pvqU-s/preview) - (1-2 min surveys after every workshop) | [Survey]9https://docs.google.com/forms/d/e/1FAIpQLSdNByzgUK19HlWSmdyuegaMwHrVGTe4d1Phq0pJZ9DCtjs-sw/viewform)
 - Draft (not completed) [IS22 End of Week Standup Surveys](https://docs.google.com/document/d/1q7eCpMnrPwNTq-umR4t1h8rwUcOD1GpC__DPR58LiWM/preview)  - (1-2 min surveys at the end of every week)
 - Draft (not completed) [IS22 End of Week Mentor Surveys](https://docs.google.com/document/d/1OPpNYnRh6Dl1VyyQ6-QuPgUhgahgSX8_pwwh6Kg9ZQA/edit?usp=sharing)  - (1-2 min surveys at the end of every week)
 - Draft (not completed) [IS22 Intern Exit Interview](https://docs.google.com/document/d/19iJ1FuMrlQbq6FHC1NY8H9hoAUmDivncO1CtCxM3DBo/preview) (30 min)
