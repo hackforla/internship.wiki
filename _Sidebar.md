@@ -8,6 +8,7 @@
 
 ### ![Parents/Guardian](https://user-images.githubusercontent.com/44823677/175355544-2eb98070-2aa0-456d-9261-c110f80e1a3d.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians)
+- [Research Plans and Goals](https://github.com/hackforla/internship/wiki/Research-Plans-and-Goals)
 
 ### ![Mentors](https://user-images.githubusercontent.com/44823677/175355545-9f30330d-ab6e-4cfb-9ca0-db7b70725725.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Mentors)
