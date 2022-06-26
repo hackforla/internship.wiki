@@ -9,11 +9,9 @@
 
 ### Consent
 - [Parental Consent Request Email](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/preview)
-- Consent message in each survey given to interns
-  - In order to do [name of survey], we would like to gather your feedback on [program component].  Your participation in this survey is entirely voluntary.  Your responses will be anonymized for later use in program improvement, planning, fundraising and marketing.
-  - Would you like to participate in this [name of survey]?
+- All surveys and interviews are voluntary.  At the beginning of each survey/interview interns are asked for their consent choice (yes/or no). 
 <details>
-<summary>Screenshot of survey template we use</summary>
+<summary>See screenshot of survey template we use</summary>
 
 <img src="https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png" alt="same as text above" width=350px>
 </details>
