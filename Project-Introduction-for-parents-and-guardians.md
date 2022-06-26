@@ -18,4 +18,4 @@
 <img src="https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png" alt="same as text above" width=350px>
 </details>
 
-[Click here](https://github.com/hackforla/internship/wiki/Research-Plans-and-Goals) for more details on the Research Plans and Goals.
+[Click here](Intern-Research-Plans-and-Goals) for more details on the Research Plans and Goals.
