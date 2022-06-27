@@ -36,9 +36,10 @@
   * Wednesday 10am
   * Thursday at 3pm
   * Friday at 9am
-* Project PM/Org meeting
-* Project PM meeting
+* Project Product Management Community of Practice meeting
+  * Fridays at 12pm (noon)
 * Project Team meetings
+  * As needed, to be scheduled with the project leads via slack, if you need the meetings.
 
 At the start of the internship, Mentor and intern will negotiate specific weekly meetings based on mutual availability, except for project meetings, which are already preset. There are several projects to choose from, and we will find the best fit (availability, and capability) for the candidate and the org when we do interviews.
 
