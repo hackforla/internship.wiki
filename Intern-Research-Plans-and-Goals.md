@@ -14,7 +14,8 @@ Below we have detailed all of the research we intend to perform during the 2022 
 | IS22 Intern Exit   | To understand the interns’ overall views (benefits, sentiment, etc.) of the internship and did the internship achieve our stated goal of increasing confidence and competence in our interns. Find out what kind of challenges they might have faced during the internship, that future internships could mitigate. Did the internship reinforce their goals or change them.                                                                                                                                               | 30                | one-time  | 2022-07-28 | [Draft Plan](https://docs.google.com/document/d/19iJ1FuMrlQbq6FHC1NY8H9hoAUmDivncO1CtCxM3DBo/preview) | Script Draft                                                                                                  |
 
 #### Consent
-- [Parental Consent Request Email](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/preview)
+- [Parent/Guardian Consent Request Email](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/preview)
+- [Parent/Guardian Consent Form](https://docs.google.com/forms/d/e/1FAIpQLSe448BM3v-Q8DUPFX109oJVwWtV9q3UzMP_wSCQmPWesbbSdQ/viewform)
 - All surveys and interviews are voluntary.  At the beginning of each survey/interview interns are asked for their consent choice (yes/or no). 
 <details>
 <summary>See screenshot of survey template we use</summary>
