@@ -75,6 +75,7 @@ Prepping for The IS22
 - Mentorship Communication
   - We sent mail merge emails to 6 mentors who responded to the interest form.
   - We sent additional email requests to increase female recruitment for software engineer mentors. 
+- [Intern Research Spreadsheet with links](https://docs.google.com/spreadsheets/d/1Y2VeHEUhmx4UX6y8CtbCHy2ilH76lWO4_xAVoqnLyME/edit#gid=1271462147)
 
 
 ## External Links
