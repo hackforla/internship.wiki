@@ -31,7 +31,7 @@
 ## Project Team Meetings 
 (the following meetings are 1 hour each and weekly, unless specified differently)
 * Project Intern/Org Meeting (Several times per week)
-  * Monday 5pm
+  * Monday 1pm
   * Tuesday 10am
   * Wednesday 10am
   * Thursday at 3pm
