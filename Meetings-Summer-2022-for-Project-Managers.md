@@ -15,7 +15,7 @@
 - LinkedIn Workshops
   - Length: 1 hour
   - Frequency: weekly
-  - Date and Times: [not yet decided]
+  - Date and Times: Tueday 1pm
 - 1-on-1 LinkedIn Writing
   - Length: 1 hour
   - Frequency: 3 times during internship
