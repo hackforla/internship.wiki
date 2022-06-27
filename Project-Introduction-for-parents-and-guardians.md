@@ -20,5 +20,5 @@
 <details>
 <summary>See screenshot of survey template we use</summary>
 
-<img src="https://user-images.githubusercontent.com/37763229/175784920-81563bb0-8955-4ce8-8d82-ccc31490ba0c.png" alt="same as text above" width=350px>
+<img src="https://user-images.githubusercontent.com/65616818/175839076-8061ee69-ff61-4549-b37c-a57cd45da011.png" alt="same as text above" width=350px>
 </details>
