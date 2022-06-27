@@ -34,6 +34,7 @@
 
 ### Research Plan (including Audience Identification documentation)
 * [RP8 - Mentor Post-Onboarding Survey](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit?usp=sharing)
+* [Intern Evaluation of Mentor](https://docs.google.com/document/d/1OPpNYnRh6Dl1VyyQ6-QuPgUhgahgSX8_pwwh6Kg9ZQA/edit?usp=sharing)
 
 ### Scripts
 
