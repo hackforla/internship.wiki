@@ -12,3 +12,12 @@ Below we have detailed all of the research we intend to perform during the 2022 
 | <strong>Interviews</strong>  |   
 | IS22 Intern Intake | To understand how the interns are impacted by TWEs Recruitment Process, Post Recruitment phase (includes all messaging & scheduling) and Expectations of the internship. To create a model that shows the range of experience that potential interns have before they apply to the internship including: exposure to prior Mentoring programs, confidence in their ability and future goal achievement, what high school and other support structures they have in preparation for College and their demographic profiles. | 30                | one-time  | 2022-06-20 | [Plan](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview)       | [Script](https://docs.google.com/forms/d/e/1FAIpQLSeukVnzqTUx-6s1qB44tRsaq6VfbZve8WmYGj65yuuyVOG7yg/viewform) |
 | IS22 Intern Exit   | To understand the interns’ overall views (benefits, sentiment, etc.) of the internship and did the internship achieve our stated goal of increasing confidence and competence in our interns. Find out what kind of challenges they might have faced during the internship, that future internships could mitigate. Did the internship reinforce their goals or change them.                                                                                                                                               | 30                | one-time  | 2022-07-28 | [Draft Plan](https://docs.google.com/document/d/19iJ1FuMrlQbq6FHC1NY8H9hoAUmDivncO1CtCxM3DBo/preview) | Script Draft                                                                                                  |
+
+#### Consent
+- [Parental Consent Request Email](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/preview)
+- All surveys and interviews are voluntary.  At the beginning of each survey/interview interns are asked for their consent choice (yes/or no). 
+<details>
+<summary>See screenshot of survey template we use</summary>
+
+<img src="https://user-images.githubusercontent.com/65616818/175839076-8061ee69-ff61-4549-b37c-a57cd45da011.png" alt="same as text above" width=350px>
+</details>
