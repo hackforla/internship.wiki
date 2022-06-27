@@ -1,5 +1,9 @@
 ## Information for Parents and Guardians
 
+### Meeting Schedules
+-  [Software Engineer Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers)
+-  [Project Manager Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers)
+
 ### Research Plans
 
 * Interns will be asked to provide feedback on the value that a specific activity delivered (e.g., the weekly LinkedIn workshop, daily standups, etc.), in the form of short surveys.  This information will help us to understand if we are delivering value to the interns, areas where we need to improve our instruction, and how it is improving their confidence and competence in the skill area.
