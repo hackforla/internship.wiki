@@ -33,7 +33,7 @@
 * Project Intern/Org Meeting (Several times per week)
 * Project PM/Org meeting
 * Project PM meeting
-* Project Team meeting
+* Project Team meetings
 
 At the start of the internship, Mentor and intern will negotiate specific weekly meetings based on mutual availability, except for project meetings, which are already preset. There are several projects to choose from, and we will find the best fit (availability, and capability) for the candidate and the org when we do interviews.
 
