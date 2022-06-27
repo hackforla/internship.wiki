@@ -1,8 +1,12 @@
 ## Information for Parents and Guardians
 
-### Meeting Schedules
--  [Software Engineer Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Software-Engineers)
--  [Project Manager Meeting Schedule](https://github.com/hackforla/internship/wiki/Meetings-Summer-2022-for-Project-Managers)
+### Internship Overview
+- [Tech Work Experience Project Overview](Hack-for-LA-Internship-Project-Overview)
+- Learn more about Hack for LA by visiting our website [hackforla.org](https://hackforla.org)
+
+### Internship Roles Currently Offered
+- [Software Engineer](https://github.com/hackforla/internship/wiki/Summer-2022-Software-Engineer-Intern-Posting)
+- [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
 
 ### Research Plans
 
