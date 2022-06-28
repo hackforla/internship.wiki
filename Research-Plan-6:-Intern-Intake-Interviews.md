@@ -9,14 +9,20 @@
 ### Question
 
 ### Purpose
+We are conducting interviews with students over Zoom in order to understand the interns' experience of the TWEs Recruitment Process, Post Recruitment phase (includes all messaging & scheduling) and Expectations of the internship.  We want to create a model that shows the range of experience that potential interns have before they apply to the internship including: exposure to prior Mentoring programs, confidence in their ability and future goal achievement, what high school and other support structures they have in preparation for College and their demographic profiles.
 
 ### Methods
+Interviews conducted over Zoom that include a range of qualitative and quantitative questions.  
 
 ## Current Status
+We are waiting for parental consent to analyze the collected interviews.  
+
 ## All Issues
 - Label: [Feature: RP6](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22feature%3A+RP6%22)
 
 ## Outstanding task items
+- Data Analysis
+- Data Presentation
 
 ## Assets
 - [Recruitment for UXRs-Internal HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
