@@ -13,7 +13,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP 13](https://github.com/hackforla/internship/labels/feature%3A%20RP13)
+- Label: [Feature: RP13](https://github.com/hackforla/internship/labels/feature%3A%20RP13)
 
 ## Outstanding task items
 
