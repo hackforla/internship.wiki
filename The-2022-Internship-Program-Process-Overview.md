@@ -101,3 +101,4 @@ Prepping for The IS22
   - to allow us to review the posting (24 hours) before they notify students.
   - Why they choose the dates for the internship postings in Feb instead of matching the college internship posting schedule.
 - Develop parental consent form for interns under the age of 18.
+- Define all dates for the internship and announce before application process starts.  See [TWE: Intern availability email - Junior S/W Engineers](https://github.com/hackforla/internship/issues/209) for details
