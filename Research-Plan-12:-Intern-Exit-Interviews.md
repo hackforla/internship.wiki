@@ -5,12 +5,12 @@
 ## Summary of Research 
 
 ### Question
-What were the most/least helpful aspects of the internship, in terms of the acquisition of technical skills?
-What were the most/least helpful aspects of the internship, in terms of the acquisition of soft skills and career exploration?
-What could be improved about the internship program?
-Did interns’ confidence in learning/doing technical work increase over the course of the internship?
-Did interns’ confidence in pursuing a STEM major/career increase over the course of the internship?
-Did interns’ college or career plans change over the course of the internship?
+- What were the most/least helpful aspects of the internship, in terms of the acquisition of technical skills?
+- What were the most/least helpful aspects of the internship, in terms of the acquisition of soft skills and career exploration?
+- What could be improved about the internship program?
+- Did interns’ confidence in learning/doing technical work increase over the course of the internship?
+- Did interns’ confidence in pursuing a STEM major/career increase over the course of the internship?
+- Did interns’ college or career plans change over the course of the internship?
 
 
 ### Purpose
