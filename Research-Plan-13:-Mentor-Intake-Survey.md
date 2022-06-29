@@ -1,6 +1,7 @@
 # Mentor Intake Survey
 
-## Research Date: first week of July 2022
+## Research Date
+First week of mentor onboarding
 
 ## Summary of Research 
 
