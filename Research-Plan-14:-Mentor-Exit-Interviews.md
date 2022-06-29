@@ -13,6 +13,7 @@ Ongoing
 Semi-structured qualitative interviews with Hack for LA mentors.
 
 ## Current Status
+Active 
 
 ## All Issues
 - Label: [Feature: RP14](https://github.com/hackforla/internship/labels/feature%3A%20RP14)
