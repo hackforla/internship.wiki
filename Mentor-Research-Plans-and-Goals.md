@@ -4,9 +4,9 @@ Below we have detailed all of the research we intend to perform during the 2022 
 
 
 | Name of Research   | Goal                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Length in minutes | Frequency | Day        
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | --------- | ---------- 
+| ------------------ | ----------------------------------------------- | ----------------- | --------- | ---------- 
 | <strong>Surveys</strong>     |                                                                                                                                                                                 
-| survey title | Goal | length | frequency | Day 
+| [Mentor Intake Survey](https://github.com/hackforla/internship/wiki/Research-Plan-13:-Mentor-Intake-Survey) | To assess mentor knowledge of internship post-onboarding, as well as to determine what gaps in knowledge, perceived challenges, or barriers mentors experienced post-onboarding. | 5-10 min | Once | Day of Onboarding
 | survey title     | Goal | length | frequency | Day | 
 | survey title| Goal | length | frequency | Day 
 | <strong>Interviews</strong>  |   
