@@ -1,21 +1,25 @@
-# [Name of Research]
+# Weekly LinkedIn Workshop Survey
 
-## Research Date: 
+## Research Date: June 2022
 
 ## Summary of Research 
 
 ### Question
 
 ### Purpose
+To get weekly feedback on the weekly LinkedIn workshops in order to improve the workshops in the future.
 
 ### Methods
+Anonymous survey administered after each workshop.
 
 ## Current Status
+In progress.
 
 ## All Issues
 - Label: [Feature: RP11 ](https://github.com/hackforla/internship/labels/feature%3A%20RP11)
 
 ## Outstanding task items
+--Collect and analyze data.
 
 ## Assets
 
