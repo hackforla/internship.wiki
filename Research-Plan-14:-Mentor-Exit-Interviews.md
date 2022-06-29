@@ -1,4 +1,4 @@
-# [Name of Research]
+# [Mentor Exit Interviews]
 
 ## Research Date: 
 
@@ -9,6 +9,7 @@
 ### Purpose
 
 ### Methods
+Semi-structured qualitative interviews with Hack for LA mentors.
 
 ## Current Status
 
