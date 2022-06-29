@@ -13,13 +13,14 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Feature: RP 12]()
 
 ## Outstanding task items
 
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
+- [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/15VvXXlX9-4JDNCaSpqF76jxojjWrpgGk9JQ6OY9JPNw/edit)
 
 ### Scripts
 
