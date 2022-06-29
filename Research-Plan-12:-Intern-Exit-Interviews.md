@@ -13,7 +13,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP 12]()
+- Label: [Feature: RP12]()
 
 ## Outstanding task items
 
