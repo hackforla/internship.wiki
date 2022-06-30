@@ -71,6 +71,7 @@ Prepping for The IS22
       - emailed the candidate and waiting for a response as of April 20th (Please check under Received student applications)
 - Created Onboarding Materials
   - Created [TWE IS22 Intern Onboarding](https://docs.google.com/presentation/d/13tSA70FfojhQgiFoeKM5po29hOdH31wTROs1Ec2M4b8/edit?usp=sharing)
+  - Selected [Meeting Timer](https://cuckoo.team/)
   - Created [TWE IS22 Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
 - Research Recruitment Outreach
   - [Intern Intake Interviews to internal and external slack channels](https://github.com/hackforla/internship/issues/207)
