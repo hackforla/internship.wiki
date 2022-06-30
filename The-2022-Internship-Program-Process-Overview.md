@@ -69,6 +69,8 @@ Prepping for The IS22
   - a rising 10th grader reached out to us after our Service Hours presentation at BWS
     - they are not eligible to join through the BWS process.  The school is okay with us accepting them as an independent candidate
       - emailed the candidate and waiting for a response as of April 20th (Please check under Received student applications)
+- Pre Internship Outreach
+  - [Sent pre-internship email to interns](https://github.com/hackforla/internship/issues/190)
 - Created Onboarding Materials
   - Created [TWE IS22 Intern Onboarding](https://docs.google.com/presentation/d/13tSA70FfojhQgiFoeKM5po29hOdH31wTROs1Ec2M4b8/edit?usp=sharing)
   - Selected [Meeting Timer](https://cuckoo.team/)
