@@ -13,4 +13,5 @@
 | Sakari Salminiitty | Software Engineer | [Folder](https://drive.google.com/drive/folders/1DFy2C6LIywjrJn9vjZlgseKjMNzgB7WW/) | [LinkedIn](https://www.linkedin.com/in/sakari-salminiitty/)      |
 | Tung Lin           | Software Engineer | [Folder](https://drive.google.com/drive/folders/1IfmUE138QLBDiCUIp-LaFRFyah2NFb2O/) | [LinkedIn](https://www.linkedin.com/in/tung-lin-bb1745163/)      |
 
-[Time Card Form](https://docs.google.com/forms/d/e/1FAIpQLSc_S1tD_UNoYs5GoiD5PXJEnC11g0NGBt1DaYjXlkq6x-76ow/viewform)
+- [Time Card Form](https://docs.google.com/forms/d/e/1FAIpQLSc_S1tD_UNoYs5GoiD5PXJEnC11g0NGBt1DaYjXlkq6x-76ow/viewform)
+- [ime Card - makeup entry](https://docs.google.com/forms/d/e/1FAIpQLSdjRSZRoUU17y88J0DKq2QZ2TqqKqNZ3uzO2KEdJkvAPPe3Ig/viewform)
