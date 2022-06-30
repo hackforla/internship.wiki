@@ -9,8 +9,8 @@ Below we have detailed all of the research we intend to perform during the 2022 
 |[Mentor Intake Survey](https://github.com/hackforla/internship/wiki/Research-Plan-13:-Mentor-Intake-Survey)| To assess mentor knowledge of internship post-onboarding, as well as to determine what gaps in knowledge, perceived challenges, or barriers mentors experienced post-onboarding. | 5-10 min | Once | Day of Onboarding
 | Mentor Exit Survey     | To determine whether mentors' perceptions of themselves as mentors changed over the course of the internship, as well as to determine how their mentorship experience might be improved for future internships. | 5-10 min | Once | Day of Offboarding | 
 | <strong>Interviews</strong>  |   
-|Mentor Intake Interview| To gain further insights into mentors' background, expectations, and mentorship style. | 30 min | Once | TBD 
-| interview title   | Goal | length | frequency | day |
+|[Mentor Intake Interview](https://github.com/hackforla/internship/wiki/Research-Plan-8:-Mentor-Intake-Interviews)| To gain further insights into mentors' background, expectations, and mentorship style. | 30 min | Once | TBD 
+|[https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews](Mentor Exit Interview)| To gain further insights into mentors' experiences in being a mentor, as well as to determine how the internship mentorship process could be improved in future years. | 30 min | Once | TBD |
 
 #### Consent
 - Consent Request Email URL
