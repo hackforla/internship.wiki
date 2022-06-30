@@ -37,6 +37,7 @@ We are waiting for parental consent to analyze the collected interviews.
 - [Informed Consent Form](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/edit)
 
 ### Training
+- [Outreach](https://github.com/hackforla/internship/issues/207)
 - [TWE RP6 Intern Intake Interview Training-IS 22 Slides](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
 - [TWE RP6 Intern Intake Interview Instructions](https://docs.google.com/document/d/1UwjsKQcVc3ZQRCaePmygM4o-b9paSEsbczTZV0RFucY)
 - [TWE RP6 Intern Intake Interview Script/Form - Practice Copy](https://docs.google.com/forms/d/e/1FAIpQLSeukVnzqTUx-6s1qB44tRsaq6VfbZve8WmYGj65yuuyVOG7yg/viewform?usp=pp_url&entry.998411156=Mugtaba&entry.963624865=1&entry.618797341=No)
