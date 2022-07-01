@@ -12,7 +12,7 @@
 
 ## Current Status
 ## All Issues
-- Label: [Research: RP1](https://github.com/hackforla/internship/labels/Research%3A%20RP1)
+- Label: [Research: RP001](https://github.com/hackforla/internship/labels/Research%3A%20RP001)
 
 ## Outstanding task items
 - [Finish Research Plan 1](https://github.com/hackforla/internship/issues/53) - the presentation of findings slide deck needs to be updated to match the new slide template and logo.  Currently in the Icebox because templates are not completed.
