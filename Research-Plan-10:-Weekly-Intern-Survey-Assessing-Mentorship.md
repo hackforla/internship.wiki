@@ -13,7 +13,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Research: RP10 ](https://github.com/hackforla/internship/labels/Research%3A%20RP10)
+- Label: [Research: RP010 ](https://github.com/hackforla/internship/labels/Research%3A%20RP010)
 
 ## Outstanding task items
 
