@@ -26,7 +26,7 @@ We will conduct Zoom interviews with interns, which will consist of a combinatio
 In-Progress
 
 ## All Issues
-- Label: [Research: RP12](https://github.com/hackforla/internship/labels/Research%3A%20RP12)
+- Label: [Research: RP012](https://github.com/hackforla/internship/labels/Research%3A%20RP012)
 
 ## Outstanding task items
 - Train Interviewers
