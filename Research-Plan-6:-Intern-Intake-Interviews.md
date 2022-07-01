@@ -18,7 +18,7 @@ Interviews conducted over Zoom that include a range of qualitative and quantitat
 We are waiting for parental consent to analyze the collected interviews.  
 
 ## All Issues
-- Label: [Feature: RP6](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22feature%3A+RP6%22)
+- Label: [Research: RP6](https://github.com/hackforla/internship/labels/Research%3A%20RP6)
 
 ## Outstanding task items
 - Data Analysis
