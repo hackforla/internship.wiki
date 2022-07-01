@@ -16,7 +16,7 @@ Anonymous survey administered after each workshop.
 In progress.
 
 ## All Issues
-- Label: [Research: RP11 ](https://github.com/hackforla/internship/labels/Research%3A%20RP11)
+- Label: [Research: RP011 ](https://github.com/hackforla/internship/labels/Research%3A%20RP011)
 
 ## Outstanding task items
 --Collect and analyze data.
