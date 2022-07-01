@@ -50,6 +50,7 @@ A pre-post survey will encompass the following:
 ### Scripts
 
 ### Survey Forms
+[Draft of Survey Items](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit#heading=h.zgpmukqxk19)
 [Mentor Survey - Google Form](https://docs.google.com/forms/d/1eQou3oATIYXoeApkD1ftY37HVNrIPOTUCyzsQfgbPGY/edit)
 
 ### Synthesis (Miro or Figjam)
