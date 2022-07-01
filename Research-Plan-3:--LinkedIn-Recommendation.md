@@ -13,7 +13,7 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 
 ## Current Status
 ## All Issues
-- Label: [Feature: RP3 ](https://github.com/hackforla/internship/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+RP3%22)
+- Label: [Research: RP3 ](https://github.com/hackforla/internship/labels/Research%3A%20RP3)
 
 ## Outstanding task items
 - See Issue [Research Plan: LinkedIn Recommendation #147](https://github.com/hackforla/internship/issues/147)
