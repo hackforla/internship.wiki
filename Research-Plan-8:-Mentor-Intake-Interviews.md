@@ -13,7 +13,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP8](https://github.com/hackforla/internship/issues?q=label%3A%22Feature%3A+RP8%22+)
+- Label: [Feature: RP8](https://github.com/hackforla/internship/labels/Research%3A%20RP8)
 - Project Progress (GitHub issue): https://github.com/hackforla/internship/issues/208
 ### Related Mentor issues
 - [search in issue tab for mentor](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aopen+mentor)
