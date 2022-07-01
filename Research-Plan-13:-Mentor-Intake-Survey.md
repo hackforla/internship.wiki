@@ -37,7 +37,7 @@ A pre-post survey will encompass the following:
 ## Current Status
 
 ## All Issues
-- Label: [Research: RP13](https://github.com/hackforla/internship/labels/Research%3A%20RP13)
+- Label: [Research: RP013](https://github.com/hackforla/internship/labels/Research%3A%20RP013)
 
 ## Outstanding task items
 
