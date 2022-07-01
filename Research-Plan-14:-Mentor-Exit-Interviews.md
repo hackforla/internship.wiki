@@ -16,7 +16,7 @@ Semi-structured qualitative interviews with Hack for LA mentors.
 Active 
 
 ## All Issues
-- Label: [Research: RP14](https://github.com/hackforla/internship/labels/Research%3A%20RP14)
+- Label: [Research: RP014](https://github.com/hackforla/internship/labels/Research%3A%20RP014)
 
 ## Outstanding task items
 
