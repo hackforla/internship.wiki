@@ -56,6 +56,8 @@ We are waiting for parental consent to analyze the collected interviews.
 ![image](https://user-images.githubusercontent.com/37763229/173421001-515a76a8-8b43-4623-b2b1-1b5d54038ef4.png)
 </details>
 
+
+
 ```
 Looking to build up your resume as a UI/UX researcher with hands-on experience conducting interviews? Hack for LA's Internship project is :eyes: looking for volunteer researchers to conduct interviews with our high school and college-age interns.
 :point_right: Onboarding happens tonight, Monday, June 13th from 6-8pm PST
@@ -64,7 +66,18 @@ Looking to build up your resume as a UI/UX researcher with hands-on experience c
 :interrobang:Read our overview page to find answers to all your questions and Let us know you are interested!
 
 ```
+<details>
+<summary>sent to Hack for LA Slack UI/UX channel 2022-06-11-2:19</summary>
 
+![image](https://user-images.githubusercontent.com/37763229/173205209-2651801d-52a6-4b27-9408-e934f7e21787.png)
+</details>
+
+```
+@channel Hack for LA's #Internship project is :eyes:  looking for researchers to conduct interviews.
+:tada:Training will be provided Wednesday, June 15 from 5-6pm PST.
+:alarm_clock: Interviews are scheduled for Monday, June 20th at 12pm (noon) PST.
+:interrobang:Read our overview page to find answers to all your questions and [Let us know you are interested](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)!
+```
 
 #### Training Materials
 - [TWE RP6 Intern Intake Interview Training-IS 22 Slides](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
