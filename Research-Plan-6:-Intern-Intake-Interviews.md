@@ -35,6 +35,9 @@ We are waiting for parental consent to analyze the collected interviews.
 - [TWE RP6 Intern Intake Interview Upload Form](https://docs.google.com/forms/d/e/1FAIpQLSfZ-SJAPQQECS_fH3AhDydAc06OpXu6JwjHfSuH6mpupiKb6A/viewform)
 - [Informed Consent Form](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/edit)
 
+### Consent
+We created a new section on the website for Parents/Guardians.  All the intern consent info can be found on this page https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals
+
 ### Training
 
 #### Dates and Invitations
