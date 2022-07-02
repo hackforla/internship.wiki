@@ -44,11 +44,11 @@ We are waiting for parental consent to analyze the collected interviews.
 - ⏰ Internship UXR Interviews, Monday 20th,2022 11:45am-1pm PST
 
 
-
-
 #### UXR Recruitment
 - Summer 2022 UXR Interest Form: [Edit](https://docs.google.com/forms/d/1lwISoHb6bSTK0lQBZ3j0KYqcVexv5Vq1HYdAkHgKL4c/edit) | [View](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform) 
-- [Outreach](https://github.com/hackforla/internship/issues/207)
+- [Outreach issue](https://github.com/hackforla/internship/issues/207)
+- Recruitment channels
+  - We copied the [UI/UX Recruitment Channel](https://docs.google.com/spreadsheets/d/1TuDelZ_pCg1pc9murZaYMsnv7CgEwXvoVtH5Jkt32XM/preview) doc, and then annotated [our version](https://docs.google.com/spreadsheets/d/1smQ2jWwh6e8oI5R3jFjqAHvjlIbSDtxc-7YfCsIcJ5g/edit), so we could collaborate
 - Messaging
 <details>
 <summary>Recruitment message for channels outside of Hack for LA</summary>
