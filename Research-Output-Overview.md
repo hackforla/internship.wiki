@@ -45,6 +45,8 @@ This page will house all the research done by the Internship team.  It's current
 - [TWI: Personas, targets, reasons](https://docs.google.com/spreadsheets/d/1ajLL4MMGVUOE0A3N6UEcLqYjKiT3QRinx9uHAUaDjsA/edit#gid=0)
 ### Issue Links
 - [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
+- What technical skills did the interns have coming into the internship 
+  - Scale to use for skills assessment: `1-Never heard of it; 2-I've heard of it; 3-I studied it; 4-I've done it; 5-I'm fully fluent in it`
 
 ## Template
 [WIKI Template for Research](research-wiki-template)
