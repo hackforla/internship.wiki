@@ -43,18 +43,28 @@ We are waiting for parental consent to analyze the collected interviews.
 - 🎉Training for Internship UXR Interviews, Wednesday, June 15,2022 from 5-6pm PST
 - ⏰ Internship UXR Interviews, Monday 20th,2022 11:45am-1pm PST
 
-<details>
-<summary>Recruitment message for channels outside of Hack for LA</summary>
 
-Looking to build up your resume as a UI/UX researcher with hands-on experience conducting interviews? Hack for LA's #Internship project is 👀 looking for volunteer researchers to conduct interviews with our high school and college-age interns. 🎉 Training will be provided Wednesday, June 15 from 5-6pm PST.
-⏰ Interviews are scheduled for Monday, June 20th at 12pm (noon) PST.
-⁉️ Read our overview page to find answers to all your questions and [Let us know you are interested](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)!
-👉 Make sure to attend the [Onboarding event](https://www.meetup.com/hackforla/events/vfcnrsydcjbrb/) TONIGHT (6/13) at 6pm PST in order to be considered
-</details>
+
 
 #### UXR Recruitment
 - Summer 2022 UXR Interest Form: [Edit](https://docs.google.com/forms/d/1lwISoHb6bSTK0lQBZ3j0KYqcVexv5Vq1HYdAkHgKL4c/edit) | [View](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform) 
 - [Outreach](https://github.com/hackforla/internship/issues/207)
+- Messaging
+<details>
+<summary>Recruitment message for channels outside of Hack for LA</summary>
+
+![image](https://user-images.githubusercontent.com/37763229/173421001-515a76a8-8b43-4623-b2b1-1b5d54038ef4.png)
+</details>
+
+```
+Looking to build up your resume as a UI/UX researcher with hands-on experience conducting interviews? Hack for LA's Internship project is :eyes: looking for volunteer researchers to conduct interviews with our high school and college-age interns.
+:point_right: Onboarding happens tonight, Monday, June 13th from 6-8pm PST
+:tada:Training will be provided Wednesday, June 15 from 5-6pm PST.
+:alarm_clock: Interviews are scheduled for Monday, June 20th at 12pm (noon) PST.
+:interrobang:Read our overview page to find answers to all your questions and Let us know you are interested!
+
+```
+
 
 #### Training Materials
 - [TWE RP6 Intern Intake Interview Training-IS 22 Slides](https://docs.google.com/presentation/d/1kAo2QSam5rCAsffk14PQb-lqkVZykCNqsU_kHZQXmxY/)
