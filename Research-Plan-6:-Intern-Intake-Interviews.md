@@ -25,6 +25,7 @@ We are waiting for parental consent to analyze the collected interviews.
 - Data Presentation
 
 ## Assets
+- Wiki pages
 - [Recruitment for UXRs-Internal HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
 - [Recruitment for UXRs-External HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training-external-recruitment)
 
