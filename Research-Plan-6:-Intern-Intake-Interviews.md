@@ -25,9 +25,7 @@ We are waiting for parental consent to analyze the collected interviews.
 - Data Presentation
 
 ## Assets
-- Wiki pages
-  - [Recruitment for UXRs-Internal HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
-  - [Recruitment for UXRs-External HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training-external-recruitment)
+
 
 ### Research Plan (including Audience Identification documentation)
 - [TWE–Research–IS22 Total Research Plan Overview- WIP](https://docs.google.com/document/d/1IrxRUvIUtR-v6EJLQIczfgs6QA3aAfvUIO-lCZDNmd0/edit)
@@ -46,6 +44,9 @@ We are waiting for parental consent to analyze the collected interviews.
 
 
 #### UXR Recruitment
+- Wiki pages
+  - [Recruitment for UXRs-Internal HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)
+  - [Recruitment for UXRs-External HfLA](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training-external-recruitment)
 - Summer 2022 UXR Interest Form: [Edit](https://docs.google.com/forms/d/1lwISoHb6bSTK0lQBZ3j0KYqcVexv5Vq1HYdAkHgKL4c/edit) | [View](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform) 
 - [Outreach issue](https://github.com/hackforla/internship/issues/207)
 - Recruitment channels
