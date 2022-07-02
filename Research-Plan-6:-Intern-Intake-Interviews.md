@@ -37,6 +37,21 @@ We are waiting for parental consent to analyze the collected interviews.
 - [Informed Consent Form](https://docs.google.com/document/d/1eVe-fW2I_H10e2E0WYkBAFTMiH56u4TzCpaucPVjXJk/edit)
 
 ### Training
+
+#### Dates and Invitations
+- invites were sent using internship-ux@hackforla.org
+- 🎉Training for Internship UXR Interviews, Wednesday, June 15,2022 from 5-6pm PST
+- ⏰ Internship UXR Interviews, Monday 20th,2022 11:45am-1pm PST
+
+<details>
+<summary>Recruitment message for channels outside of Hack for LA</summary>
+
+Looking to build up your resume as a UI/UX researcher with hands-on experience conducting interviews? Hack for LA's #Internship project is 👀 looking for volunteer researchers to conduct interviews with our high school and college-age interns. 🎉 Training will be provided Wednesday, June 15 from 5-6pm PST.
+⏰ Interviews are scheduled for Monday, June 20th at 12pm (noon) PST.
+⁉️ Read our overview page to find answers to all your questions and [Let us know you are interested](https://github.com/hackforla/internship/wiki/RP6:-UXR-Training)!
+👉 Make sure to attend the [Onboarding event](https://www.meetup.com/hackforla/events/vfcnrsydcjbrb/) TONIGHT (6/13) at 6pm PST in order to be considered
+</details>
+
 #### UXR Recruitment
 - Summer 2022 UXR Interest Form: [Edit](https://docs.google.com/forms/d/1lwISoHb6bSTK0lQBZ3j0KYqcVexv5Vq1HYdAkHgKL4c/edit) | [View](https://docs.google.com/forms/d/e/1FAIpQLScpkZ1WAVBPbbTalANblWkSGkVdrLZJTuuX0jEjzGxD8p19aA/viewform) 
 - [Outreach](https://github.com/hackforla/internship/issues/207)
