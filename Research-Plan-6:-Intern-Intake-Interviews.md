@@ -47,6 +47,7 @@ We are waiting for parental consent to analyze the collected interviews.
 - [TWE RP6 Intern Intake Interview Script/Form - Practice Copy](https://docs.google.com/forms/d/e/1FAIpQLSeukVnzqTUx-6s1qB44tRsaq6VfbZve8WmYGj65yuuyVOG7yg/viewform?usp=pp_url&entry.998411156=Mugtaba&entry.963624865=1&entry.618797341=No)
 - [Recording Folder](https://docs.google.com/spreadsheets/d/1G6IgfvTdfnJRPbqxPkqfQ3dOSf8nvYqy0JVifhY6QdU/edit#gid=1806338047)
 - [TWE: RP6: Intern Intake Interview Session Table, rollcall](https://docs.google.com/spreadsheets/d/11agqyxXr-sD_nCbUQJoh49NACqr9GiThd25lGe6ajQw/edit#gid=0) - this page tells us who received the training.
+- Training session timer link: https://cuckoo.team/InternIntakeInterviewTraining
 
 ### Easy Retro
 - From the training
