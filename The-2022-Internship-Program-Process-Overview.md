@@ -86,6 +86,7 @@ Prepping for The IS22
   - [Intern Intake Interviews to internal and external slack channels](https://github.com/hackforla/internship/issues/207)
 - [Intern Research Spreadsheet with links](https://docs.google.com/spreadsheets/d/1Y2VeHEUhmx4UX6y8CtbCHy2ilH76lWO4_xAVoqnLyME/edit#gid=1271462147)
 - Consent Process
+  - Created a [form](https://docs.google.com/forms/d/e/1FAIpQLSdm9hq_pggAnIhXVhejPtpotZgIDcuOwkjNftZMVCTL7r84Vw/viewform) to collect parent emails
   - Drafted an email to parents/guardians
   - Created a [parent/guardian section](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians) on the Wiki
   - Created a [Parent Consent Form for Surveys/Interviews](https://docs.google.com/forms/d/e/1FAIpQLSe448BM3v-Q8DUPFX109oJVwWtV9q3UzMP_wSCQmPWesbbSdQ/viewform) containing questions that the interns will be asked through surveys/interviews during the course of the interview
