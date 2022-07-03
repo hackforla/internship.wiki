@@ -77,6 +77,7 @@ Prepping for The IS22
   - Selected [Meeting Timer](https://cuckoo.team/)
 - Mentorship Program
   - Created [TWE IS22 Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
+- Created [Intern Project/Meeting Spreadsheet](https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
 - Research Recruitment Outreach
   - [Intern Intake Interviews to internal and external slack channels](https://github.com/hackforla/internship/issues/207)
 - Mentorship Communication
@@ -109,3 +110,4 @@ Prepping for The IS22
   - Why they choose the dates for the internship postings in Feb instead of matching the college internship posting schedule.
 - Develop parental consent form for interns under the age of 18.
 - Define all dates for the internship and announce before application process starts.  See [TWE: Intern availability email - Junior S/W Engineers](https://github.com/hackforla/internship/issues/209) for details
+- Create the Project/Meeting spreadsheet and send meeting invites to interns a day before the onboarding and just have them confirm that they received and accepted the invites
