@@ -85,6 +85,10 @@ Prepping for The IS22
   - We sent mail merge emails to 6 mentors who responded to the interest form.
   - We sent additional email requests to increase female recruitment for software engineer mentors. 
 - [Intern Research Spreadsheet with links](https://docs.google.com/spreadsheets/d/1Y2VeHEUhmx4UX6y8CtbCHy2ilH76lWO4_xAVoqnLyME/edit#gid=1271462147)
+- Consent Process
+ - Drafted an email to parents/guardians
+ - Created a [parent/guardian section](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians) on the Wiki
+ - Created a consent form for the parents containing questions that the interns will be asked through surveys/interviews during the course of the interview
 
 
 ## External Links
