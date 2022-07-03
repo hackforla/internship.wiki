@@ -75,20 +75,20 @@ Prepping for The IS22
   - Defined [day 1 activites](https://docs.google.com/spreadsheets/d/1GTA7ULcliiQY7NvI199i6r8XrqC3CN-Sm98UWzP3ZA4/edit#gid=1907978168) and agenda
   - Created [TWE IS22 Intern Onboarding](https://docs.google.com/presentation/d/13tSA70FfojhQgiFoeKM5po29hOdH31wTROs1Ec2M4b8/edit?usp=sharing)
   - Selected [Meeting Timer](https://cuckoo.team/)
-  - Created [Intern Project/Meeting Spreadsheet]
+  - Created [Intern Project/Meeting Spreadsheet](https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
 - Mentorship Program
-  - Created [TWE IS22 Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
-(https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
+  - Communication
+    - We sent mail merge emails to 6 mentors who responded to the interest form
+    - We sent additional email requests to increase female recruitment for software engineer mentors
+  - Onboarding 
+    - Created [TWE IS22 Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
 - Research Recruitment Outreach
   - [Intern Intake Interviews to internal and external slack channels](https://github.com/hackforla/internship/issues/207)
-- Mentorship Communication
-  - We sent mail merge emails to 6 mentors who responded to the interest form.
-  - We sent additional email requests to increase female recruitment for software engineer mentors. 
 - [Intern Research Spreadsheet with links](https://docs.google.com/spreadsheets/d/1Y2VeHEUhmx4UX6y8CtbCHy2ilH76lWO4_xAVoqnLyME/edit#gid=1271462147)
 - Consent Process
- - Drafted an email to parents/guardians
- - Created a [parent/guardian section](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians) on the Wiki
- - Created a consent form for the parents containing questions that the interns will be asked through surveys/interviews during the course of the interview
+  - Drafted an email to parents/guardians
+  - Created a [parent/guardian section](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians) on the Wiki
+  - Created a [Parent Consent Form for Surveys/Interviews](https://docs.google.com/forms/d/e/1FAIpQLSe448BM3v-Q8DUPFX109oJVwWtV9q3UzMP_wSCQmPWesbbSdQ/viewform) containing questions that the interns will be asked through surveys/interviews during the course of the interview
 
 
 ## External Links
