@@ -75,9 +75,10 @@ Prepping for The IS22
   - Defined [day 1 activites](https://docs.google.com/spreadsheets/d/1GTA7ULcliiQY7NvI199i6r8XrqC3CN-Sm98UWzP3ZA4/edit#gid=1907978168) and agenda
   - Created [TWE IS22 Intern Onboarding](https://docs.google.com/presentation/d/13tSA70FfojhQgiFoeKM5po29hOdH31wTROs1Ec2M4b8/edit?usp=sharing)
   - Selected [Meeting Timer](https://cuckoo.team/)
+  - Created [Intern Project/Meeting Spreadsheet]
 - Mentorship Program
   - Created [TWE IS22 Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
-- Created [Intern Project/Meeting Spreadsheet](https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
+(https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
 - Research Recruitment Outreach
   - [Intern Intake Interviews to internal and external slack channels](https://github.com/hackforla/internship/issues/207)
 - Mentorship Communication
