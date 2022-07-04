@@ -15,7 +15,7 @@ Below we have detailed all of the research we intend to perform during the 2022 
 #### Consent
 - Consent Request Email URL
 - Consent Form URL
-- All surveys and interviews are voluntary.  At the beginning of each survey/interview interns are asked for their consent choice (yes/or no). 
+- All surveys and interviews are voluntary.  At the beginning of each survey/interview mentors are asked for their consent choice (yes/or no). 
 <details>
 <summary>See screenshot of survey template we use</summary>
 
