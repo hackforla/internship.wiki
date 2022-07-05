@@ -25,6 +25,7 @@
 * [TWE: RP8: Notes about Potential Research](https://docs.google.com/document/d/1dnz80FVNTH8lTIBGsdM0cMT8tfmE5YjtXIeAPiGO_Cc/edit)
 * [Slidedeck for Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
 * Mentor Research Plan: https://docs.google.com/document/d/123ylPvkIlpGyHssOXNpWoxeD2isf3iS6LzYlJ-PKLB4/edit#
+* Mentor Research Plans and Goals: https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals
 
 **Consent Forms**
 * Google Drive: https://drive.google.com/drive/folders/1qTW_AoCPvA1c1-Qckg-7qXiA19ZcA2JN
