@@ -25,7 +25,13 @@
 * [TWE: RP8: Notes about Potential Research](https://docs.google.com/document/d/1dnz80FVNTH8lTIBGsdM0cMT8tfmE5YjtXIeAPiGO_Cc/edit)
 * [Slidedeck for Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
 * Mentor Research Plan: https://docs.google.com/document/d/123ylPvkIlpGyHssOXNpWoxeD2isf3iS6LzYlJ-PKLB4/edit#
-* Consent Form Templates: https://drive.google.com/drive/folders/1qTW_AoCPvA1c1-Qckg-7qXiA19ZcA2JN
+* Consent Form: 
+Google Drive: https://drive.google.com/drive/folders/1qTW_AoCPvA1c1-Qckg-7qXiA19ZcA2JN
+Consent Request Email URL https://docs.google.com/document/d/1_OFu77bRbJ3oYb_TcEE6ghCBAmeNoCD67kGD2ndpLls/edit?skip_itp2_check=true
+Consent Form to be attached as a Paper Copy with Consent Request Email https://docs.google.com/document/d/1DaEWDYA2qYgru2ZRqO07PZwaOdHbfZzp/edit#
+Consent Form URL https://docs.google.com/forms/d/13Hj9alj786A2a24upGr4CuC56TgjpIHnkbZR9thPoEU/edit
+All surveys and interviews are voluntary. At the beginning of each survey/interview mentors are asked for their consent choice (yes/or no).
+
 
 
 
