@@ -1,7 +1,7 @@
 **Check Research Plan 8, Total Mentor Research Overview_Mentor Research Plans, Page 4**
 https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit
 
-_**Mentor Intake Interviews **_
+**Mentor Intake Interviews**
 
 The goal of this mentor intake interview is to emulate the Intern Intake Interviews and is to be conducted during the initial days of the mentorship program. 
 
