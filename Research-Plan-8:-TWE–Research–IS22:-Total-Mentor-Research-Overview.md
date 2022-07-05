@@ -42,8 +42,9 @@
 
 
 ### Research Plan (including Audience Identification documentation)
-* [RP8 - Mentor Post-Onboarding Survey](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit?usp=sharing)
+* [RP8 - Total Mentor Research Overview, Mentor Research Plans](https://docs.google.com/document/d/123ylPvkIlpGyHssOXNpWoxeD2isf3iS6LzYlJ-PKLB4/edit)
 * [Intern Evaluation of Mentor](https://docs.google.com/document/d/1OPpNYnRh6Dl1VyyQ6-QuPgUhgahgSX8_pwwh6Kg9ZQA/edit?usp=sharing)
+* Mentor Research Plans and Goals https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals
 
 ### Scripts
 
