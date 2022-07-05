@@ -38,7 +38,7 @@ In-Progress
 
 ### Research Plan (including Audience Identification documentation)
 - [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/15VvXXlX9-4JDNCaSpqF76jxojjWrpgGk9JQ6OY9JPNw/edit)
-- [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/15VvXXlX9-4JDNCaSpqF76jxojjWrpgGk9JQ6OY9JPNw/edit) - version for Guardians
+- [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/19iJ1FuMrlQbq6FHC1NY8H9hoAUmDivncO1CtCxM3DBo/edit) - version for Guardians
 
 ### Scripts
 
