@@ -21,5 +21,5 @@ Below we have detailed all of the research we intend to perform during the 2022 
 <details>
 <summary>See screenshot of survey template we use</summary>
 
-<img src="https://user-images.githubusercontent.com/65616818/175839076-8061ee69-ff61-4549-b37c-a57cd45da011.png" alt="same as text above" width=350px>
+<img src="https://user-images.githubusercontent.com/37763229/177646396-1f60fbb8-61be-4402-8d17-afe79e84f909.png" alt="same as text above" width=350px>
 </details>
