@@ -9,10 +9,6 @@
 - [Project Manager](https://github.com/hackforla/internship/wiki/Summer-2022-Project-Manager-Intern-Posting)
 
 ### Research Plans
-In an effort to improve our program, we routinely conduct surveys/interviews to collect data for research. 
-* There is an intake interview to create baselines for the intern and our program. 
-* Interns will be asked to provide feedback on the value that a specific activity delivered (e.g., the weekly LinkedIn workshop, daily standups, etc.), in the form of short surveys.  This information will help us to understand if we are delivering value to the interns, areas where we need to improve our instruction, and how it is improving their confidence and competence in the skill area.
-* There will be an exit interview, designed to collect feedback on the overall value delivered by the internship.
+* Read about the [Intern Research Plans and Goals](Intern-Research-Plans-and-Goals) and see our survey/interview questions and active consent process.
 * The mentorship component of the program, will match all interns 18+  with a mentor for 1-on-1 coaching sessions, and we will both interview the mentors and ask for feedback periodically. Interns under 18 will receive mentoring from Hack for LA's Executive Director on an as needed basis.
 
-Read more details about the [Intern Research Plans and Goals](Intern-Research-Plans-and-Goals) and see our survey/interview questions and active consent process.
