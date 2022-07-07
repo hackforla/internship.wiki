@@ -13,12 +13,14 @@ Below we have detailed all of the research we intend to perform during the 2022 
 |[Mentor Exit Interview](https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews)| To gain further insights into mentors' experiences in being a mentor, as well as to determine how the internship mentorship process could be improved in future years. | 30-45 min | Once | TBD |
 
 #### Consent
-- Consent Request Email URL https://docs.google.com/document/d/1_OFu77bRbJ3oYb_TcEE6ghCBAmeNoCD67kGD2ndpLls/edit?skip_itp2_check=true
-- Consent Form to be attached as a Paper Copy with Consent Request Email https://docs.google.com/document/d/1DaEWDYA2qYgru2ZRqO07PZwaOdHbfZzp/edit#
-- Consent Google Form URL https://docs.google.com/forms/d/13Hj9alj786A2a24upGr4CuC56TgjpIHnkbZR9thPoEU/edit
+- [Consent Request Email URL](https://docs.google.com/document/d/1_OFu77bRbJ3oYb_TcEE6ghCBAmeNoCD67kGD2ndpLls/edit?skip_itp2_check=true)
+- [Consent Form to be attached as a Paper Copy with Consent Request Email](https://docs.google.com/document/d/1c6SKPty8dP6J58x5n7FrcomH6ryc0iZW_ZrvrE58M0Q/edit?usp=sharing)
+- [Consent Google Form URL](https://forms.gle/BjA7XA2EGJDkXYce8)
 - All surveys and interviews are voluntary.  At the beginning of each survey/interview mentors are asked for their consent choice (yes/or no). 
+
 <details>
 <summary>See screenshot of survey template we use</summary>
-
-IMAGE SOURCE CODE
+<img src="https://drive.google.com/file/d/1Zm0gGFItIMUIGK-G8HBiT59R6Cny9ASU/view?usp=sharing" alt="same as text above" width=350px>
 </details>
+
+[Google Form Survey Screenshot](https://drive.google.com/file/d/1Zm0gGFItIMUIGK-G8HBiT59R6Cny9ASU/view?usp=sharing)
