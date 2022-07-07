@@ -35,19 +35,27 @@ A pre-post survey will encompass the following:
 | Perceived challenges or barriers | Attitudinal scaled items |
 
 ## Current Status
+* Intake survey sent to onboarded mentors during onboarding.
+* Resent survey to mentors who consented but did not complete the survey.
+* Waiting for all intake surveys to come back.
 
 ## All Issues
 - Label: [Research: RP013](https://github.com/hackforla/internship/labels/Research%3A%20RP013)
 
 ## Outstanding task items
+* Make sure that all mentors have had an opportunity to participate.
+* Create Research Plan for exit survey.
 
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-[TWE: RP13 Mentor Post-Onboarding Survey - Research Plan & Survey Items](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit?usp=sharing)
+Internal Research Plan: [TWE: RP13 Mentor Post-Onboarding Survey - Research Plan & Survey Items](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit?usp=sharing)
+
+Mentor Research Plan (Lean Version): [Mentor Intake Survey Research Plan Goals & Questions](https://docs.google.com/document/d/131HMrA53YMC-a0lbGDauzs-D9tMTCZuFx9bZD3tNqwg/edit)
 
 
 ### Scripts
+N/A
 
 ### Survey Forms
 [Draft of Survey Items](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit#heading=h.zgpmukqxk19)
