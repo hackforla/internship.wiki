@@ -13,7 +13,6 @@ Below we have detailed all of the research we intend to perform during the 2022 
 | Mentor Exit Interview | To gain further insights into mentors' experiences in being a mentor, as well as to determine how the internship mentorship process could be improved in future years. | 30-45 min | Once | TBD | Plan | Script
 
 #### Consent
-- [Consent Request Email URL](https://docs.google.com/document/d/1_OFu77bRbJ3oYb_TcEE6ghCBAmeNoCD67kGD2ndpLls/edit?skip_itp2_check=true)
 - [Informed Consent Overview](https://docs.google.com/document/d/1c6SKPty8dP6J58x5n7FrcomH6ryc0iZW_ZrvrE58M0Q/preview)
 - [Consent Google Form URL](https://forms.gle/BjA7XA2EGJDkXYce8)
 - All surveys and interviews are voluntary.  At the beginning of each survey/interview mentors are asked for their consent choice (yes/or no). 
