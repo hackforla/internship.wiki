@@ -90,6 +90,10 @@ Prepping for The IS22
   - Drafted an email to parents/guardians
   - Created a [parent/guardian section](https://github.com/hackforla/internship/wiki/Project-Introduction-for-parents-and-guardians) on the Wiki
   - Created a [Parent Consent Form for Surveys/Interviews](https://docs.google.com/forms/d/e/1FAIpQLSe448BM3v-Q8DUPFX109oJVwWtV9q3UzMP_wSCQmPWesbbSdQ/viewform) containing questions that the interns will be asked through surveys/interviews during the course of the interview
+  - Sent Parental Consent using [mail merge document.](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo/edit?usp=sharing).
+  - Created a mentor [informed consent overview document](https://docs.google.com/document/d/1c6SKPty8dP6J58x5n7FrcomH6ryc0iZW_ZrvrE58M0Q/edit).
+  - Created a corresponding mentor [informed consent form](https://docs.google.com/forms/d/13Hj9alj786A2a24upGr4CuC56TgjpIHnkbZR9thPoEU/edit).
+  - Sent mentors link to informed consent document during mentor onboarding. 
 
 
 ## External Links
