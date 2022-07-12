@@ -18,6 +18,7 @@
 ## Outstanding task items
 
 ## Assets
+- [Weekly Standup Survey](https://docs.google.com/forms/d/1fPgL9a4ObfuUbUW1l6Wo_YbLOK-0mekoyhfM4H35ShU/edit)
 
 ### Research Plan (including Audience Identification documentation)
 
