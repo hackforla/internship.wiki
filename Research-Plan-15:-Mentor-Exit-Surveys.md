@@ -1,6 +1,6 @@
 # Research Plan 15: Mentor Exit Surveys
 
-## Research Date: 
+## Research Date: July 28th, 2022
 
 ## Summary of Research 
 
@@ -34,3 +34,4 @@
 ---
 ### Related Wiki Pages
 - [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
