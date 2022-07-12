@@ -21,9 +21,9 @@
 
 ### Research Plan (including Audience Identification documentation)
 
-### Scripts
+### Survey
 
-### Interview recordings & Transcripts
+### Final Data
 
 ### Synthesis (Miro or Figjam)
 
