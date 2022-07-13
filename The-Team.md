@@ -5,13 +5,11 @@
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
 | Rabia Shaikh  | Product Manager |
-| Seena Iype  | Product Manager |
-| Bilkish Gautham  | Product Manager | 
 | Grace Amaogu  | Product Manager | 
 | Annie Truong | Product Manager |
 | Elizabeth Pierotti | Product Manager | 
-| Prakhar Singh  | UI/UX Designer | 
-| Alejandra Arevalo  | UI/UX Designer | 
+| Alejandra Arevalo  | UI/UX Designer |
+| Snigdha Behara  | UX delivery lead | 
 | Christine El Ouardani  | UX Lead | 
 | Aditi Paul  | UX Researcher | 
 | Tin Do  | Business Analyst | 
@@ -21,7 +19,7 @@
 Former Team members who have contributed to making the 2022 Internship happen
 | Name          | Role         |
 | ------------- | -------------|
-| Snigdha Behara  | UX delivery lead | 
+| Prakhar Singh  | UI/UX Designer | 
 | Maricel Dizon  | UX Researcher | 
 | Michelle Tran  | UX Researcher | 
 | Justin Lee  | UX Researcher |
@@ -29,6 +27,8 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Susan Zhuang  | UI Designer | 
 | Cherilyn Seetho  | UI Designer |  
 | Maria Sailo  | UX Researcher |
+| Seena Iype  | Product Manager |
+| Bilkish Gautham  | Product Manager |
 
  
 ## 2021 Summer Internship (inaugural class)
