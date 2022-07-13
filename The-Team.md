@@ -5,7 +5,7 @@
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
 | Rabia Shaikh  | Product Manager |
-| Grace Amaogu  | Product Manager | 
+
 | Annie Truong | Product Manager |
 | Elizabeth Pierotti | Product Manager | 
 | Alejandra Arevalo  | UI/UX Designer |
@@ -29,6 +29,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Maria Sailo  | UX Researcher |
 | Seena Iype  | Product Manager |
 | Bilkish Gautham  | Product Manager |
+| Grace Amaogu  | Product Manager | 
 
  
 ## 2021 Summer Internship (inaugural class)
