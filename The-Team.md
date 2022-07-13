@@ -5,7 +5,6 @@
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
 | Rabia Shaikh  | Product Manager |
-
 | Annie Truong | Product Manager |
 | Elizabeth Pierotti | Product Manager | 
 | Alejandra Arevalo  | UI/UX Designer |
