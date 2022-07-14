@@ -1,4 +1,4 @@
-# [Name of Research]
+# Weekly Standup Surveys
 
 ## Research Date: 
 
@@ -7,13 +7,16 @@
 ### Question
 
 ### Purpose
+We will be administering weekly surveys to assess what interns are getting out of the daily standup sessions and how these sessions can be improved.  
 
 ### Methods
+Survey--combination of quantitative and qualitative questions.
 
 ## Current Status
 
 ## All Issues
 - Label: [Research: RP009 ](https://github.com/hackforla/internship/labels/Research%3A%20RP009)
+- (https://github.com/hackforla/internship/issues/239)
 
 ## Outstanding task items
 
