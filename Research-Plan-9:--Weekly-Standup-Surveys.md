@@ -16,7 +16,7 @@ Survey--combination of quantitative and qualitative questions.
 
 ## All Issues
 - Label: [Research: RP009 ](https://github.com/hackforla/internship/labels/Research%3A%20RP009)
-- (https://github.com/hackforla/internship/issues/239)
+- [Create LinkedIn Workshop and Standup Meeting Surveys #239](https://github.com/hackforla/internship/issues/239)
 
 ## Outstanding task items
 
