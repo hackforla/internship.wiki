@@ -122,3 +122,5 @@ Prepping for The IS22
 - Develop parental consent form for interns under the age of 18.
 - Define all dates for the internship and announce before application process starts.  See [TWE: Intern availability email - Junior S/W Engineers](https://github.com/hackforla/internship/issues/209) for details
 - Create the Project/Meeting spreadsheet and send meeting invites to interns a day before the onboarding and just have them confirm that they received and accepted the invites
+- Create mentor onboard/offboard issues
+- 
