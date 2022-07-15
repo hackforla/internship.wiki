@@ -78,6 +78,7 @@ Prepping for The IS22
   - Created [Intern Project/Meeting Spreadsheet](https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
 - Mentorship Program
   - Communication
+    - We created a mentor [interest form](https://github.com/hackforla/internship/issues/197)
     - We sent mail merge emails to 6 mentors who responded to the interest form
     - We sent additional email requests to increase female recruitment for software engineer mentors
   - Onboarding 
