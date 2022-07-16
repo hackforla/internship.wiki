@@ -77,6 +77,7 @@ Prepping for The IS22
   - Selected [Meeting Timer](https://cuckoo.team/)
   - Created [Intern Project/Meeting Spreadsheet](https://docs.google.com/spreadsheets/d/1T1HCbqeEQ_jK1ahQ9EiRU1d5BLNqRZKGVP6dmB215uM/edit#gid=0) to keep track of intern calendar invites to relevant meetings
   - Created a [LinkedIn Profile Checklist template](https://github.com/hackforla/internship/issues/214)
+  - Created a Self Onboard issue for the interns to use during onboarding
 - Mentorship Program
   - Communication
     - We created a mentor [interest form](https://github.com/hackforla/internship/issues/197)
