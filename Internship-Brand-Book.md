@@ -7,6 +7,7 @@ The Internship project provides an opportunity for students to work in the field
 
 ### Personality
 ![IMG_0705 2](https://user-images.githubusercontent.com/37763229/179565158-4a5535f1-061b-4fdc-86d6-6c3643ab0ff1.png)
+<br>
 Tech Work Experience has an inclusive, supportive, welcoming, experimental, fun, collaborative, forgiving, can-do personality.
 
 ### Tagline
