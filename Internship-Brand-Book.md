@@ -7,7 +7,7 @@ The Internship project provides an opportunity for students to work in the field
 
 ### Personality
 [Insert image]
-[Name of Brand] has an inclusive, supportive, welcoming, experimental, fun, collaborative, forgiving, can-do personality.
+Tech Work Experience has an inclusive, supportive, welcoming, experimental, fun, collaborative, forgiving, can-do personality.
 
 ### Tagline
 Where learning STEMS from doing
