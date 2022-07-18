@@ -6,7 +6,7 @@
 The Internship project provides an opportunity for students to work in the fields of the tech industry at LA’s fastest-growing Civic tech non-profit organization to gain real-life work experiences to build confidence, competence, and encouragement to continue nurturing and developing their future in the tech industry.
 
 ### Personality
-[Insert image]
+![IMG_0705 2](https://user-images.githubusercontent.com/37763229/179565158-4a5535f1-061b-4fdc-86d6-6c3643ab0ff1.png)
 Tech Work Experience has an inclusive, supportive, welcoming, experimental, fun, collaborative, forgiving, can-do personality.
 
 ### Tagline
