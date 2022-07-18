@@ -6,13 +6,13 @@ Ongoing
 ## Summary of Research 
 
 ### Question
-The purpose of this study is to understand: 
-* Motivations for mentor participation;
-* Perceived impact of the Hack for LA mentorship program on mentors and interns;
-* Best practices related to mentorship of interns;
-* Barriers and facilitators to program success; 
-* Satisfaction with the Hack for LA mentorship program;
-* Recommendations for program improvement.
+This study seeks to answer the following questions: 
+* What motivated mentors to participate in Hack for LA's mentorship program?
+* What is the perceived impact of the Hack for LA mentorship program on mentors and interns?
+* What are best practices related to mentorship of interns?
+* What barriers and facilitators to the success of the program? 
+* How satisfied were mentors with the program?
+* What recommendations do mentors have for program improvement?
 
 ### Purpose
 The purpose of this study is to gather feedback from Hack for LA mentors about their mentorship experience so as to inform Hack for LA program improvement, planning, fundraising, and marketing.
