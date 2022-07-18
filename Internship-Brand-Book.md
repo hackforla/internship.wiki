@@ -1,6 +1,5 @@
-### Potential Names
-* TechWorkInternship
-* TechWorkExperience
+### Name
+TechWorkExperience
 
 ### Mission
 The Internship project provides an opportunity for students to work in the fields of the tech industry at LA’s fastest-growing Civic tech non-profit organization to gain real-life work experiences to build confidence, competence, and encouragement to continue nurturing and developing their future in the tech industry.
