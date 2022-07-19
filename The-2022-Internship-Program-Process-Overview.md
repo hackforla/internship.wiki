@@ -126,3 +126,4 @@ Prepping for The IS22
 - Create the Project/Meeting spreadsheet and send meeting invites to interns a day before the onboarding and just have them confirm that they received and accepted the invites
 - Create mentor onboard/offboard issues
 - Collect commitment in hours per week from interns during the application process (this will help with the [dashboard creation](https://github.com/hackforla/internship/issues/254))
+- Decide on letter/email title: Acceptance or Offer Letter for uniformity in documents and the drive
