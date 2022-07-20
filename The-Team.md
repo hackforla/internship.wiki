@@ -11,6 +11,7 @@
 | Snigdha Behara  | UX delivery lead | 
 | Christine El Ouardani  | UX Lead | 
 | Aditi Paul  | UX Researcher | 
+| Koyel Ranu  | UX Researcher | 
 | Tin Do  | Business Analyst | 
 
 
