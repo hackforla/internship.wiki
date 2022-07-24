@@ -39,7 +39,7 @@ Active
 
 
 ### Scripts
-The interview guide can be found in the research plan for this project:https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit#
+The interview guide can be found in the research plan for this project: https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit#
 
 
 ### Interview recordings & Transcripts
