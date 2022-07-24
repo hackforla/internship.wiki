@@ -128,6 +128,7 @@ Prepping for The IS22
 - Collect commitment in hours per week from interns during the application process (this will help with the [dashboard creation](https://github.com/hackforla/internship/issues/254))
 - Decide on letter/email title: Acceptance or Offer Letter so that there is uniformity in documents and the drive
 - Provide the selected interns with a video tutorial on how to write a LinkedIn Bio and have them bring a draft for the first session
+- We need a contract for researchers to agree to delete all interview content after the data has been collected (7 days). They could edit the video to include interviewer questions but they would need to edit out participant responses.
 
 ### If we want to link to anything that will not be made public
 - [Super Secret Internal Document Example (TWE access only 🔒)]()
