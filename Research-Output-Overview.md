@@ -47,6 +47,14 @@ This page will house all the research done by the Internship team.  It's current
 - What technical skills did the interns have coming into the internship 
   - Scale to use for skills assessment: `1-Never heard of it; 2-I've heard of it; 3-I studied it; 4-I've done it; 5-I'm fully fluent in it`
 
+### Consent Process
+- [Hack for LA Internship Program Disclosure - Reply requested](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo)
+- [Hack for LA Internship Program Additional Disclosure - Reply requested](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8)
+- Consent form 1 edit | view
+  - Response Sheet
+- Consent form 2 edit | view
+  - Response Sheet
+
 ### Issue Links
 - [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
 
