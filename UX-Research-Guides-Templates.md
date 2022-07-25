@@ -6,6 +6,7 @@
 when your issue is a research plan, paste this into the issue
 ```
 - [ ] Use the report template
+- [ ] Put the file into the Google Drive `____` folder
 - [ ] Name your document `TWE:RP___:` 
 ```
 
