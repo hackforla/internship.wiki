@@ -6,9 +6,10 @@
 * [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
 
 ### Related but under a different overview
-[Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
+- [Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
 
 
----Related Wiki Pages
+---
+Related Wiki Pages
 [Research Home page](https://github.com/hackforla/internship/wiki/Research)
 [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
