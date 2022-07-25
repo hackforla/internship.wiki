@@ -6,8 +6,9 @@
 when your issue is a research plan, paste this into the issue
 ```
 - [ ] Use the report template
-- [ ] Put the file into the Google Drive `____` folder
-- [ ] Name your document `TWE:RP___:` 
+- [ ] Go to the [Google Drive, Research Folder](https://drive.google.com/drive/folders/1LLHYcQCRmpC3DX_ZMj4BXNCmb_XliUXd?usp=sharing)
+  - [ ] Create a folder for your research plan starting with `RP`
+- [ ] Name your document to match`TWE:RP___: [name of research]` 
 ```
 
 ---
