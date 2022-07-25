@@ -11,5 +11,5 @@
 
 ---
 Related Wiki Pages
-[Research Home page](https://github.com/hackforla/internship/wiki/Research)
-[Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
+* [Research Home page](https://github.com/hackforla/internship/wiki/Research)
+* [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
