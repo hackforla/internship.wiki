@@ -10,6 +10,7 @@ when your issue is a research plan, paste this into the issue
   - [ ] Create a folder for your research plan starting with `RP`
   - [ ] Move your document to the folder
 - [ ] Name your document to match the research folder you just make (e.g., `RP5 - Brand/Website Audience Alignment` )
+- [ ] Update the Table of contents (page 2) when you are finished with document
 ```
 
 ---
