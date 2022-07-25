@@ -8,7 +8,7 @@ when your issue is a research plan, paste this into the issue
 - [ ] Use the report template
 - [ ] Go to the [Google Drive, Research Folder](https://drive.google.com/drive/folders/1LLHYcQCRmpC3DX_ZMj4BXNCmb_XliUXd?usp=sharing)
   - [ ] Create a folder for your research plan starting with `RP`
-- [ ] Name your document to match`TWE:RP___: [name of research]` 
+- [ ] Name your document to match the research folder you just make (e.g., `RP5 - Brand/Website Audience Alignment` )
 ```
 
 ---
