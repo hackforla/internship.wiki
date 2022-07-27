@@ -36,10 +36,10 @@ Active
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-
+* [RP14: Mentor Exit Interviews Research Plan Goals & Questions](https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit)
 
 ### Scripts
-The interview guide can be found in the research plan for this project: https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit?usp=sharing
+[WE: RP14: UXR Mentor Exit Interview Script/Form](https://docs.google.com/forms/d/1oJIf5Me_ZpfGL0cMRFle8dujcY_d-IZYjsGiSlrpXFs/edit)
 
 
 ### Interview recordings & Transcripts
