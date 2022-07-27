@@ -18,7 +18,8 @@ This study seeks to answer the following questions:
 The purpose of this study is to gather feedback from Hack for LA mentors about their mentorship experience so as to inform Hack for LA program improvement, planning, fundraising, and marketing.
 
 ### Methods
-Semi-structured qualitative interviews will be conducted with Hack for LA mentors. Rapid qualitative methods will be used to analyze collected interview data.
+* Semi-structured qualitative interviews will be conducted with Hack for LA mentors. 
+* Rapid qualitative methods will be used to analyze collected interview data.
 
 ## Current Status
 Active 
@@ -40,7 +41,6 @@ Active
 
 ### Scripts
 * [TWE: RP14: UXR Mentor Exit Interview Script/Form](https://docs.google.com/forms/d/1oJIf5Me_ZpfGL0cMRFle8dujcY_d-IZYjsGiSlrpXFs/edit)
-
 
 ### Interview recordings & Transcripts
 
