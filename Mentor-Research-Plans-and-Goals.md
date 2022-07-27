@@ -10,7 +10,7 @@ Below we have detailed all of the research we intend to perform during the 2022 
 | Mentor Exit Survey - Combined with Exit Interview     | To determine whether mentors' perceptions of themselves as mentors changed over the course of the internship, as well as to determine how their mentorship experience might be improved for future internships. | 5-10 min | Once | Day of Offboarding | Plan | Survey
 | <strong>Interviews</strong>  |   
 |Mentor Intake Interview, On hold for 2022 | To gain further insights into mentors' background, expectations, and mentorship style. | 30-45 min | Once | TBD | Plan | Script
-| Mentor Exit Interview | To gain further insights into mentors' experiences in being a mentor, as well as to determine how the internship mentorship process could be improved in future years. | 30-45 min | Once | Final Week | [Plan](https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/preview) | Script
+| Mentor Exit Interview | To gain further insights into mentors' experiences in being a mentor, as well as to determine how the internship mentorship process could be improved in future years. | 45-60 min | Once | Final Week | [Plan](https://docs.google.com/document/d/1PleFJ0k1PaFtkNJ9aZFu47dNSvxS2juNPBD_ri5GP3Q/edit?usp=sharing) | Script
 
 #### Consent
 - [Informed Consent Overview](https://docs.google.com/document/d/1c6SKPty8dP6J58x5n7FrcomH6ryc0iZW_ZrvrE58M0Q/preview)
