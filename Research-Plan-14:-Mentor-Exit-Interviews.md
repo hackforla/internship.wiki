@@ -1,7 +1,8 @@
 # Mentor Exit Interviews
 
 ## Research Date: 
-Ongoing
+* Final Week of Internship
+* Week after Internship
 
 ## Summary of Research 
 
