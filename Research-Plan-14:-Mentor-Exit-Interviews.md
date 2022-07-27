@@ -39,7 +39,7 @@ Active
 * [RP14: Mentor Exit Interviews Research Plan Goals & Questions](https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit)
 
 ### Scripts
-[WE: RP14: UXR Mentor Exit Interview Script/Form](https://docs.google.com/forms/d/1oJIf5Me_ZpfGL0cMRFle8dujcY_d-IZYjsGiSlrpXFs/edit)
+* [TWE: RP14: UXR Mentor Exit Interview Script/Form](https://docs.google.com/forms/d/1oJIf5Me_ZpfGL0cMRFle8dujcY_d-IZYjsGiSlrpXFs/edit)
 
 
 ### Interview recordings & Transcripts
