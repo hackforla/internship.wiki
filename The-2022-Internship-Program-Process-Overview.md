@@ -98,9 +98,11 @@ Prepping for The IS22
   - Created a mentor [informed consent overview document](https://docs.google.com/document/d/1c6SKPty8dP6J58x5n7FrcomH6ryc0iZW_ZrvrE58M0Q/edit).
   - Created a corresponding mentor [informed consent form](https://docs.google.com/forms/d/13Hj9alj786A2a24upGr4CuC56TgjpIHnkbZR9thPoEU/edit).
   - Sent mentors link to informed consent document during mentor onboarding. 
+- Created time card and productivity tracker system to monitor intern activity
 - Intern Off-Boarding:
   - Created a [form](https://docs.google.com/forms/d/e/1FAIpQLScu_Hp0WPJev3MH0IvAN1ggGbPwdlKW0rfzwx1q_pPTo_GogA/viewform) for interns' continued interest in their teams/HfLA
   - [Off-Boarding deck](https://docs.google.com/presentation/d/1C08sZCUHEcW9LwdKO5-ngT9QIjZR4FnIPTbu-4LFViM/view#slide=id.g135a9586b34_1_45)
+  - Collected feedback on productivity tracker and time card
   - Held exit interviews during the last week of the internship
 - Mentor Off-Boarding:
   - Conducted exit interviews with mentors to gauge effectiveness and nature of mentorship program in practice
