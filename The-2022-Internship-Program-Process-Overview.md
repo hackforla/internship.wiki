@@ -83,6 +83,7 @@ Prepping for The IS22
     - We created a mentor [interest form](https://github.com/hackforla/internship/issues/197)
     - We sent mail merge emails to 6 mentors who responded to the interest form
     - We sent additional email requests to increase female recruitment for software engineer mentors
+    - Opted to assign mentors only to the college students since we did not have enough mentors.
   - Onboarding 
     - Created [TWE IS22 Mentor Onboarding](https://docs.google.com/presentation/d/1k7vWfOaXEnVebC5qkU9n7WLp_PLCfT0vcLkKC96e1J4/edit?usp=sharing)
 - Research Recruitment Outreach
@@ -101,6 +102,8 @@ Prepping for The IS22
   - Created a [form](https://docs.google.com/forms/d/e/1FAIpQLScu_Hp0WPJev3MH0IvAN1ggGbPwdlKW0rfzwx1q_pPTo_GogA/viewform) for interns' continued interest in their teams/HfLA
   - [Off-Boarding deck](https://docs.google.com/presentation/d/1C08sZCUHEcW9LwdKO5-ngT9QIjZR4FnIPTbu-4LFViM/view#slide=id.g135a9586b34_1_45)
   - Held exit interviews during the last week of the internship
+- Mentor Off-Boarding:
+  - Conducted exit interviews with mentors to gauge effectiveness and nature of mentorship program in practice
 
 
 ## External Links
