@@ -8,7 +8,6 @@
 | Annie Truong | Product Manager |
 | Elizabeth Pierotti | Product Manager | 
 | Alejandra Arevalo  | UI/UX Designer |
-| Snigdha Behara  | UX delivery lead | 
 | Christine El Ouardani  | UX Lead | 
 | Aditi Paul  | UX Researcher | 
 | Koyel Ranu  | UX Researcher | 
@@ -30,6 +29,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Seena Iype  | Product Manager |
 | Bilkish Gautham  | Product Manager |
 | Grace Amaogu  | Product Manager | 
+| Snigdha Behara  | UX delivery lead | 
 
  
 ## 2021 Summer Internship (inaugural class)
