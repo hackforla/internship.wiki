@@ -10,8 +10,9 @@ The goal of this team is to design and execute an internship project geared towa
 As a volunteer, you too will earn the technical knowledge and people skills required to work in fast-paced open-source projects in the field of software, product development, project management, and UI/UX research. Our hope is that the hands-on experience you acquire by working in this cross-functional team will strengthen your resume and ultimately help you launch a successful career in the tech space. 
 
 ### Expectations
+- To join this team you will need to attend Hack for LA onboarding.  See our meetup for upcoming dates: https://www.meetup.com/hackforla/events/
 - Abide by our [Norms](Norms)
-- Contribute the number of hours agreed to (see [Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
+- Contribute 6 or more hours a week
   - Attend the weekly meetings for this team (different roles have different meetings.  See our [meeting times](https://github.com/hackforla/internship/wiki/Joining-the-Team#meeting-times) for details)
   - Work on the issue assigned to you
   - Update the issue with your progress
