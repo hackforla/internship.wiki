@@ -13,8 +13,8 @@ when your issue is a research plan, paste this into the issue
 - [ ] Update the Table of contents (page 2) when you are finished with document
 ```
 #### Hack for LA Guides (all wip)
-[Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
-[Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
+* [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
+* [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
 
 ---
 [Research Home page](https://github.com/hackforla/internship/wiki/Research)
