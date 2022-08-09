@@ -52,6 +52,15 @@ This page will house all the research done by the Internship team.  It's current
 - [TWI: Personas, targets, reasons](https://docs.google.com/spreadsheets/d/1ajLL4MMGVUOE0A3N6UEcLqYjKiT3QRinx9uHAUaDjsA/edit#gid=0)
 - What technical skills did the interns have coming into the internship 
   - Scale to use for skills assessment: `1-Never heard of it; 2-I've heard of it; 3-I studied it; 4-I've done it; 5-I'm fully fluent in it`
+- People the interns worked with on their projects
+  - Tech leads
+  - PM
+  - other developers
+- TWE Team
+  - PMs
+  - Researchers
+  - BA
+  - Designer
 
 ### Consent Process
 - [Hack for LA Internship Program Disclosure - Reply requested](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo)
