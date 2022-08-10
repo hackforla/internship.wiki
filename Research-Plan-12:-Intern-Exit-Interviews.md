@@ -1,6 +1,6 @@
 # Intern Exit Interviews
 
-## Research Date: June 28, 2022
+## Research Date: Plan Created June 28, 2022; Data Collected July 27-28, 2022;
 
 ## Summary of Research 
 
