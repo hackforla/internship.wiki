@@ -2,6 +2,10 @@
 
 ```
 ### [Type Name] Research assets
+
+#### Roadmap
+
+#### Individual research plans
 * Placeholder for Research Roadmap
 * Research Plan Wiki Page
 * Research Plan Wiki Page
