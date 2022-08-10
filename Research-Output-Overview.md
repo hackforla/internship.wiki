@@ -10,11 +10,11 @@ This page will house all the research done by the Internship team.  It's current
 1. Link the new page under the relevant section of Research Documents 
 
 ## Research Documents by overview type
-- [Mentor](Mentor-Research-Overview)
-- Intern
-- TWE team member (volunteer)
-- [HfLA website team members (leads, and other volunteers)](https://github.com/hackforla/internship/wiki/HfLA-Team-Research-Overview)
-- Other
+1. [Mentor](Mentor-Research-Overview)
+2. Intern
+3. TWE team member (volunteer)
+4. [HfLA website team members (leads, and other volunteers)](HfLA-Team-Research-Overview)
+5. Other
 
 ## Research Documents by each plan
 
