@@ -13,7 +13,7 @@ This page will house all the research done by the Internship team.  It's current
 1. [Mentor](Mentor-Research-Overview)
 2. Intern
 3. TWE team member (volunteer)
-4. [HfLA website team members (leads, and other volunteers)](HfLA-Team-Research-Overview)
+4. [HfLA website team members](HfLA-Team-Research-Overview) (leads, and other volunteers)
 5. Other
 
 ## Research Documents by each plan
