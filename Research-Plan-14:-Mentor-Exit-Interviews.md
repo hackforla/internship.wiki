@@ -37,6 +37,12 @@ The purpose of this study is to gather feedback from Hack for LA mentors about t
 ### Research Plan (including Audience Identification documentation)
 * [RP14: Mentor Exit Interviews Research Plan Goals & Questions](https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit)
 
+### Interview Recruitment and Scheduling
+* [UXR Interest Google Form](https://docs.google.com/forms/d/1eUe5QbqNom2JxWPt5kLFOS8b7ZjmqVh7rXaRuHsuDMw/viewform?edit_requested=true)
+* [Mentor Exit Interview Schedule](https://docs.google.com/spreadsheets/d/1CTAOQirQsoh5XWgAo0IN3Nd45TNXC-Ox3xqMWMX1j30/edit?pli=1#gid=1585831764)
+* [Mentor Roster Spreadsheet](https://docs.google.com/spreadsheets/d/11odk4Gti8TYPJbuSdpsQd0JvvYitSODMZBD-oOj9mHY/edit?pli=1#gid=627393811)
+* [Exit Interview Instructions](https://docs.google.com/document/d/1X1cAQt-7-EHeWpdNj4ZDT46d3hQ2OpOM6bSdP91R25w/edit) (same as Intern Exit Interview Instructions)
+
 ### Scripts
 * [TWE: RP14: UXR Mentor Exit Interview Script/Form](https://docs.google.com/forms/d/1oJIf5Me_ZpfGL0cMRFle8dujcY_d-IZYjsGiSlrpXFs/edit)
 
