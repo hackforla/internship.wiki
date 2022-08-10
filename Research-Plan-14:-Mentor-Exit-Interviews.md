@@ -44,6 +44,7 @@ Active
 * [TWE: RP14: UXR Mentor Exit Interview Script/Form](https://docs.google.com/forms/d/1oJIf5Me_ZpfGL0cMRFle8dujcY_d-IZYjsGiSlrpXFs/edit)
 
 ### Interview recordings & Transcripts
+* General Folder for [mentor recordings](https://drive.google.com/drive/folders/1PyxK1lb6T3qZuU_mzYkRkhTb9Zqwr1os?usp=sharing)
 
 ### Synthesis (Miro or Figjam)
 
