@@ -42,7 +42,7 @@ In-Progress
 - [Email Copy to Recruit UX Researchers for Exit Interviews](https://docs.google.com/document/d/1p7pljhqwLoWe-CZx0opodIXxBjs1gxcN46ylPuqmYqQ/edit)
 - [UXR Interest Form--Exit Interviews](https://docs.google.com/forms/d/1eUe5QbqNom2JxWPt5kLFOS8b7ZjmqVh7rXaRuHsuDMw/edit)
 - [Exit Interview Instructions for UX Researchers](https://docs.google.com/document/d/1X1cAQt-7-EHeWpdNj4ZDT46d3hQ2OpOM6bSdP91R25w/edit)
-- [Exit Interview Session and Roll Call Spreadsheet] (https://docs.google.com/spreadsheets/d/14TMOmeYX2yHEyHqttzhq9cDlqeAllcwAa2q33HA-dCQ/edit#gid=0)
+- [Exit Interview Session and Roll Call Spreadsheet](https://docs.google.com/spreadsheets/d/14TMOmeYX2yHEyHqttzhq9cDlqeAllcwAa2q33HA-dCQ/edit#gid=0)
 - [Intern Exit Interview Training](https://docs.google.com/presentation/d/1ZCL3qn1KDqyI0aMb271jvZyL6_sq3wk3te8jTilqOHc/edit#slide=id.p)
 
 ### Scripts
