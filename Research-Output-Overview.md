@@ -9,7 +9,7 @@ This page will house all the research done by the Internship team.  It's current
 1. Fill out new page
 1. Link the new page under the relevant section of Research Documents 
 
-## Research Documents by overview
+## Research Documents by overview type
 - [Mentor](Mentor-Research-Overview)
 - Intern
 - TWE team member (volunteer)
