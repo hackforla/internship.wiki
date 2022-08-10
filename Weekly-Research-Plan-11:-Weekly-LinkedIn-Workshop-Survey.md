@@ -1,6 +1,6 @@
 # Weekly LinkedIn Workshop Survey
 
-## Research Date: June 2022
+## Research Date: June 2022 - July 2022
 
 ## Summary of Research 
 
