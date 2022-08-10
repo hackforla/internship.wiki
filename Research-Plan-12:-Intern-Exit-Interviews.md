@@ -29,8 +29,6 @@ In-Progress
 - Label: [Research: RP012](https://github.com/hackforla/internship/labels/Research%3A%20RP012)
 
 ## Outstanding task items
-- Train Interviewers
-- Conduct Interviews
 - Analyze data
 - Present results (slide deck)
 
