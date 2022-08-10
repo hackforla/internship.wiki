@@ -2,6 +2,9 @@
 - [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
 - [TWE: Template: Report Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
 
+### Template issues
+- [Research: Update](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research+audits%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info
+
 #### Checklist for making your documents
 when your issue is a research plan, paste this into the issue
 ```
