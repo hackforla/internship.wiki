@@ -1,6 +1,6 @@
 ### UX Research Guides & Templates
-- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
-- ccc
+- [WIKI Template for Research Plan](https://github.com/hackforla/internship/wiki/research-wiki-template)
+- [WIKI template for Research Roadmap](https://github.com/hackforla/internship/wiki/research-roadmap-wiki-template)
 - [TWE: Template: Report Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
 
 ### Template issues
