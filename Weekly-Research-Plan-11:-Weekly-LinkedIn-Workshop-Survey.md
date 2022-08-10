@@ -19,10 +19,9 @@ Anonymous survey administered after each workshop.
 
 ## All Issues
 - Label: [Research: RP011 ](https://github.com/hackforla/internship/labels/Research%3A%20RP011)
-- [Create LinkedIn Workshop and Standup Meeting Surveys #239](https://github.com/hackforla/internship/issues/239)
 
 ## Outstanding task items
---Collect and analyze data.
+-Synthesize results and report out findings.
 
 ## Assets
 - [LinkedIn Workshop Survey](https://docs.google.com/forms/d/16QcDQtLTPEct44sJ_RIudj6XuKK0FwZdsAcu3B1BMeo/edit)
