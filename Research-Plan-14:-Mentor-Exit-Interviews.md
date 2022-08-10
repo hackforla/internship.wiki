@@ -23,15 +23,12 @@ The purpose of this study is to gather feedback from Hack for LA mentors about t
 * Rapid qualitative methods will be used to analyze collected interview data.
 
 ## Current Status
-Active 
+* All interviews have been conducted and recorded.
 
 ## All Issues
 - Label: [Research: RP014](https://github.com/hackforla/internship/labels/Research%3A%20RP014)
 
 ## Outstanding task items
-* Finalize interview guide
-* Train interviewers
-* Conduct interviews with mentors
 * Analyze interviews
 * Write up results and recommendations
 
