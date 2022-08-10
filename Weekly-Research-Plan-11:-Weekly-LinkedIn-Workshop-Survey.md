@@ -5,6 +5,7 @@
 ## Summary of Research 
 
 ### Question
+How do the LinkedIn workshops affect intern confidence in their ability to perform skills covered during the workshop? 
 
 ### Purpose
 To get weekly feedback on the weekly LinkedIn workshops in order to improve the workshops in the future.
@@ -13,7 +14,8 @@ To get weekly feedback on the weekly LinkedIn workshops in order to improve the 
 Anonymous survey administered after each workshop.
 
 ## Current Status
-In progress.
+-Data collected for two workshops--July 13, 2022 and July 20, 2022.
+-Need to synthesize data and report out results.
 
 ## All Issues
 - Label: [Research: RP011 ](https://github.com/hackforla/internship/labels/Research%3A%20RP011)
