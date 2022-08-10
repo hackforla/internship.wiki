@@ -38,6 +38,13 @@ In-Progress
 - [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/15VvXXlX9-4JDNCaSpqF76jxojjWrpgGk9JQ6OY9JPNw/edit)
 - [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/19iJ1FuMrlQbq6FHC1NY8H9hoAUmDivncO1CtCxM3DBo/edit) - version for Guardians
 
+### UXR Recruitment and Training Documents
+- [Email Copy to Recruit UX Researchers for Exit Interviews](https://docs.google.com/document/d/1p7pljhqwLoWe-CZx0opodIXxBjs1gxcN46ylPuqmYqQ/edit)
+- [UXR Interest Form--Exit Interviews](https://docs.google.com/forms/d/1eUe5QbqNom2JxWPt5kLFOS8b7ZjmqVh7rXaRuHsuDMw/edit)
+- [Exit Interview Instructions for UX Researchers](https://docs.google.com/document/d/1X1cAQt-7-EHeWpdNj4ZDT46d3hQ2OpOM6bSdP91R25w/edit)
+- [Exit Interview Session and Roll Call Spreadsheet] (https://docs.google.com/spreadsheets/d/14TMOmeYX2yHEyHqttzhq9cDlqeAllcwAa2q33HA-dCQ/edit#gid=0)
+- [Intern Exit Interview Training](https://docs.google.com/presentation/d/1ZCL3qn1KDqyI0aMb271jvZyL6_sq3wk3te8jTilqOHc/edit#slide=id.p)
+
 ### Scripts
 - [TWE: RP12: Exit Interview Script/From Interviewer View](https://forms.gle/GiDs4g6DnBrNQsFD7)
 - [TWE: RP12: Exit Interview Script/Form Editor View with Collected Data](https://docs.google.com/forms/d/1p87QJbngYoP_VV0Grvr_ez0_8Z_Ed5582Gi93M6LFy4/edit)
