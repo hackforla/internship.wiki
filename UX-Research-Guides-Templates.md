@@ -5,6 +5,9 @@
 
 ### Template issues
 - [Research: Roadmap](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roadmap%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+0.50pt&template=research--roadmap.md&title=TWE%3A+Research+Plan+for+%5Bname+of+roadmap%5D) The start of a new roadmap
+- [Research: Create](https://github.com/hackforla/internship/issues/new?assignees=&labels=epic%2C+feature%3A+research%2C+milestone%3A+missing%2C+p-feature%3A+wiki%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--create.md&title=TWE%3A+Research+Plan+for+%5Bname+of+research%5D) The start of a new research plan
+
+
 - [Research: Update](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research+audits%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info
 
 #### Checklist for making your documents
