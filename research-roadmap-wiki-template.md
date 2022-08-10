@@ -4,10 +4,11 @@
 ### [Type Name] Research assets
 
 #### Roadmap
+* Placeholder for roadmap link
 
 #### Individual research plans
-* Research Plan Wiki Page
-* Research Plan Wiki Page
+* Placeholder for Research Plan Wiki Page
+* Placeholder for Research Plan Wiki Page
 
 ### Related but under a different overview
 - Research Plan Wiki Page
