@@ -24,13 +24,14 @@ Anonymous survey administered after each workshop.
 -Synthesize results and report out findings.
 
 ## Assets
-- [LinkedIn Workshop Survey](https://docs.google.com/forms/d/16QcDQtLTPEct44sJ_RIudj6XuKK0FwZdsAcu3B1BMeo/edit)
 
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
+- [LinkedIn Workshop Survey](https://docs.google.com/forms/d/16QcDQtLTPEct44sJ_RIudj6XuKK0FwZdsAcu3B1BMeo/edit)
 
-### Interview recordings & Transcripts
+### Data Output 
+- [LinkedIn Survey Responses - Spreadsheet](https://docs.google.com/spreadsheets/d/1x0beS-RhEJUKHCGFMf4XlaEx1vV686al1pMwLp8ijtc/edit#gid=1098025713)
 
 ### Synthesis (Miro or Figjam)
 
