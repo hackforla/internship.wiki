@@ -33,10 +33,4 @@
 
 
 ## Relevant Links:
-### Resources/Instructions
-- [Internship Figma, Color Mood Board - Kelley](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A16)
-[Internship Figma, Color Mood Board - Susan](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A18)
-- [Internship Figma, Color Mood Board - Cherilyn ](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A14)
-- [Internship Figma, Style Guide](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A2)
-
-[Website team figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3) - this team has a working design system and color palette
+- [Website team figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3) - this team has a working design system and color palette
