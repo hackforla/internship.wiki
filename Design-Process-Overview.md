@@ -25,6 +25,14 @@
 ```
 662E9A
 ```
+### Documents
+![image](https://user-images.githubusercontent.com/37763229/184222300-0e427ad9-5b3c-4b3f-ab23-09ffa6dfdfd0.png)
+
+### Spreadsheets
+
+### Slides
+
+
 ## What needs to be done:
 - We need a [design system](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A11)
 - We need a website
