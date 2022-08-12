@@ -8,7 +8,7 @@
 
 Research Plan 1 - IS21 Interns
 
-Research Plan 6 - Intern Intake Interviews
+[Research Plan 6 - Intern Intake Interview](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 
 Research Plan 9 - Standup Survey
 
