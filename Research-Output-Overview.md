@@ -75,13 +75,6 @@ This page will house all the research done by the Internship team.  It's current
 ### Issue Links
 - [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
 
-
-## Template
-[WIKI Template for Research](research-wiki-template)
-## Resources
-* [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
-* Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
-
 ---
 ### Related Wiki Pages
 - [Research Home page](Research)
