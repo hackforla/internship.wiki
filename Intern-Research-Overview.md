@@ -22,18 +22,6 @@ Research Plan 16 - Intern Productivity Dashboard Survey
 
 Research Plan 17 - Productivity Dashboard Interview
 
-
-
-
-### TYPE Research assets
-* Placeholder for Research Roadmap
-* Research Plan Wiki Page
-* Research Plan Wiki Page
-
-### Related but under a different overview
-- Research Plan Wiki Page
-
-
 ---
 Related Wiki Pages
 * [Research Home page](https://github.com/hackforla/internship/wiki/Research)
