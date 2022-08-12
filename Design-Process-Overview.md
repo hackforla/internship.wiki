@@ -26,14 +26,16 @@
 662E9A
 ```
 ### Documents
-- [Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/edit?usp=sharing)
+- [Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
 - Screenshot ![image](https://user-images.githubusercontent.com/37763229/184222300-0e427ad9-5b3c-4b3f-ab23-09ffa6dfdfd0.png)
 
 ### Spreadsheets
-- [Template](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/edit#gid=0)
+- [Template](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
 - Screenshot ![image](https://user-images.githubusercontent.com/37763229/184226606-f479b391-5f7a-406b-b823-d52ff4b1d267.png)
 
 ### Slides
+- [Template](https://docs.google.com/presentation/d/1m7cYJ9jeH-z6bUv9xiHOjxmBUmANZrKs7YtQbNVfqgY/template/preview)
+- Screenshot ![image](https://user-images.githubusercontent.com/37763229/184443768-1c2726c8-c564-4b8a-9e70-f71a1f4ed331.png)
 
 
 ## What needs to be done:
