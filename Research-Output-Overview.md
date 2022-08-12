@@ -11,7 +11,7 @@ This page will house all the research done by the Internship team.  It's current
 
 ## Research Documents by overview type
 1. [Mentor](Mentor-Research-Overview)
-2. Intern
+2. [Intern](Intern-Research-Overview)
 3. TWE team member (volunteer)
 4. [Other HfLA teams](Other-HfLA-Team-Research-Overview)
    - mostly HfLA Website Volunteers for engineers interns (leads, and other volunteers)
