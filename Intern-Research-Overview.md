@@ -1,3 +1,7 @@
+Hack for LA Internship Project Overview
+
+
+
 ### TYPE Research assets
 * Placeholder for Research Roadmap
 * Research Plan Wiki Page
