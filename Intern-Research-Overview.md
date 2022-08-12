@@ -1,4 +1,16 @@
-Hack for LA Internship Project Overview
+[Hack for LA Internship Project Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Internship-Project-Overview)
+
+[Hack for LA Interns](https://github.com/hackforla/internship/wiki/Who-are-Hack-for-LA-Interns)
+
+Research Plans and Goals
+Research Plan 1 - IS21 Interns
+Research Plan 6 - Intern Intake Interviews
+Research Plan 9 - Standup Survey
+Research Plan 10 - Weekly Intern Survey Assessing Mentorship
+Research Plan 11 - LinkedIn Workshop Survey
+Research Plan 12 - Intern Exit Interviews
+Research Plan 16 - Intern Productivity Dashboard Survey
+Research Plan 17 - Productivity Dashboard Interview
 
 
 
