@@ -33,6 +33,8 @@ The purpose of this study is to gather feedback from Hack for LA mentors about t
 - Label: [Research: RP014](https://github.com/hackforla/internship/labels/Research%3A%20RP014)
 
 ## Outstanding task items
+* Use Otter.ai to transcribe interviews
+* Decide on an analysis plan
 * Analyze interviews
 * Write up results and recommendations
 
