@@ -30,6 +30,7 @@ Anonymous survey administered after each workshop.
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
+- [RP 11: TWE: IS22 LinkedIn Workshop Exit Surveys Research Plan](https://docs.google.com/document/d/1EpXZBeASoedRMg39bIGFL-Yxc4uv-J8PbzvPRiHvF8w/edit)
 
 ### Scripts
 - [LinkedIn Workshop Survey](https://docs.google.com/forms/d/16QcDQtLTPEct44sJ_RIudj6XuKK0FwZdsAcu3B1BMeo/edit)
