@@ -16,6 +16,8 @@
 ### Letterhead
 - [Template]
 - ![image](https://user-images.githubusercontent.com/37763229/184520448-35c1e866-7775-4b88-be3e-57f9a2f63264.png)
+- ![image](https://user-images.githubusercontent.com/37763229/184547052-2f83c953-fc60-4491-9032-95e206eb8c56.png)
+
 
   - grab screenshot and place on 
     - Figma, Style Guide 
