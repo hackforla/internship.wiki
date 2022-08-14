@@ -14,8 +14,7 @@
 ![image](https://user-images.githubusercontent.com/37763229/168136883-fa6e5d76-05aa-4bae-9d59-d737781bdc61.png)
 
 ### Letterhead
-- [Template]
-- ![image](https://user-images.githubusercontent.com/37763229/184520448-35c1e866-7775-4b88-be3e-57f9a2f63264.png)
+- [Template](https://docs.google.com/document/d/1_VHFlyJTXOI628GCymnKE6UBoILK50WHHKUV-nBdBMQ/template/preview)
 - ![image](https://user-images.githubusercontent.com/37763229/184547052-2f83c953-fc60-4491-9032-95e206eb8c56.png)
 
 
