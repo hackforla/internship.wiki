@@ -17,11 +17,6 @@
 - [Template](https://docs.google.com/document/d/1_VHFlyJTXOI628GCymnKE6UBoILK50WHHKUV-nBdBMQ/template/preview)
 - ![image](https://user-images.githubusercontent.com/37763229/184547052-2f83c953-fc60-4491-9032-95e206eb8c56.png)
 
-
-  - grab screenshot and place on 
-    - Figma, Style Guide 
-    - here
-
 ### Forms
 #### Header for forms
 ![TWE_form_header](https://user-images.githubusercontent.com/37763229/173170669-7d738404-90af-4145-a9dd-e56f58ce9062.png)
