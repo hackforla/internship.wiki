@@ -104,6 +104,7 @@ Prepping for The IS22
   - [Off-Boarding deck](https://docs.google.com/presentation/d/1C08sZCUHEcW9LwdKO5-ngT9QIjZR4FnIPTbu-4LFViM/view#slide=id.g135a9586b34_1_45)
   - Collected feedback on productivity tracker and time card
   - Held exit interviews during the last week of the internship
+  - Used [off-boarding tracker issue](https://github.com/hackforla/internship/issues/275) with interns to work together to check off all off-boarding steps
 - Mentor Off-Boarding:
   - Conducted exit interviews with mentors to gauge effectiveness and nature of mentorship program in practice
 
