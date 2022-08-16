@@ -51,8 +51,8 @@ We created a new section on the website for Parents/Guardians.  All the intern c
 
 #### Dates and Invitations
 - Invites were sent using internship-ux@hackforla.org
-- 🎉Training for Internship UXR Interviews, Wednesday, June 15,2022 from 5-6pm PST
-- ⏰ Internship UXR Interviews, Monday 20th,2022 11:45am-1pm PST
+- 🎉 Training for Internship UXR Interviews, Wednesday, June 15, 2022 from 5-6pm PST
+- ⏰ Internship UXR Interviews, Monday June 20th, 2022 11:45am-1pm PST
 
 
 #### UXR Recruitment
