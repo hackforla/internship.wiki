@@ -16,7 +16,7 @@
 - [Consent Google Form URL](https://forms.gle/BjA7XA2EGJDkXYce8)
 - All surveys and interviews are voluntary.  At the beginning of each survey/interview mentors are asked for their consent choice (yes/or no). 
 <details>
-<summary>See screenshot of survey template we use</summary>
+- See screenshot of survey template we use</summary>
 <img src="https://drive.google.com/file/d/1Zm0gGFItIMUIGK-G8HBiT59R6Cny9ASU/view?usp=sharing" alt="same as text above" width=350px>
 </details>
 [Google Form Survey Screenshot](https://drive.google.com/file/d/1Zm0gGFItIMUIGK-G8HBiT59R6Cny9ASU/view?usp=sharing)
