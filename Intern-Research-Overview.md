@@ -6,7 +6,7 @@
 
 ### Research Plans and Goals:
 
-Research Plan 1 - IS21 Interns
+[Research Plan 1 - IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 
 [Research Plan 6 - Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 
