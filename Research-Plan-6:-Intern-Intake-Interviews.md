@@ -15,10 +15,10 @@
 ### Question
 
 ### Purpose
-Understand how the interns are impacted by TWEs Recruitment Process, Post Recruitment phase (includes all messaging & scheduling) and Expectations of the internship.  To create a model that shows the range of experience that potential interns have before they apply to the internship including: exposure to prior Mentoring programs, confidence in their ability and future goal achievement, what high school and other support structures they have in preparation for College and their demographic profiles.
+Understand how the interns are impacted by TWEs Recruitment Process, Post Recruitment phase (includes all messaging & scheduling) and Expectations of the internship. To create a model that shows the range of experience that potential interns have before they apply to the internship including: exposure to prior Mentoring programs, confidence in their ability and future goal achievement, what high school and other support structures they have in preparation for College and their demographic profiles.
 
 ### Methods
-Interviews conducted over Zoom that include a range of qualitative and quantitative questions.  
+Interviews conducted over Zoom that include a range of qualitative and quantitative questions. They were video recorded and transcribed, as well as recorded in a Google Sheets questionnaire.
 
 ## Current Status
 We are waiting for parental consent to analyze the collected interviews.  
@@ -47,7 +47,7 @@ We created a new section on the website for Parents/Guardians.  All the intern c
 ### Training
 
 #### Dates and Invitations
-- invites were sent using internship-ux@hackforla.org
+- Invites were sent using internship-ux@hackforla.org
 - 🎉Training for Internship UXR Interviews, Wednesday, June 15,2022 from 5-6pm PST
 - ⏰ Internship UXR Interviews, Monday 20th,2022 11:45am-1pm PST
 
