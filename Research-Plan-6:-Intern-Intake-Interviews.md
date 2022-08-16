@@ -13,6 +13,9 @@
 ## Summary of Research 
 
 ### Question
+- How were interns impacted by the recruitment process and post recruitment phase?
+- What are interns' personal expectations of and goals for this internship?
+- What are interns' career goals and confidence in achieving career goals?
 
 ### Purpose
 Understand how the interns are impacted by TWEs Recruitment Process, Post Recruitment phase (includes all messaging & scheduling) and Expectations of the internship. To create a model that shows the range of experience that potential interns have before they apply to the internship including: exposure to prior Mentoring programs, confidence in their ability and future goal achievement, what high school and other support structures they have in preparation for College and their demographic profiles.
