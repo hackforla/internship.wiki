@@ -1,6 +1,19 @@
+
+
+# Research Plan 8 [RP008]: Mentor Intake Interviews
+
+
+## Research Date: 
+
+
+## Research Roadmap (this research is a subset of this roadmap)
+- Wiki page: https://github.com/hackforla/internship/wiki/Mentor-Research-Overview
+- Roadmap document: https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit
+
+## Summary of Research 
+
 **Check Research Plan 8, Total Mentor Research Overview_Mentor Research Plans, Page 4**
 https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit
-
 **NOTES on Mentor Intake Interviews**
 
 The goal of this mentor intake interview is to emulate the Intern Intake Interviews and is to be conducted during the initial days of the mentorship program. 
@@ -14,19 +27,6 @@ However, the mentorship program research team has decided not to do an intake in
 This will ensure increased and maximum efficiency for the Mentorship Research Program and will keep up with the compressed timeframe of this project. 
 
 The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
-
-
-# Research Plan 8 [RP008]: Mentor Intake Interviews
-
-
-## Research Date: 
-
-
-## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: 
-- Roadmap document: 
-
-## Summary of Research 
 
 ### Question
 
