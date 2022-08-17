@@ -1,6 +1,6 @@
 
 
-# Research Plan 8 [RP008]: Mentor Intake Interviews
+# Research Plan 8 : Mentor Intake Interviews
 
 
 ## Research Date: 
@@ -12,8 +12,7 @@
 
 ## Summary of Research 
 
-**Check Research Plan 8, Total Mentor Research Overview_Mentor Research Plans, Page 4**
-https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit
+
 **NOTES on Mentor Intake Interviews**
 
 The goal of this mentor intake interview is to emulate the Intern Intake Interviews and is to be conducted during the initial days of the mentorship program. 
@@ -42,6 +41,8 @@ The goal in the upcoming years, however, is to include these Mentor Intake Surve
 ## Outstanding task items
 
 ## Assets
+Documented in the TWE'22 Mentor Research Roadmap, Page 8 
+https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit#
 
 ### Research Plan (including Audience Identification documentation)
 
