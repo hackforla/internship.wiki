@@ -15,7 +15,7 @@
 * [Google Form Survey Screenshot](https://drive.google.com/file/d/1Zm0gGFItIMUIGK-G8HBiT59R6Cny9ASU/view)
 
 **Research Participant (Mentor) Recruitment**
-[Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/1rs530vY6vVZ3nonHqEbWxpt4rBf0zgBdXiRAlTVkafo/edit)
+* [Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/1rs530vY6vVZ3nonHqEbWxpt4rBf0zgBdXiRAlTVkafo/edit)
 
 ### Related but under a different overview
 - [Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
