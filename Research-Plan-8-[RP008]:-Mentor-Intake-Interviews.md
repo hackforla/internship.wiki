@@ -16,7 +16,7 @@ This will ensure increased and maximum efficiency for the Mentorship Research Pr
 The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
 
 
-# [Research Plan 8 [RP008]: Mentor Intake Interviews]
+# Research Plan 8 [RP008]: Mentor Intake Interviews
 
 
 ## Research Date: 
