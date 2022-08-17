@@ -13,9 +13,6 @@ Research conceptualized between June 15, 2022 and July 15, 2022
 
 ## Summary of Research 
 
-
-**NOTES on Mentor Intake Interviews**
-
 The goal of this mentor intake interview is to emulate the Intern Intake Interviews and is to be conducted during the initial days of the mentorship program. 
 
 However, the mentorship program research team has decided not to do an intake interview during their initial meetings for the year 2022. Due to the compressed timeframe of this project and limited resources, the mentorship research team has decided to use only the following methods as part of their methodology in 2022: 
