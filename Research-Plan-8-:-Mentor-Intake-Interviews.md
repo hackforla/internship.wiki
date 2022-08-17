@@ -26,33 +26,44 @@ This will ensure increased and maximum efficiency for the Mentorship Research Pr
 The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
 
 ### Question
+Not Applicable (for 2022)
 
 ### Purpose
+Not Applicable (for 2022)
 
 ### Methods
+Not Applicable (for 2022)
 
 ## Current Status
+Not conducted in the year 2022. Will need to be conducted in the upcoming years. 
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Feature: RP008 ](https://github.com/hackforla/internship/labels/Research%3A%20RP008)
 
 ## Outstanding task items
+None for 2022
 
 ## Assets
 Documented in the TWE'22 Mentor Research Roadmap, Page 8 
 https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit#
 
 ### Research Plan (including Audience Identification documentation)
+Not Applicable (for 2022)
 
 ### Scripts
+Not Applicable (for 2022)
 
 ### Interview recordings & Transcripts
+Not Applicable (for 2022)
 
 ### Synthesis (Miro or Figjam)
+Not Applicable (for 2022)
 
-### Presentation of Findings	
+### Presentation of Findings
+Not Applicable (for 2022)	
 
 ### Action Items Spreadsheet
+Not Applicable (for 2022)
 
 ---
 ### Related Wiki Pages
