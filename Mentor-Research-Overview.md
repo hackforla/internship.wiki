@@ -2,6 +2,9 @@
 #### Roadmap
 * [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
+#### Roadmap
+* [Mentor Research Plans and Goals](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
+
 #### Individual research plans
 * [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-%5BRP008%5D:-Mentor-Intake-Interviews)
 * [Research Plan 13: Mentor Intake Survey](https://github.com/hackforla/internship/wiki/Research-Plan-13:-Mentor-Intake-Survey)
