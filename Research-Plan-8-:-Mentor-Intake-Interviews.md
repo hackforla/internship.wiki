@@ -38,7 +38,7 @@ Not Applicable (for 2022)
 Not conducted in the year 2022. Will need to be conducted in the upcoming years. 
 
 ## All Issues
-- Label: [Feature: RP008 ](https://github.com/hackforla/internship/issues?q=is%3Aissue+RP008+label%3A%22Research%3A+RP008%22)
+- Label: [Feature: RP008 ](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22Research%3A+RP008%22)
 
 ## Outstanding task items
 None for 2022
