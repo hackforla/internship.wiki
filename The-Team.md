@@ -8,9 +8,9 @@
 | Annie Truong | Product Manager |
 | Elizabeth Pierotti | Product Manager | 
 | Alejandra Arevalo  | UI/UX Designer |
-| Christine El Ouardani  | UX Lead | 
+| Christine El Ouardani  | UX Co-Lead | 
+| Sara Brady  | UX Co-Lead |
 | Aditi Paul  | UX Researcher | 
-| Koyel Ranu  | UX Researcher | 
 | Tin Do  | Business Analyst | 
 
 
