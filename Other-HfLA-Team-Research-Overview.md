@@ -1,7 +1,11 @@
-### All HfLA Team Research assets
-* Placeholder for Research Roadmap
-* Research Plan Wiki Page
-* Research Plan Wiki Page
+### HfLA Team Research assets
+
+#### Roadmap
+* Placeholder for roadmap link
+
+#### Individual research plans
+* Placeholder for Research Plan Wiki Page
+* Placeholder for Research Plan Wiki Page
 
 ### Related but under a different overview
 - Research Plan Wiki Page
