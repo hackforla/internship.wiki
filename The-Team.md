@@ -12,6 +12,7 @@
 | Sara Brady  | UX Co-Lead |
 | Aditi Paul  | UX Researcher | 
 | Tin Do  | Business Analyst | 
+| Natalia Vechkutova  | UX Researcher | 
 
 
 
