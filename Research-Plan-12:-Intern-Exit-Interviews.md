@@ -54,6 +54,7 @@ In-Progress
 - [TWE: RP12: Exit Interview Script/Form Editor View with Collected Data](https://docs.google.com/forms/d/1p87QJbngYoP_VV0Grvr_ez0_8Z_Ed5582Gi93M6LFy4/edit)
 
 ### Interview recordings & Transcripts
+- [Intern Exit Interview Recordings Folder](https://drive.google.com/drive/folders/1MQ-w8LnADlgVqpZVYKMx0LHtzKm2f53Q)
 
 ### Synthesis (Miro or Figjam)
 
