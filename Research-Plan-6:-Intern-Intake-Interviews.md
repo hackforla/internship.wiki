@@ -114,7 +114,7 @@ Looking to build up your resume as a UI/UX researcher with hands-on experience c
 
 
 ### Interview recordings & Transcripts
-[Recording folder](https://drive.google.com/drive/folders/1VQLpKVRhFpPYoTSvjMhtly8X9NkZp8mmrhmtDCnhFOR1CCRL-YmCB95xcH6bZ21HO_Nq7gcr?usp=sharing)
+- [Intern Onboarding Interview Recordings Folder](https://drive.google.com/drive/folders/1SP5mXGrDqgMjx3rdOxfTdto1xr4evRYp)
 
 ### Synthesis (Miro or Figjam)
 
