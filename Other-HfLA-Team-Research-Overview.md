@@ -8,7 +8,7 @@
 * Research Plan 20: Intern Interaction with HfLA teams
 
 ### Related but under a different overview
-- Research Plan Wiki Page
+- Research Plan Wiki Page (placeholder)
 
 
 ---
