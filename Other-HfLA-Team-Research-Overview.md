@@ -1,7 +1,7 @@
 ### HfLA Team Research assets
 
 #### Roadmap
-* Placeholder for roadmap link
+* [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing)
 
 #### Individual research plans
 * [Research Plan 2: Hack for LA Volunteers - Transferrable Skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
