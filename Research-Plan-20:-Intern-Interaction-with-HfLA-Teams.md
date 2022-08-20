@@ -11,6 +11,10 @@
 ### Question
 
 ### Purpose
+- Intern Interaction with HfLA teams (People the interns worked with on their projects)
+  - Tech leads
+  - PM
+  - other developers
 
 ### Methods
 
