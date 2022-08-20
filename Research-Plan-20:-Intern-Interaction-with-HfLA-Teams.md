@@ -4,7 +4,7 @@
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
-- Roadmap document: 
+- Roadmap document: [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) (Work-in-Progress)
 
 ## Summary of Research 
 
@@ -21,7 +21,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Feature: RP020](https://github.com/hackforla/internship/labels/Research%3A%20RP020)
 
 ## Outstanding task items
 
