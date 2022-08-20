@@ -1,14 +1,13 @@
 ### TWE Volunteers Research assets
 
 #### Roadmap
-* Placeholder for roadmap link
+* [TWE: Research Roadmap: TWE Team Volunteers](https://docs.google.com/document/d/1BLQSqhIB2cN8jGywxICT0hf6vEV1ltcAIhTTetsRQ_k/edit?usp=sharing) work-in-progress
 
 #### Individual research plans
-* Placeholder for Research Plan Wiki Page
-* Placeholder for Research Plan Wiki Page
+* [Research Plan 7: Onboarding TWE team volunteers](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-TWE-Team-volunteers)
 
 ### Related but under a different overview
-- Research Plan Wiki Page
+- [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
 
 
 ---
