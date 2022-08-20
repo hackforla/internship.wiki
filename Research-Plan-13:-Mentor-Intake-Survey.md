@@ -48,7 +48,6 @@ A pre-post survey will encompass the following:
 
 ## Outstanding task items
 * Make sure that all mentors have had an opportunity to participate.
-* Create Research Plan for exit survey.
 
 ## Assets
 
