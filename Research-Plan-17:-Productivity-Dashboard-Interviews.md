@@ -3,8 +3,8 @@
 ## Research Date: 
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: 
-- Roadmap document: 
+- Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
+- Roadmap document: [TWE: Research Roadmap: Interns](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit?usp=sharing) 
 
 ## Summary of Research 
 
