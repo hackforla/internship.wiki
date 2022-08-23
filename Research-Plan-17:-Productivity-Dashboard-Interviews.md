@@ -1,4 +1,4 @@
-# [Productivity Dashboard Interviews]
+# Productivity Dashboard Interviews
 
 ## Research Date: 
 
