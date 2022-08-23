@@ -17,7 +17,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP017](https://github.com/hackforla/internship/labels/Research%3A%20RP017)
 
 ## Outstanding task items
 
