@@ -11,7 +11,7 @@
 * [Research Plan 11 - LinkedIn Workshop Survey](https://github.com/hackforla/internship/wiki/Weekly-Research-Plan-11:-Weekly-LinkedIn-Workshop-Survey)
 * [Research Plan 12 - Intern Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-12:-Intern-Exit-Interviews)
 * Research Plan 16 - Intern Productivity Dashboard Survey
-* Research Plan 17 - Productivity Dashboard Interview
+* [Research Plan 17 - Productivity Dashboard Interview](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Productivity-Dashboard-Interviews)
 
 
 ### Related but under a different overview
