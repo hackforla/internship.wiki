@@ -37,6 +37,7 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 18: Weekly Feedback from Mentors](https://github.com/hackforla/internship/wiki/Research-Plan-18:-Weekly-Feedback-from-Mentors)
 - [Research Plan 19: Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 - [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
+- [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
 
 ---
 ### Related Wiki Pages
