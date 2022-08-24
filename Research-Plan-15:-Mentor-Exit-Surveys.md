@@ -31,6 +31,7 @@ Survey: scaled and open-ended items
 - Label: [Feature: RP 15](https://github.com/hackforla/internship/labels/Research%3A%20RP015)
 
 ## Outstanding task items
+- If conducted in the future, a Google Form using the survey questions needs to be created.
 
 ## Assets
 
