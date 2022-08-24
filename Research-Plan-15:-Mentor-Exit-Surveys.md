@@ -1,10 +1,11 @@
 # Research Plan 15: Mentor Exit Surveys
 
-## Research Date: July 28th, 2022
+## Research Date:
+- Last week of the internship
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Mentor](https://github.com/hackforla/internship/wiki/Mentor-Research-Overview)
-- Roadmap document: 
+- Roadmap document: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
 ## Summary of Research 
 
@@ -23,6 +24,8 @@ The purpose of this study is to understand:
 Survey: scaled and open-ended items
 
 ## Current Status
+- Due to a small sample size, this research was not conducted during TWE 2022.
+- To obtain some quantitative data, some of the questions from the survey were included in the interviews.
 
 ## All Issues
 - Label: [Feature: RP 15](https://github.com/hackforla/internship/labels/Research%3A%20RP015)
