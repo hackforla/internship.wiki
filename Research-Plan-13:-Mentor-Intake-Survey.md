@@ -5,7 +5,7 @@ First week of mentor onboarding: 2022-07-06
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Mentor](https://github.com/hackforla/internship/wiki/Mentor-Research-Overview)
-- Roadmap document: 
+- Roadmap document: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
 ## Summary of Research 
 
@@ -39,15 +39,14 @@ A pre-post survey will encompass the following:
 | Perceived challenges or barriers | Attitudinal scaled items |
 
 ## Current Status
-* Intake survey sent to onboarded mentors during onboarding.
-* Resent survey to mentors who consented but did not complete the survey.
-* Waiting for all intake surveys to come back.
+* Intake surveys were completed for all but one mentor.
+* There weren't enough mentors to do any major quantitative analysis beyond descriptives.
 
 ## All Issues
 - Label: [Research: RP013](https://github.com/hackforla/internship/labels/Research%3A%20RP013)
 
 ## Outstanding task items
-* Make sure that all mentors have had an opportunity to participate.
+* None
 
 ## Assets
 
@@ -66,6 +65,7 @@ N/A
 [Mentor Survey - Google Form](https://docs.google.com/forms/d/1eQou3oATIYXoeApkD1ftY37HVNrIPOTUCyzsQfgbPGY/edit)
 
 ### Synthesis (Miro or Figjam)
+[Mentor Survey - Google Form Responses](https://docs.google.com/forms/d/1eQou3oATIYXoeApkD1ftY37HVNrIPOTUCyzsQfgbPGY/edit#responses)
 
 ### Presentation of Findings	
 
