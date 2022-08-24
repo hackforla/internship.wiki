@@ -25,7 +25,7 @@ Survey: scaled and open-ended items
 
 ## Current Status
 - Due to a small sample size, this research was not conducted during TWE 2022.
-- To obtain some quantitative data, some of the questions from the survey were included in the interviews.
+- To obtain some quantitative data, some of the questions from the survey were included in the [interviews](https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews).
 
 ## All Issues
 - Label: [Feature: RP 15](https://github.com/hackforla/internship/labels/Research%3A%20RP015)
