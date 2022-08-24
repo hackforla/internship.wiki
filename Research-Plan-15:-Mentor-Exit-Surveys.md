@@ -32,6 +32,7 @@ Survey: scaled and open-ended items
 
 ## Outstanding task items
 - If conducted in the future, a Google Form using the survey questions needs to be created.
+- There was a stripped-down public-facing version of the Research Plan created (see link below). However, there needs to be a more thorough Research Plan created that will be used internally for TWE volunteers.
 
 ## Assets
 
