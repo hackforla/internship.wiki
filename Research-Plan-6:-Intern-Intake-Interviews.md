@@ -24,7 +24,17 @@ Understand how the interns are impacted by TWEs Recruitment Process, Post Recrui
 Interviews conducted over Zoom that include a range of qualitative and quantitative questions. They were video recorded and transcribed, as well as recorded in a Google Sheets questionnaire.
 
 ## Current Status
-We are waiting for parental consent to analyze the collected interviews.  
+We received parental consent from the following underage interns:
+* Intern #2
+* Intern #3
+* Intern #4
+* Intern #5
+* Intern #9
+* Intern #10
+
+All other interns were 18 years of age or older and provided informed consent to being interviewed and recorded.
+
+Currently, the analysis is on hold until we reorganize the wiki pages and collect data on the HfLA team volunteers who interacted with the interns.
 
 ## All Issues
 - Label: [Research: RP006](https://github.com/hackforla/internship/labels/Research%3A%20RP006)
