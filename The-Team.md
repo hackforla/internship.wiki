@@ -6,7 +6,6 @@
 | Priyanka Talwar | Product Manager |
 | Rabia Shaikh  | Product Manager |
 | Annie Truong | Product Manager |
-| Elizabeth Pierotti | Product Manager | 
 | Alejandra Arevalo  | UI/UX Designer |
 | Christine El Ouardani  | UX Co-Lead | 
 | Sara Brady  | UX Co-Lead |
@@ -31,6 +30,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Bilkish Gautham  | Product Manager |
 | Grace Amaogu  | Product Manager | 
 | Snigdha Behara  | UX delivery lead | 
+| Elizabeth Pierotti | Product Manager | 
 
  
 ## 2021 Summer Internship (inaugural class)
