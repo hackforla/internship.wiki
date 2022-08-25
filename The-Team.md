@@ -12,6 +12,7 @@
 | Aditi Paul  | UX Researcher | 
 | Tin Do  | Business Analyst | 
 | Natalia Vechkutova  | UX Researcher | 
+| Shima Houshyar | UX Researcher |
 
 
 
