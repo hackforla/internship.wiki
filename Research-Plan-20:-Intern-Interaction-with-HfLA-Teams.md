@@ -1,31 +1,56 @@
 # Research Plan 20: Intern Interaction with HfLA Teams
 
-## Research Date: 
+## Research Date: September 2022
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
-- Roadmap document: [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) (Work-in-Progress)
+- Roadmap Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
+- Roadmap document: [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) 
 
 ## Summary of Research 
+The goal of this research is to conduct generative, exploratory research on the HfLA volunteers who interacted with the interns. 
 
-### Question
+During the TWE Internship Program 2022, almost all of the interns who worked on a HfLA team worked on the HfLA Website Team. Therefore, the focus of this research will be on researching HfLA Website team volunteers who interacted with the interns.
+
+For the background of the goals of the Internship Program see [Hack for LA Internship Project Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Internship-Project-Overview).
+
+### Questions
+1. To what extent did HfLA members of the Website team interact with the interns?
+    * How frequently did they interact with the interns?
+    * How engaged were they in interacting with the interns?
+2. How, if at all, did having interns impact the Website team?
+3. How effective were the interns compared to ordinary HfLA volunteers in their work on the Website team?
 
 ### Purpose
-- Intern Interaction with HfLA teams (People the interns worked with on their projects)
+The purpose of this research is to explore the experiences that HfLA teams had in interacting with interns involved with the TWE Internship Program. These people could include but are not limited to the following:
   - Tech leads
   - PM
-  - other developers
+  - Other developers
 
 ### Methods
+#### Quantitative Analysis
+   * Conduct an analysis of pull request data on the Website team for all interns.
+   * The following metrics will be collected:
+       * The total number of HfLA Website team members who reviewed an intern's pull request.
+       * Frequency and % of HfLA Website team members pull request reviews during the internship.
+       * Frequency and % of HfLA Website team members pull request reviews of the interns.
+
+#### Qualitative Interviews
+   * Semi-structured interviews with the HfLA team members who interacted with the interns (based upon the quantitative data collected).
 
 ## Current Status
+* We are currently gathering quantitative data.
 
 ## All Issues
 - Label: [Feature: RP020](https://github.com/hackforla/internship/labels/Research%3A%20RP020)
 
 ## Outstanding task items
+* Quantitative data collection
+* Writing research plan document
+* Writing interview script
+* Scheduling interviews
 
 ## Assets
+[Spreadsheet on Intern Pull Requests](https://docs.google.com/spreadsheets/d/1Y15zT64U4fPu1QXSQJWwRg_DZZL29wtJZqkLpcdvdCU/edit?usp=sharing)
 
 ### Research Plan (including Audience Identification documentation)
 
