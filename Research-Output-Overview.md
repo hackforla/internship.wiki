@@ -1,14 +1,6 @@
 # Research Output Overview
 This page will house all the research done by the Internship team.  It's currently a work in progress; help us get all the current research onto the wiki
 
-## Steps
-1. Copy template
-1. Create new wiki page
-1. Paste in Template
-1. Name page ```Research: [replace brackets and this text with name of your research]```
-1. Fill out new page
-1. Link the new page under the relevant section of Research Documents 
-
 ## Research Documents by overview type
 1. [Mentor](Mentor-Research-Overview)
 2. [Intern](Intern-Research-Overview)
