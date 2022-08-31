@@ -14,11 +14,20 @@ Welcome to the internship team overview! This guide will help get you up to spee
    1. Adding you to Figma
    1. Adding you to 1Password if needed
 
-
 ### Meeting Times
 1. All-team meeting Thursdays: 10 am PST
 1. Research Meeting Tuesdays: 3 pm PST (only researchers need to attend)
 1. PM/Org Meetings Monday 9:30-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
+
+### How we work
+- our [GitHub project board](https://github.com/hackforla/internship/projects/1) uses Kanban automation and methodology
+- Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
+- Follow these guidelines
+  1. Items in the prioritized backlog column are not assigned yet
+  2. Items that are assigned should be in the In progress column
+  3. Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
+  4. Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
+  5. If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment).  Please do not assign the person you need help from to the issue.  _This is how Bonnie got assigned to 100 issues. 💀_
 
 ### Role
 - [Research](Research)
