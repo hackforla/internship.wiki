@@ -1,7 +1,7 @@
 ### Interns summer 2022
 | Name               | Role              | Folder                                                                              | LinkedIn                                                         |
 | ------------------ | ----------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Asher Engelberg    | Software Engineer | [Folder](https://drive.google.com/drive/folders/1rbCVF9zrSPoUIGwnlT2Jjd1fsiVGAvmi/) |                                                                  |
+| Asher Engelberg    | Software Engineer | [Folder](https://drive.google.com/drive/folders/1rbCVF9zrSPoUIGwnlT2Jjd1fsiVGAvmi/) | [LinkedIn](https://www.linkedin.com/in/asherengelberg/)                                                                 |
 | Beckett O'Brien    | Software Engineer | [Folder](https://drive.google.com/drive/folders/1E4lN9cQfcTu2aTx3Gr9LiQoK0V549iE0/) |                                                                  |
 | Brian Chen         | Project Manager   | [Folder](https://drive.google.com/drive/folders/1ikz9tjS7bhwW3HMjVKsfXob2zPUnEhki/) | [LinkedIn](https://www.linkedin.com/in/brianchenla/) |
 | Charity Lai        | Project Manager   | [Folder](https://drive.google.com/drive/folders/18GC0WocaMEcryg7yRvATlALoTawx0zRf/) | [LinkedIn](https://www.linkedin.com/in/charitylai/)                                                                        |
