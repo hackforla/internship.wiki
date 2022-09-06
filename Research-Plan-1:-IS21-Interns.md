@@ -9,6 +9,9 @@
 ## Summary of Research 
 
 ### Question
+* What did interns experience during onboarding and learning experience of the Internship 2021 Program?
+* How can the HfLA Internship Team improve guidance for students participating in the Internship Program?
+* How can the HfLA Internship Team improve the logistics of the Internship Program in the future?
 
 ### Purpose
 
@@ -26,7 +29,7 @@ The purpose of this research is to understand:
 - Label: [Research: RP001](https://github.com/hackforla/internship/labels/Research%3A%20RP001)
 
 ## Outstanding task items
-- [Finish Research Plan 1](https://github.com/hackforla/internship/issues/53) - the presentation of findings slide deck needs to be updated to match the new slide template and logo.  Currently in the Icebox because templates are not completed.
+* No outstanding task items
 
 ## Assets
 
