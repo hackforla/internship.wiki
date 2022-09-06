@@ -1,6 +1,7 @@
 # Weekly Standup Surveys
 
-## Research Date: 
+## Research Date:
+Every week of the Internship program
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: 
