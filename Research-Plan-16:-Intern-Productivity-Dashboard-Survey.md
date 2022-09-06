@@ -23,6 +23,7 @@ The purpose of this study is to understand interns’ experiences using the Prod
 We will create a survey and send the survey to the interns to complete.
 
 ## Current Status
+This research plan was not completed in time. No data was collected.
 
 ## All Issues
 - Label: [Research: RP016](https://github.com/hackforla/internship/labels/Research%3A%20RP016)
