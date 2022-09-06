@@ -1,4 +1,4 @@
-# [Research Plan 16: Intern Productivity Dashboard Survey]
+# Research Plan 16: Intern Productivity Dashboard Survey
 
 ## Research Date: 
 
