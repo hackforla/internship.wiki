@@ -18,6 +18,8 @@ The purpose of this research is to understand:
 * The scopes of improvement regarding the logistics (time and other constraints) of the program
 
 ### Methods
+* User Surveys and Interviews
+* Card sorting
 
 ## Current Status
 ## All Issues
