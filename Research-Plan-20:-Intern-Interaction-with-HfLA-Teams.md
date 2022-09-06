@@ -32,8 +32,12 @@ The purpose of this research is to explore the experiences that HfLA teams had i
    * Conduct an analysis of pull request data on the Website team for all interns.
    * The following metrics will be collected:
        * The total number of HfLA Website team members who reviewed an intern's pull request.
-       * Frequency and % of HfLA Website team members pull request reviews during the internship.
-       * Frequency and % of HfLA Website team members pull request reviews of the interns.
+       * Frequency and % of HfLA Website team members pull request reviews during the internship
+            * % contribution to TWE Internship (all interns)
+            * % contribution of all pull requests during the internship time period (all pull requests)
+       * Frequency and % of intern pull request reviews during the internship.
+            * % contribution to TWE Internship (all interns)
+            * % contribution of all pull requests during the internship time period (all pull requests)
 
 #### Qualitative Interviews
    * Semi-structured interviews with the HfLA team members who interacted with the interns (based upon the quantitative data collected).
