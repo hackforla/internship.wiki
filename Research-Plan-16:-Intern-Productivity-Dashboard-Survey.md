@@ -1,6 +1,7 @@
 # Research Plan 16: Intern Productivity Dashboard Survey
 
 ## Research Date: 
+This research plan was not completed in time. No data was collected.
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
@@ -9,10 +10,17 @@
 ## Summary of Research 
 
 ### Question
+- How frequently did interns use the dashboard?
+- What were the most helpful aspects of the dashboard?
+- For those who did not use the dashboard consistently, why didn’t they?
+- What other things would interns like to see on the dashboard?
+
 
 ### Purpose
+The purpose of this study is to understand interns’ experiences using the Productivity Dashboard in order to improve the usability of the product.
 
 ### Methods
+We will create a survey and send the survey to the interns to complete.
 
 ## Current Status
 
@@ -24,8 +32,10 @@
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
+[TWE: RP16: Research Plan and Overview](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit)
 
 ### Scripts
+[TWE: Intern Productivity Dashboard Survey](https://docs.google.com/forms/d/1LIkRzx7QOwGqRR14fH90SY_UVXx3wxojOM1pN0Uo7JE/edit)
 
 ### Interview recordings & Transcripts
 
