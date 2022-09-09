@@ -12,6 +12,17 @@
 
 ### Purpose
 
+The purpose of this research is to understand
+
+* The transferable technical and non technical (soft) skills that the interns at Hack for LA would be learning.
+
+* How to extrapolate said skills into the Internship Program and use them as objectives and KPIs to enhance and analyze the learning experience of the program
+
+* The impact and scope of the HfLA volunteering experience, which will help us in communicating value of the Internship Program
+
+* How to devise, schedule, and allocate projects and issues for interns from different backgrounds, which would help them in learning, practicing and implementing industry-ready & cross-functional skills
+
+
 ### Methods
 
 ## Current Status
