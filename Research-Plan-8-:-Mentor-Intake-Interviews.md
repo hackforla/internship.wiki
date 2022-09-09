@@ -46,8 +46,8 @@ Not conducted in the year 2022. Will need to be conducted in the upcoming years.
 None for 2022
 
 ## Assets
-Initial Planning for Research Plan 8 is _documented_ in the TWE'22 Mentor Research Roadmap, Page 8 
-https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit#
+_Initial Planning_ for Research Plan 8 is _documented_ in the _TWE'22 Mentor Research Roadmap, Page 8_
+
 Roadmap document: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
 
