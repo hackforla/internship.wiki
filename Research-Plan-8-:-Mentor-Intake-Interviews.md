@@ -8,8 +8,7 @@ Research conceptualized between June 15, 2022 and July 15, 2022
 
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: https://github.com/hackforla/internship/wiki/Mentor-Research-Overview
-- Roadmap document: https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/edit
+
 - Wiki page: [Mentor](https://github.com/hackforla/internship/wiki/Mentor-Research-Overview)
 - Roadmap document: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
