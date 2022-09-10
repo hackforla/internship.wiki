@@ -1,7 +1,7 @@
 # Research Plan 2: Hack for LA volunteers transferrable skills
 
 ## Research Date: 
-Start: August 24, 2022
+Start: August 24, 2021, last updated: February 15, 2022
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
@@ -28,11 +28,19 @@ The purpose of this research is to understand
 
 ### Methods
 
+An interview script was created with a range of qualitative and quantitative questions.  Responses have not been collected yet.
+
 ## Current Status
+
+Currently, an interview script with questions have been finalized.  However, eligible participants are yet to be decided and recruited. 
+
 ## All Issues
 - Label: [Research: RP002](https://github.com/hackforla/internship/labels/Research%3A%20RP002)
 
 ## Outstanding task items
+Participant Recruitment
+Interview Administration
+Data Collection & Analysis
 
 ## Assets
 
@@ -41,6 +49,7 @@ The purpose of this research is to understand
 
 ### Scripts
 - [TWI: RP2: IS: Audit of transferable skills interview questions](https://docs.google.com/spreadsheets/d/1eKwWw71aXEZDpyjB3qK8p1faZL_Ofak9wbx6fH1VZe0/edit#gid=21831943)
+- [IP HfLA Interview Script/Form](https://docs.google.com/forms/d/1kk6vuus8TbtZTjD9zP5KHrH1_VITnVDJwH3OZrut0xw/edit)
 
 ### Interview recordings & Transcripts
 
