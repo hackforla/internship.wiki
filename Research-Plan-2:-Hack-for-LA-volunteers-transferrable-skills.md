@@ -10,6 +10,8 @@ Start: August 24, 2022
 ## Summary of Research 
 
 ### Question
+* What are the key metrics for Program’s analysis, and the impact and scope of the volunteering experience at Hack for LA?
+* What are the transferable skills acquired by the volunteers at Hack for LA during their experience?
 
 ### Purpose
 
