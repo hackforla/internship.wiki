@@ -33,7 +33,7 @@ This research plan was not completed in time. No data was collected.
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-* [TWE: RP16: Research Plan (Internal)]
+* [TWE: RP16: Research Plan (Internal)](https://docs.google.com/document/d/1GRj7dwAIdAJKwTDcUtvY54uN_w1LzC0f6rkl21S0Gak/edit?usp=sharing)
 * [TWE: RP16: Research Plan and Overview (External)](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit)
 
 ### Scripts
