@@ -35,3 +35,4 @@ Welcome to the internship team overview! This guide will help get you up to spee
 - Product
 - [Business Analyst / Data Science](Business-Analyst-Data-Science)
 - Software Engineer
+- [Marketing](Marketing)
