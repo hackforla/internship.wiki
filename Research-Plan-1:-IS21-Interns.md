@@ -45,6 +45,7 @@ The purpose of this research is to understand:
 
 ### Synthesis (Miro or Figjam)
 - [Interview Synthesis Sheet](https://docs.google.com/spreadsheets/d/1j7DJltYPago3pZy_M-H_H_jBwOrBu6AN2LavTWTy2JU/edit#gid=1530446346)
+- [Figma File](https://www.figma.com/file/NrFj8MrAgNiU6xUT2qUg4p/Themed-Analysis-%26-Insights?node-id=0%3A1)
 
 ### Presentation of Findings	
 - [Research Slide Deck](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit)
