@@ -36,6 +36,9 @@ This research plan was not completed in time. No data was collected.
 * [TWE: RP16: Research Plan (Internal)](https://docs.google.com/document/d/1GRj7dwAIdAJKwTDcUtvY54uN_w1LzC0f6rkl21S0Gak/edit?usp=sharing)
 * [TWE: RP16: Research Plan and Overview (External)](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit)
 
+### UXR Recruitment
+[Email to guardians](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8/edit)
+
 ### Scripts
 [TWE: Intern Productivity Dashboard Survey](https://docs.google.com/forms/d/1LIkRzx7QOwGqRR14fH90SY_UVXx3wxojOM1pN0Uo7JE/edit)
 
