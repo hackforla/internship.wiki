@@ -25,15 +25,15 @@ We will create a survey and send the survey to the interns to complete.
 
 ## Current Status
 * This research plan was not completed in time. No data was collected.
-* Next steps include the following:
-     - Finalizing the internal and external research plans.
-     - Creating weekly copies of the survey template.
-     - Updating the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
 
 ## All Issues
 - Label: [Research: RP016](https://github.com/hackforla/internship/labels/Research%3A%20RP016)
 
 ## Outstanding task items
+* Next steps include the following:
+     - Finalizing the internal and external research plans.
+     - Creating weekly copies of the survey template.
+     - Updating the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
 
 ## Assets
 
