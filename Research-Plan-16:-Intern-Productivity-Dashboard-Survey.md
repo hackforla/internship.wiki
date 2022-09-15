@@ -37,7 +37,7 @@ This research plan was not completed in time. No data was collected.
 * [TWE: RP16: Research Plan and Overview (External)](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit)
 
 ### UXR Recruitment
-[Email to guardians](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8/edit) - this needs to be updated to look like this [guardian email[(https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo/edit).
+[Email to guardians](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8/edit) - this needs to be updated to look like this [guardian email](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo/edit).
 
 ### Scripts
 [TWE: Intern Productivity Dashboard Survey](https://docs.google.com/forms/d/1LIkRzx7QOwGqRR14fH90SY_UVXx3wxojOM1pN0Uo7JE/edit)
