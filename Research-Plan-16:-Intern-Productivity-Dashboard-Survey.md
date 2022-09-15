@@ -34,7 +34,8 @@ This research plan was not completed in time. No data was collected.
 
 ### Research Plan (including Audience Identification documentation)
 * [TWE: RP16: Research Plan (Internal)](https://docs.google.com/document/d/1GRj7dwAIdAJKwTDcUtvY54uN_w1LzC0f6rkl21S0Gak/edit?usp=sharing)
-* [TWE: RP16: Research Plan and Overview (External)](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit) - this needs to be revised to according to the example from this [public-facing research plan](https://www.google.com/url?q=https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview&sa=D&source=docs&ust=1663273215831071&usg=AOvVaw1a90S0DH7Qj0uu_ABgR-N_).
+* [TWE: RP16: Research Plan and Overview (External)](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit) 
+     - this needs to be revised to according to the example from this [public-facing research plan](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview).
 
 ### UXR Recruitment
 [Email to guardians](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8/edit) - this needs to be updated to look like this [guardian email](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo/edit).
