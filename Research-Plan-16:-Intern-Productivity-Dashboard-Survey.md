@@ -31,8 +31,8 @@ We will create a survey and send the survey to the interns to complete.
 
 ## Outstanding task items
 * Next steps include the following:
-     - Finalizing the internal and external research plans.
-     - Creating weekly copies of the survey template.
+     - Finalizing the internal and external research plans
+     - Creating weekly copies of the survey template
      - Updating the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
 
 ## Assets
