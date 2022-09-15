@@ -19,6 +19,9 @@ We will be administering weekly surveys to assess what interns are getting out o
 Survey--combination of quantitative and qualitative questions.
 
 ## Current Status
+- A research plan needs to be created.
+- This survey was administered once and there are four responses in the survey link (see Assets below).
+- Next steps involve creating a detailed (internal) research plan and creating a survey for every week of the internship.
 
 ## All Issues
 - Label: [Research: RP009 ](https://github.com/hackforla/internship/labels/Research%3A%20RP009)
@@ -26,11 +29,11 @@ Survey--combination of quantitative and qualitative questions.
 ## Outstanding task items
 
 ## Assets
-- [Weekly Standup Survey](https://docs.google.com/forms/d/1fPgL9a4ObfuUbUW1l6Wo_YbLOK-0mekoyhfM4H35ShU/edit)
-
 ### Research Plan (including Audience Identification documentation)
+* [External - Intern Research Plans and Goals](https://docs.google.com/document/d/1q7eCpMnrPwNTq-umR4t1h8rwUcOD1GpC__DPR58LiWM/edit)
 
-### Scripts
+### Scripts or Survey Forms
+- [Weekly Standup Survey](https://docs.google.com/forms/d/1fPgL9a4ObfuUbUW1l6Wo_YbLOK-0mekoyhfM4H35ShU/edit)
 
 ### Interview recordings & Transcripts
 
