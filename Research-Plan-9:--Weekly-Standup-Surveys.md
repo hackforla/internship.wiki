@@ -1,7 +1,8 @@
 # Weekly Standup Surveys
 
 ## Research Date:
-Every week of the Internship program
+* Survey to be administered every week of the Internship program
+* IS22 administered survey once on 2022-07-14
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
@@ -19,8 +20,7 @@ We will be administering weekly surveys to assess what interns are getting out o
 Survey--combination of quantitative and qualitative questions.
 
 ## Current Status
-- A research plan needs to be created.
-- This survey was administered once and there are four responses in the survey link (see Assets below).
+- This survey was administered once during 2022 and there are four responses in the survey link (see Assets below).
 - Next steps involve creating a detailed (internal) research plan and creating a survey for every week of the internship.
 
 ## All Issues
