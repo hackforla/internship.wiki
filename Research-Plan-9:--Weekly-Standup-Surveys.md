@@ -10,6 +10,7 @@ Every week of the Internship program
 ## Summary of Research 
 
 ### Question
+What is the perceived value of the weekly intern standup meetings?
 
 ### Purpose
 We will be administering weekly surveys to assess what interns are getting out of the daily standup sessions and how these sessions can be improved.  
