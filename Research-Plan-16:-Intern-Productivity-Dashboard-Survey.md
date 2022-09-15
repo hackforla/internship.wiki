@@ -1,7 +1,8 @@
 # Research Plan 16: Intern Productivity Dashboard Survey
 
 ## Research Date: 
-This research plan was not completed in time. No data was collected.
+* This research plan was not completed in time. No data was collected during IS22.
+* Research date for next year's internship would be after Week 4 of the internship.
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
