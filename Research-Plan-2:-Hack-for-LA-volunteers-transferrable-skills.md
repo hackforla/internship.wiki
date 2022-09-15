@@ -1,7 +1,7 @@
 # Research Plan 2: Hack for LA volunteers transferrable skills
 
 ## Research Date: 
-Start: August 24, 2021, last updated: February 15, 2022
+This research can happen any time during the calendar year.
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
