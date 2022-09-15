@@ -34,8 +34,9 @@ This research plan was not completed in time. No data was collected.
 
 ### Research Plan (including Audience Identification documentation)
 * [TWE: RP16: Research Plan (Internal)](https://docs.google.com/document/d/1GRj7dwAIdAJKwTDcUtvY54uN_w1LzC0f6rkl21S0Gak/edit?usp=sharing)
+     - This document needs to be revised according to the most current research plan template.
 * [TWE: RP16: Research Plan and Overview (External)](https://docs.google.com/document/d/1__fdDhcOBPjtnwNQaQv3xR1pPkKJvZAAaB181YlhllA/edit) 
-     - this needs to be revised to according to the example from this [public-facing research plan](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview).
+     - This document needs to be revised to according to the example from this [public-facing research plan](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview).
 
 ### UXR Recruitment
 [Email to guardians](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8/edit) - this needs to be updated to look like this [guardian email](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo/edit).
