@@ -14,7 +14,7 @@ This research needs to be conducted and completed in the first week of the summe
 
 ## Summary of Research 
 
-The goal of this mentor intake interview is to emulate the [Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
+The goal of this Mentor Intake Interviews is to emulate the [Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 
 ### Question
 
