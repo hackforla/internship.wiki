@@ -4,7 +4,7 @@
 
 
 ## Research Date: 
-This research needs to be conducted and completed in the first week of the summer mentorship program. 
+This research needs to be conducted and completed in the first week of the mentorship program. 
 
 ## Research Roadmap (this research is a subset of this roadmap)
 
@@ -13,6 +13,12 @@ This research needs to be conducted and completed in the first week of the summe
 
 
 ## Summary of Research 
+
+
+### Question
+
+
+### Purpose
 
 The goal of this Mentor Intake Interviews is to emulate the [Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews) and is to be conducted during the initial days of the mentorship program. 
 
@@ -25,13 +31,6 @@ The goal is to collect more background on the mentors on the following:
 * Confidence
 * Preparedness
 * How they work on their LinkedIn (when I need a job, all the time, etc.)
-
-
-
-### Question
-
-
-### Purpose
 
 
 ### Methods
