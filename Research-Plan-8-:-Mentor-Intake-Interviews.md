@@ -53,7 +53,7 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 
 
 ## Assets
-[TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
+
 
 
 ### Research Plan (including Audience Identification documentation)
