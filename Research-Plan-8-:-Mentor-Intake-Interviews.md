@@ -4,7 +4,7 @@
 
 
 ## Research Date: 
-Research conceptualized between June 15, 2022 and July 15, 2022
+This research needs to be conducted and completed in the first week of the summer Internship Project
 
 
 ## Research Roadmap (this research is a subset of this roadmap)
@@ -28,10 +28,10 @@ This will ensure increased and maximum efficiency for the Mentorship Research Pr
 The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
 
 ### Question
-Not Applicable (for 2022)
+
 
 ### Purpose
-Not Applicable (for 2022)
+
 
 ### Methods
 Not Applicable (for 2022)
@@ -43,7 +43,7 @@ Not conducted in the year 2022. Will need to be conducted in the upcoming years.
 - Label: [Feature: RP008 ](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22Research%3A+RP008%22)
 
 ## Outstanding task items
-None for 2022
+
 
 ## Assets
 _Initial Planning_ for Research Plan 8 is _documented_ in the _TWE'22 Mentor Research Roadmap, Page 8_
@@ -55,19 +55,19 @@ Roadmap document: [TWE22: Research Roadmap: Mentor](https://docs.google.com/docu
 Not Applicable (for 2022)
 
 ### Scripts
-Not Applicable (for 2022)
+
 
 ### Interview recordings & Transcripts
-Not Applicable (for 2022)
+
 
 ### Synthesis (Miro or Figjam)
-Not Applicable (for 2022)
+
 
 ### Presentation of Findings
-Not Applicable (for 2022)	
+	
 
 ### Action Items Spreadsheet
-Not Applicable (for 2022)
+
 
 ---
 ### Related Wiki Pages
