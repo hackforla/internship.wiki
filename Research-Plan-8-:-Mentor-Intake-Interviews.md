@@ -19,10 +19,10 @@ This research needs to be conducted and completed in the first week of the mento
 
 * What are the mentors seeking to gain/understand from participating in this program? 
 * Who signed-up as potential mentors in this program? What do their profiles/personas look like? 
-* What are the mentorship styles and patterns of participating mentors?
-* What type of mentorship style will provide positive experiences for the interns? What type of mentorship will provide average to negative experiences for interns?
-* What aspects would encourage mentors to consistently volunteer in this program as yearly return mentors? 
- 
+* What are the mentorship styles and patterns of participating mentors? 
+* What are their mentorship goals? What is their confidence and preparedenes in achieving these goals?
+* How are mentors impacted by the recruitment process and post recruitment phase?
+
 
 ### Purpose
 
