@@ -51,9 +51,9 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 
 ## Outstanding task items
 * Research Plan 
-* Interview Script
-* Data collection: Schedule one-on-one interviews with mentors, during first week of the mentorship program and during/right after their onboarding
-* Data collection: Conduct interviews
+* Interview Script (Qualitative Interviews and Short Survey)
+* Data collection: Schedule one-on-one user interviews with mentors 
+* Data collection: Conduct interviews (to be conducted during the first week of the mentorship program and immediately post onboarding)
 * Data Analysis
 * Data Presentation
 
