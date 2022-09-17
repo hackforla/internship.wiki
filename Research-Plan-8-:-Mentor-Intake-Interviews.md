@@ -18,10 +18,10 @@ This research needs to be conducted and completed in the first week of the mento
 ### Question
 
 * What are the mentors seeking to gain/understand from participating in this program? 
-* What aspects would encourage mentors to consistently volunteer in this program as yearly return mentors? 
 * Who signed-up as potential mentors in this program? What do their profiles/personas look like? 
 * What are the mentorship styles and patterns of participating mentors?
 * What type of mentorship style will provide positive experiences for the interns? What type of mentorship will provide average to negative experiences for interns?
+* What aspects would encourage mentors to consistently volunteer in this program as yearly return mentors? 
 * How can training assist in the mentor program? What type of training and upskilling can be further provided by Hack for LA to enhance the mentors’ quality of mentorship? 
 * How can Hack for LA better improve this program to provide enhanced experience for their mentors? What are the areas for growth and improvement? 
 
