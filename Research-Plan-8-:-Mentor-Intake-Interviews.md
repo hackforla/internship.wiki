@@ -14,7 +14,19 @@ This research needs to be conducted and completed in the first week of the summe
 
 ## Summary of Research 
 
-The goal of this Mentor Intake Interviews is to emulate the [Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
+The goal of this Mentor Intake Interviews is to emulate the [Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews) and is to be conducted during the initial days of the mentorship program. 
+
+The goal is to collect more background on the mentors on the following: 
+* Motivation
+* Expectations
+* Who mentored them
+* How they find mentors
+* Mentorship style preference
+* Confidence
+* Preparedness
+* How they work on their LinkedIn (when I need a job, all the time, etc.)
+
+
 
 ### Question
 
@@ -26,18 +38,12 @@ The goal of this Mentor Intake Interviews is to emulate the [Intern Intake Inter
 
 
 ## Current Status
-Not conducted in the year 2022. Will need to be conducted in the upcoming years. 
-The goal of this mentor intake interview is to emulate the Intern Intake Interviews and is to be conducted during the initial days of the mentorship program. 
+* The mentorship program research team has decided not to do an intake interview during their initial meetings for the year 2022. 
+* Due to the compressed timeframe of this project and limited resources, the mentorship research team has decided to use only the following methods as part of their methodology in 2022: 
+Intake surveys at the beginning, then deploying post-onboarding & weekly surveys, Exit surveys and finally end with the exit interviews. 
+* This will ensure increased and maximum efficiency for the Mentorship Research Program and will keep up with the compressed timeframe of this project. 
+* The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
 
-However, the mentorship program research team has decided not to do an intake interview during their initial meetings for the year 2022. Due to the compressed timeframe of this project and limited resources, the mentorship research team has decided to use only the following methods as part of their methodology in 2022: 
-- Intake surveys at the beginning
-- post-onboarding
-- weekly surveys
-- Exit surveys 
-- Exit interviews. 
-This will ensure increased and maximum efficiency for the Mentorship Research Program and will keep up with the compressed timeframe of this project. 
-
-The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
 
 
 ## All Issues
