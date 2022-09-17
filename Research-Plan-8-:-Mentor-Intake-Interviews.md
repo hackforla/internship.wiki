@@ -50,12 +50,12 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 - Label: [Feature: RP008 ](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22Research%3A+RP008%22)
 
 ## Outstanding task items
-Research Plan 
-Interview Script
-Data collection: Schedule one-on-one interviews with mentors, during first week of the mentorship program and during/right after their onboarding
-Data collection: Conduct interviews
-Data Analysis
-Data Presentation
+* Research Plan 
+* Interview Script
+* Data collection: Schedule one-on-one interviews with mentors, during first week of the mentorship program and during/right after their onboarding
+* Data collection: Conduct interviews
+* Data Analysis
+* Data Presentation
 
 
 ## Assets
