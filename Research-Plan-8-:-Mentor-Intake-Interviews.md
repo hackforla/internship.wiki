@@ -42,7 +42,7 @@ The goal is to collect more background on the mentors on the following:
 
 
 ### Methods
-
+Interviews to be conducted over Zoom that include a range of qualitative and quantitative questions. To be video recorded and transcribed, as well as recorded in a Google Sheets questionnaire.
 
 ## Current Status
 * The mentorship program research team has decided not to do an intake interview during their initial meetings for the year 2022. 
@@ -62,7 +62,7 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 * Review interview script with UXR Lead and PM
 * Data collection: Schedule one-on-one user interviews with mentors
 * Obtain Informed Consent (send consent form prior to interview, while scheduling) 
-* Data collection: Conduct interviews (to be conducted during the first week of the mentorship program and immediately post onboarding, Interviews to be video recorded and transcribed, as well as recorded in a Google Sheets questionnaire)
+* Data collection: Conduct interviews (to be conducted during the first week of the mentorship program and immediately post mentor onboarding)
 * Data Analysis
 * Data Presentation
 
