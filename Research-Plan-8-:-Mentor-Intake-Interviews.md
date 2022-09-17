@@ -4,8 +4,7 @@
 
 
 ## Research Date: 
-This research needs to be conducted and completed in the first week of the summer Internship Project
-
+This research needs to be conducted and completed in the first week of the summer mentorship program. 
 
 ## Research Roadmap (this research is a subset of this roadmap)
 
@@ -15,6 +14,19 @@ This research needs to be conducted and completed in the first week of the summe
 
 ## Summary of Research 
 
+The goal of this mentor intake interview is to emulate the [Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
+
+### Question
+
+
+### Purpose
+
+
+### Methods
+
+
+## Current Status
+Not conducted in the year 2022. Will need to be conducted in the upcoming years. 
 The goal of this mentor intake interview is to emulate the Intern Intake Interviews and is to be conducted during the initial days of the mentorship program. 
 
 However, the mentorship program research team has decided not to do an intake interview during their initial meetings for the year 2022. Due to the compressed timeframe of this project and limited resources, the mentorship research team has decided to use only the following methods as part of their methodology in 2022: 
@@ -27,17 +39,6 @@ This will ensure increased and maximum efficiency for the Mentorship Research Pr
 
 The goal in the upcoming years, however, is to include these Mentor Intake Surveys as a vital part of this Mentor Research Program’s Methodology. 
 
-### Question
-
-
-### Purpose
-
-
-### Methods
-Not Applicable (for 2022)
-
-## Current Status
-Not conducted in the year 2022. Will need to be conducted in the upcoming years. 
 
 ## All Issues
 - Label: [Feature: RP008 ](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22Research%3A+RP008%22)
