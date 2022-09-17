@@ -57,9 +57,9 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 
 
 ### Research Plan (including Audience Identification documentation)
-Initial Planning for Research Plan 8 is documented in the TWE'22 Mentor Research Roadmap document, Page 8-9: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
-[Informed Consent Form](https://forms.gle/BjA7XA2EGJDkXYce8)
-[Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/1rs530vY6vVZ3nonHqEbWxpt4rBf0zgBdXiRAlTVkafo/edit)
+* Initial Planning for Research Plan 8 is documented in the TWE'22 Mentor Research Roadmap document, Page 8-9: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
+* [Informed Consent Form](https://forms.gle/BjA7XA2EGJDkXYce8)
+* [Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/1rs530vY6vVZ3nonHqEbWxpt4rBf0zgBdXiRAlTVkafo/edit)
 
 ### Scripts
 
