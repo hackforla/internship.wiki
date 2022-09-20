@@ -1,6 +1,7 @@
 # Research Plan 7: Onboarding TWE Team Volunteers
 
 ## Research Date: 
+- This research plan was not completed in time. No data was collected during IS22.
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [TWE team member (volunteer)](https://github.com/hackforla/internship/wiki/TWE-Volunteers-Research-Overview)
@@ -15,10 +16,13 @@
 ### Methods
 
 ## Current Status
+- This research plan was not completed in time. No data was collected.
+
 ## All Issues
 - Label: [Research: RP007](https://github.com/hackforla/internship/labels/Research%3A%20RP007)
 
 ## Outstanding task items
+- Research plan needs to be created.
 
 ## Assets
 
