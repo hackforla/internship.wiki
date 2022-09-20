@@ -57,11 +57,12 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 ## Outstanding task items
 * Research Plan 
 * Interview Script (range of qualitative and quantitative questions)
-* Review and finalize Interview Script with UXR Lead and PM
-* Transfer Interview Script to Google Sheets questionnaire 
-* Data collection: Schedule one-on-one user interviews with mentors
-* Obtain Informed Consent (send consent form prior to interview, while scheduling) 
-* Data collection: Conduct interviews (to be conducted during the first week of the mentorship program and immediately post mentor onboarding)
+     * Review and finalize Interview Script with UXR Lead and PM
+     * Transfer Interview Script to Google Sheets questionnaire 
+* Data collection
+     * Schedule one-on-one user interviews with mentors
+     * Obtain Informed Consent (send consent form prior to interview, while scheduling) 
+     * Conduct interviews (to be conducted during the first week of the mentorship program and immediately post mentor onboarding)
 * Data Analysis
 * Data Presentation
 
