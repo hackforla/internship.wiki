@@ -32,7 +32,8 @@ An interview script was created with a range of qualitative and quantitative que
 
 ## Current Status
 
-Currently, an interview script with questions have been finalized.  However, eligible participants are yet to be decided and recruited. 
+Currently, an interview script with questions have been finalized.  However, eligible participants are yet to be decided and recruited.
+Interview instructions were to be reviewed, however, that task has been incomplete. [RP2 Review of Interview Instructions](https://github.com/hackforla/internship/issues/50) 
 
 ## All Issues
 - Label: [Research: RP002](https://github.com/hackforla/internship/labels/Research%3A%20RP002)
