@@ -17,7 +17,6 @@ This page will house all the research done by the Internship team.  It's current
 #### In Progress Research
 
 - [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
-- [Research Plan 7: Onboarding TWE Team Volunteers](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-TWE-Team-volunteers)
 - [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8:-Mentor-Intake-Interviews)
 - [Research Plan 9: Weekly Standup Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-9:--Weekly-Standup-Surveys)
 - [Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
