@@ -33,12 +33,14 @@ An interview script was created with a range of qualitative and quantitative que
 ## Current Status
 
 Currently, an interview script with questions have been finalized.  However, eligible participants are yet to be decided and recruited.
-Interview instructions were to be reviewed, however, that task has been incomplete. [RP2 Review of Interview Instructions](https://github.com/hackforla/internship/issues/50) 
+Interview instructions were to be reviewed, however, that task has been placed in the icebox with the dependency for the script questions to be finalized. Task is linked below.
+[RP2 Review of Interview Instructions](https://github.com/hackforla/internship/issues/50) 
 
 ## All Issues
 - Label: [Research: RP002](https://github.com/hackforla/internship/labels/Research%3A%20RP002)
 
 ## Outstanding task items
+Interview Instructions Finalization
 Participant Recruitment
 Interview Administration
 Data Collection & Analysis
@@ -51,6 +53,7 @@ Data Collection & Analysis
 ### Scripts
 - [TWI: RP2: IS: Audit of transferable skills interview questions](https://docs.google.com/spreadsheets/d/1eKwWw71aXEZDpyjB3qK8p1faZL_Ofak9wbx6fH1VZe0/edit#gid=21831943)
 - [IP HfLA Interview Script/Form](https://docs.google.com/forms/d/1kk6vuus8TbtZTjD9zP5KHrH1_VITnVDJwH3OZrut0xw/edit)
+- [Interview Instructions Google Doc] (https://docs.google.com/document/d/1gKklWCPKtVQBbsYoLi59t7tgVKu0gb1MMyyh9qk0qIs/edit)
 
 ### Interview recordings & Transcripts
 
