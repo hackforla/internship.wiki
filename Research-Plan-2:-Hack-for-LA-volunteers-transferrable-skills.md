@@ -56,10 +56,13 @@ Data Collection & Analysis
 - [Interview Instructions Google Doc](https://docs.google.com/document/d/1gKklWCPKtVQBbsYoLi59t7tgVKu0gb1MMyyh9qk0qIs/edit)
 
 ### Interview recordings & Transcripts
+n/a - Interviews have not yet taken place. Transcripts have not yet been finalized.
 
 ### Synthesis (Miro or Figjam)
+n/a
 
 ### Presentation of Findings	
+n/a
 
 ### Action Items Spreadsheet
 
