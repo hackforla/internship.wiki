@@ -53,7 +53,7 @@ Data Collection & Analysis
 ### Scripts
 - [TWI: RP2: IS: Audit of transferable skills interview questions](https://docs.google.com/spreadsheets/d/1eKwWw71aXEZDpyjB3qK8p1faZL_Ofak9wbx6fH1VZe0/edit#gid=21831943)
 - [IP HfLA Interview Script/Form](https://docs.google.com/forms/d/1kk6vuus8TbtZTjD9zP5KHrH1_VITnVDJwH3OZrut0xw/edit)
-- [Interview Instructions Google Doc] (https://docs.google.com/document/d/1gKklWCPKtVQBbsYoLi59t7tgVKu0gb1MMyyh9qk0qIs/edit)
+- [Interview Instructions Google Doc](https://docs.google.com/document/d/1gKklWCPKtVQBbsYoLi59t7tgVKu0gb1MMyyh9qk0qIs/edit)
 
 ### Interview recordings & Transcripts
 
