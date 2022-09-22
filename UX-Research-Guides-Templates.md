@@ -19,7 +19,8 @@
 * Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
 
 #### External Resources
-[Exit Interview Questions](https://docs.google.com/spreadsheets/d/149U3-xy1I4F8rbRJwsbkJKkZv9biKYP0SbC48tkc704/edit#gid=0) from [Team-Science.com](https://team-science.com/exit-interview-questions/)
+* [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
+* [Exit Interview Questions](https://docs.google.com/spreadsheets/d/149U3-xy1I4F8rbRJwsbkJKkZv9biKYP0SbC48tkc704/edit#gid=0) from [Team-Science.com](https://team-science.com/exit-interview-questions/)
 
 
 
