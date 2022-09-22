@@ -12,13 +12,13 @@
 - [Research: Setup Structure](https://github.com/hackforla/internship/issues/new?assignees=&labels=epic%2C+feature%3A+research%2C+milestone%3A+missing%2C+p-feature%3A+wiki%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--setup-structure.md&title=TWE%3A+Research+Structure+for+%5Bname+of+research%5D) The prework before a new research plan
 - [Research: Update](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research+audits%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info
 
-#### Hack for LA Guides (all wip)
+### Hack for LA Guides (all wip)
 * [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
 * [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
 * [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
 * Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
 
-#### External Resources
+### External Resources
 * [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
 * [Exit Interview Questions](https://docs.google.com/spreadsheets/d/149U3-xy1I4F8rbRJwsbkJKkZv9biKYP0SbC48tkc704/edit#gid=0) from [Team-Science.com](https://team-science.com/exit-interview-questions/)
 
