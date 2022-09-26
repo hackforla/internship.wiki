@@ -49,7 +49,6 @@ The purpose of this research is to explore the experiences that HfLA teams had i
 - Label: [Feature: RP020](https://github.com/hackforla/internship/labels/Research%3A%20RP020)
 
 ## Outstanding task items
-* Quantitative data collection
 * Writing research plan document
 * Writing interview script
 * Scheduling interviews
