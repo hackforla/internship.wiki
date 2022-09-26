@@ -10,6 +10,7 @@
 - [Figma](https://www.figma.com/files/team/1022346700206546118/Internship?fuid=775836858007206739)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/1z3I2SLQzYWBHIypNZO-sTdSO0A8c5pvt)
 - [Agenda Issues](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature%3A+agenda%22)
+- [Team Roster](https://docs.google.com/spreadsheets/d/1G6IgfvTdfnJRPbqxPkqfQ3dOSf8nvYqy0JVifhY6QdU/)
 
 ### Research
 - [Research Output Overview](Research-Output-Overview)
