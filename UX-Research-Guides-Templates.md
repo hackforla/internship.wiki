@@ -25,6 +25,7 @@
 ### External Resources
 * [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
 * [Exit Interview Questions](https://docs.google.com/spreadsheets/d/149U3-xy1I4F8rbRJwsbkJKkZv9biKYP0SbC48tkc704/edit#gid=0) from [Team-Science.com](https://team-science.com/exit-interview-questions/)
+* [Code for America Brigade Organizer's Playbook](https://docs.google.com/document/d/18piMcr9mSBXauTyhSeuFnE_UKrZLhMv1C8byLJRkJ64/edit#heading=h.mmuzn9vvc61o)
 
 
 
