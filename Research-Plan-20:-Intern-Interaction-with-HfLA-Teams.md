@@ -43,7 +43,7 @@ The purpose of this research is to explore the experiences that HfLA teams had i
    * Semi-structured interviews with the HfLA team members who interacted with the interns (based upon the quantitative data collected).
 
 ## Current Status
-* We are currently gathering quantitative data.
+* We are currently writing the research plan.
 
 ## All Issues
 - Label: [Feature: RP020](https://github.com/hackforla/internship/labels/Research%3A%20RP020)
