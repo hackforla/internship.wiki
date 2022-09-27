@@ -25,6 +25,7 @@
 - Research plan needs to be created.
 
 ## Assets
+- Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
 
 ### Research Plan (including Audience Identification documentation)
 
