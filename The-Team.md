@@ -15,6 +15,7 @@
 | Natalia Vechkutova  | UX Researcher | 
 | Shima Houshyar | UX Researcher |
 | Alaisha Sayed | UX Researcher |
+| Yingjie Ou | UX Researcher |
 
 
 
