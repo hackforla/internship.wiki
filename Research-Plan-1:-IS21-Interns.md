@@ -25,6 +25,8 @@ The purpose of this research is to understand:
 * Card sorting
 
 ## Current Status
+* The research analysis was completed, but the action steps needs to be completed.
+
 ## All Issues
 - Label: [Research: RP001](https://github.com/hackforla/internship/labels/Research%3A%20RP001)
 
