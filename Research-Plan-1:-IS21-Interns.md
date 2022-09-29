@@ -29,7 +29,7 @@ The purpose of this research is to understand:
 - Label: [Research: RP001](https://github.com/hackforla/internship/labels/Research%3A%20RP001)
 
 ## Outstanding task items
-* No outstanding task items
+* An action item spreadsheet needs to be created.
 
 ## Assets
 
