@@ -1,4 +1,4 @@
-# [Weekly Intern Survey Assessing Mentoringship]
+# Weekly Intern Survey Assessing Mentorship
 
 ## Research Date: 
 
