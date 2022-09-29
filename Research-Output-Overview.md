@@ -13,10 +13,10 @@ This page will house all the research done by the Internship team.  It's current
 ## Research Documents by each plan
 
 #### Completed Research
-- [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
+
 
 #### In Progress Research
-
+- [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 - [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 - [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
 - [Research Plan 9: Weekly Standup Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-9:--Weekly-Standup-Surveys)
