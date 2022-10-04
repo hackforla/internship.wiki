@@ -56,7 +56,7 @@ The purpose of this research is to understand:
 
 
 ### Action Items Spreadsheet
-- [Action Items Spreadhseet]
+- [Action Items Spreadsheet]
 ---
 ### Related Wiki Pages
 - [Research Home page](Research)
