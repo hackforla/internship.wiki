@@ -25,7 +25,7 @@ The purpose of this research is to understand:
 * Card sorting
 
 ## Current Status
-* The research analysis was completed, but the action steps needs to be completed.
+* The research analysis was completed, and the presentation of findings was delivered.
 
 ## All Issues
 - Label: [Research: RP001](https://github.com/hackforla/internship/labels/Research%3A%20RP001)
@@ -56,6 +56,7 @@ The purpose of this research is to understand:
 
 
 ### Action Items Spreadsheet
+- [Action Items Spreadhseet]
 ---
 ### Related Wiki Pages
 - [Research Home page](Research)
