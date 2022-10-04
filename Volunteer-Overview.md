@@ -22,6 +22,7 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
 
 ### Current Volunteer Opportunities
 
+#### UX Researcher
 **About the Project**: The goal of this team is to design and execute an internship project geared toward high school and college students to help them develop the hard (technical) and soft skills (workplace collaboration) required to successfully land STEM careers.
 
 **Volunteer Opportunity**: Currently seeking UX researchers interested in growing the TWE ResearchOps (research operations) at enterprise scale. Within our research repository, we need help planning and tracking our current list of 20+ research plans that are in varying levels of documentation. In building this research infrastructure, we are documenting research roadmaps, plans, assets, templates, and protocols. This will reduce loss of team knowledge due to the natural attrition of HfLA volunteers, and situate future volunteers to quickly complete data collection, analysis, or insights with all available information. 
