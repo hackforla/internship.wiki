@@ -21,6 +21,7 @@ This issue is a part of the Mentorship Program.  The Mentorship Program is desig
 - Label: [Research: RP010 ](https://github.com/hackforla/internship/labels/Research%3A%20RP010)
 
 ## Outstanding task items
+The roadmap document needs to be updated.  A full internship research plan needs to updated including goals, requirements, timelines.
 
 ## Assets
 
