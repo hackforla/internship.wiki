@@ -1,6 +1,7 @@
 # Weekly Intern Survey Assessing Mentorship
 
 ## Research Date: 
+- Research was not conducted in 2022
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
