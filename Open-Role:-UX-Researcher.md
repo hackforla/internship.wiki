@@ -11,7 +11,7 @@
 
 Read more about the [TWE project](https://github.com/hackforla/internship/wiki/Volunteer-Overview) and our current [prioritized backlog of issues for research](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+ui%2Fux+research%22#column-14736603).
 
-Learn more about the importance of research repositories, tracking UX research, and growing ResearchOps at enterprise in [NN/g Nielsen Norman Group's (2020) article](https://www.nngroup.com/articles/research-repositories/)
+Learn more about the importance of research repositories, tracking UX research, and growing ResearchOps at enterprise in [NN/g Nielsen Norman Group's (2020) article](https://www.nngroup.com/articles/research-repositories/).
 
 ---
 - [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
