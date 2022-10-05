@@ -16,6 +16,7 @@
 | Shima Houshyar | UX Researcher |
 | Alaisha Sayed | UX Researcher |
 | Yingjie Ou | UX Researcher |
+| Sophie Delsaux | UX Research |
 
 
 
