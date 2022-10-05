@@ -1,20 +1,23 @@
 # Productivity Dashboard Interviews
 
-## Research Date: 
+## Research Date: July 13, 2022 
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
 - Roadmap document: [TWE: Research Roadmap: Interns](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit?usp=sharing) 
 
 ## Summary of Research 
+We had intended to carry out a series of interviews with the interns to understand their experience with the productivity tracker, but did not have time to complete this research.  Bonnie recorded a conversation with one intern on July 13, 2022 about their experience with the productivity tracker, but it was not part of a formalized research project.  Some of the interns did speak about the productivity tracker in their exit interviews.  No research plan was created for this project.
 
 ### Question
 
 ### Purpose
+The purpose would have been to understand interns' experiences with the productivity tracker, had this research been carried out.
 
 ### Methods
 
 ## Current Status
+Never started.
 
 ## All Issues
 - Label: [Research: RP017](https://github.com/hackforla/internship/labels/Research%3A%20RP017)
@@ -24,10 +27,12 @@
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
+Never completed as we did not have a chance to do this research.
 
 ### Scripts
 
 ### Interview recordings & Transcripts
+The interview with Bonnie could go here or it could possibly be analyzed with the other exit interviews.
 
 ### Synthesis (Miro or Figjam)
 
