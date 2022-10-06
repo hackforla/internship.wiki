@@ -41,7 +41,7 @@ Interview instructions were to be reviewed, however, that task has been placed i
 
 ## Outstanding task items
 * Create a new version of the research plan on our template, and verify all items
-* Revise Interview Instructions #50
+* Revise Interview Instructions [#50](https://github.com/hackforla/internship/issues/50)
 * Interview Instructions Finalization
 * Participant Recruitment
 * Interview Administration
