@@ -25,6 +25,8 @@ Interviews
 - Label: [Research: RP017](https://github.com/hackforla/internship/labels/Research%3A%20RP017)
 
 ## Outstanding task items
+* Write a research plan
+* Review research plan alignment with intern research roadmap
 
 ## Assets
 
