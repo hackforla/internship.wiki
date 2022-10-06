@@ -28,15 +28,19 @@
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
 
 ### Research Plan (including Audience Identification documentation)
-
+- The research plan has not been created yet.
 
 ### Scripts
+- The scripts are not available. Dependent on the research plan.
 
 ### Interview recordings & Transcripts
+- No data has been collected.
 
 ### Synthesis (Miro or Figjam)
+- No research synthesis has been done.
 
-### Presentation of Findings	
+### Presentation of Findings
+- No research has been done.	
 
 ### Action Items Spreadsheet
 
