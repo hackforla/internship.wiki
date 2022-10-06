@@ -27,7 +27,8 @@ Never started.
 ## Assets
 
 ### Research Plan (including Audience Identification documentation)
-Never completed as we did not have a chance to do this research.
+* [TWE: RP017: Productivity Dashboard Interview Research Plan](https://docs.google.com/document/d/1jaLDD15LsRl2cBI-_ysJvzzJeS1g0mZUp0-lXyHfOr8/edit?usp=sharing) - _work in progress_
+* Never completed as we did not have a chance to do this research.
 
 ### Scripts
 
