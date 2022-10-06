@@ -10,7 +10,7 @@
 ### Question
 
 ### Purpose
-The purpose would have been to understand interns' experiences with the productivity tracker, had this research been carried out.
+To understand interns' experiences with the productivity tracker
 
 ### Methods
 
