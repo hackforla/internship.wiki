@@ -25,6 +25,7 @@ Interviews
 - Label: [Research: RP017](https://github.com/hackforla/internship/labels/Research%3A%20RP017)
 
 ## Outstanding task items
+* Upload one intern interview to shared internship Google Drive
 * Write a research plan
 * Review research plan alignment with intern research roadmap
 
