@@ -31,7 +31,7 @@
 - The research plan has not been created yet.
 
 ### Scripts
-- The scripts are not available. Dependent on the research plan.
+- The scripts are not available. This item is dependent on the research plan.
 
 ### Interview recordings & Transcripts
 - No data has been collected.
