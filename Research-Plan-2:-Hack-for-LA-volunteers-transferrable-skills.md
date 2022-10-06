@@ -40,6 +40,8 @@ Interview instructions were to be reviewed, however, that task has been placed i
 - Label: [Research: RP002](https://github.com/hackforla/internship/labels/Research%3A%20RP002)
 
 ## Outstanding task items
+* Create a new version of the research plan on our template, and verify all items
+* Revise Interview Instructions #50
 * Interview Instructions Finalization
 * Participant Recruitment
 * Interview Administration
