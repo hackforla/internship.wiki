@@ -8,6 +8,7 @@
 
 ## Summary of Research 
 ### Question
+What are the interns' perceptions, thoughts, and feelings about the productivity tracker?
 
 ### Purpose
 To understand interns' experiences with the productivity tracker
