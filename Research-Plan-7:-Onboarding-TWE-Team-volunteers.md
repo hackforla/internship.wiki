@@ -26,6 +26,9 @@
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
+- [HFLA Remote Onboarding Survey] (https://docs.google.com/forms/d/e/1FAIpQLScXnJSyCXgO_RCAuCyOkG4sqGILpAepTlJ0HOaK4H_ccEVmNw/viewform)
+- [Old HFLA Onboarding Survey] (https://docs.google.com/forms/d/e/1FAIpQLSd3ayiHXV3IZMxu-cqTVvwnozwnwfdbwZjpbqCjom1QbgIImQ/viewform)
+- [Old HFLA New Member Survey] (https://docs.google.com/forms/d/1UB28awbncRSbsk-YjtAt-AYQdYootj_K2bFhaahtTPI/edit#responses)
 
 ### Research Plan (including Audience Identification documentation)
 - The research plan has not been created yet.
