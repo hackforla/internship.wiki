@@ -37,6 +37,8 @@ TBD
 
 ### Scripts
 - The scripts for researching TWE Team volunteers onboarding have not been created yet. They are dependent on the research plan.
+
+#### Sample Onboarding Surveys from HfLA
 - There are surveys distributed to HfLA members' onboarding in the past as references.
   - Surveys distributed to HfLA members, not just TWE Team members:
     - [HfLA Remote Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLScXnJSyCXgO_RCAuCyOkG4sqGILpAepTlJ0HOaK4H_ccEVmNw/viewform);
