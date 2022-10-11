@@ -10,10 +10,14 @@
 ## Summary of Research 
 
 ### Question
+- What are their expectations, current skills, and goals for joining TWE as volunteers? 
+- What are the pain points when TWE team volunteers onboard the project?
 
 ### Purpose
+We need to provide clear and concise documentation to create an effective onboarding experience for new TWE team volunteers so that they can catch up on the project status.
 
 ### Methods
+TBD
 
 ## Current Status
 - This research plan was not completed in time. No data was collected.
@@ -26,16 +30,17 @@
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
-- Surveys distributed to HFLA members, not just TWE Team members:
-  - [HFLA Remote Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLScXnJSyCXgO_RCAuCyOkG4sqGILpAepTlJ0HOaK4H_ccEVmNw/viewform);
-  - [Old HFLA Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLSd3ayiHXV3IZMxu-cqTVvwnozwnwfdbwZjpbqCjom1QbgIImQ/viewform);
-  - [Old HFLA New Member Survey](https://docs.google.com/forms/d/1UB28awbncRSbsk-YjtAt-AYQdYootj_K2bFhaahtTPI/edit#responses)
 
 ### Research Plan (including Audience Identification documentation)
 - The research plan has not been created yet.
 
 ### Scripts
-- The scripts are not available. This item is dependent on the research plan.
+- The scripts for researching TWE Team volunteers onboarding have not been created yet. They are dependent on the research plan.
+- There are surveys distributed to HfLA members' onboarding in the past as references.
+  - Surveys distributed to HfLA members, not just TWE Team members:
+    - [HfLA Remote Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLScXnJSyCXgO_RCAuCyOkG4sqGILpAepTlJ0HOaK4H_ccEVmNw/viewform);
+    - [Old HfLA Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLSd3ayiHXV3IZMxu-cqTVvwnozwnwfdbwZjpbqCjom1QbgIImQ/viewform);
+    - [Old HfLA New Member Survey](https://docs.google.com/forms/d/1UB28awbncRSbsk-YjtAt-AYQdYootj_K2bFhaahtTPI/edit#responses)
 
 ### Interview recordings & Transcripts
 - No data has been collected.
