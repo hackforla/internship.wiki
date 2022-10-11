@@ -26,7 +26,7 @@ TBD
 - Label: [Research: RP007](https://github.com/hackforla/internship/labels/Research%3A%20RP007)
 
 ## Outstanding task items
-- Research plan needs to be created.
+- Research roadmap needs to be finished, then research plan needs to be created.
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
