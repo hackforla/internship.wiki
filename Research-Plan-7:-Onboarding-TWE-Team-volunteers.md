@@ -24,6 +24,7 @@ TBD
 
 ## All Issues
 - Label: [Research: RP007](https://github.com/hackforla/internship/labels/Research%3A%20RP007)
+- Label: [Feature: Volunteer Onboarding](https://github.com/hackforla/internship/labels/feature%3A%20volunteer%20onboarding)
 
 ## Outstanding task items
 - Research roadmap needs to be finished, then research plan needs to be created.
