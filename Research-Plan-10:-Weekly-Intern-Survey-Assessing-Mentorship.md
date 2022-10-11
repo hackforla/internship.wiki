@@ -23,7 +23,7 @@ This issue is a part of the Mentorship Program.  The Mentorship Program is desig
 
 ## Outstanding task items
 * The roadmap document needs to be [updated](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit#heading=h.9ijga4egfbne). 
-* A full internship research plan needs to created to include: goals, requirements, timelines.
+* A full research plan document needs to created from the roadmap.
 
 ## Assets
 
