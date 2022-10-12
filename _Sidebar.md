@@ -3,8 +3,8 @@
 ### ![Interns](https://user-images.githubusercontent.com/37763229/173146721-f315201a-eb8b-427b-8a96-9bd4bcb07ced.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns)
 - [Resources for Interns](Resources-for-Interns)
-- [Previous cohort - 2021](Interns-summer-2021)
-- [Current cohort - 2022](Interns-summer-2022)
+- [cohort - 2021](Interns-summer-2021)
+- [cohort - 2022](Interns-summer-2022)
 
 ### ![Parents/Guardian](https://user-images.githubusercontent.com/44823677/175355544-2eb98070-2aa0-456d-9261-c110f80e1a3d.png)
 - [Overview](Project-Introduction-for-parents-and-guardians)
