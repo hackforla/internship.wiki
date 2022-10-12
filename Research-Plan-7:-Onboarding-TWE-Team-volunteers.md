@@ -30,7 +30,7 @@ TBD
 - Label: [feature: FAQ for volunteers](https://github.com/hackforla/internship/labels/feature%3A%20FAQ%20for%20Volunteers) **
 - Label: [feature: recruitment](https://github.com/hackforla/internship/labels/feature%3A%20recruitment) **
 
-** Due to the interchangeable use of volunteers across various issues, the features marked with *s are not exclusively referred to only TWE team volunteers. They sometimes refer to interns and mentors who participate in the project. 
+** Due to the interchangeable use of volunteers across various issues, the features marked with **s are not exclusively referred to only TWE team volunteers. They sometimes refer to interns and mentors who participate in the project. 
 
 ## Outstanding task items
 - Research roadmap needs to be finished, then research plan needs to be created.
