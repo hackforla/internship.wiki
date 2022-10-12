@@ -25,8 +25,7 @@ Interviews
 - Label: [Research: RP017](https://github.com/hackforla/internship/labels/Research%3A%20RP017)
 
 ## Outstanding task items
-* Upload one intern interview to shared internship Google Drive
-* Write a research plan
+* Write a research plan based upon single interview conducted in 2022
 * Review research plan alignment with intern research roadmap
 
 ## Assets
@@ -38,7 +37,7 @@ Interviews
 ### Scripts
 
 ### Interview recordings & Transcripts
-The interview with Bonnie could go here or it could possibly be analyzed with the other exit interviews.
+[Interview Recording on 2022-07-13](https://drive.google.com/drive/folders/1QqvHWGfyxrf-8hUBdhv5Vf1l18iaYvS2?usp=sharing)
 
 ### Synthesis (Miro or Figjam)
 
