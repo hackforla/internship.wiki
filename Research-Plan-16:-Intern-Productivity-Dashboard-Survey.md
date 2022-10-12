@@ -2,7 +2,6 @@
 
 ## Research Date: 
 * This research plan was not completed in time. No data was collected during IS22.
-* Research date for next year's internship would be after Week 4 of the internship.
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
@@ -31,6 +30,7 @@ We will create a survey and send the survey to the interns to complete.
 
 ## Outstanding task items
 * Next steps include the following:
+     - Rethink the date of collection for next year to better plan out the timing of each interview/survey (intake, after first issue, and exit).
      - Email to guardians document needs to be updated (see UXR Recruitment assets)
      - Finalize the internal and external research plans
      - Update the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
