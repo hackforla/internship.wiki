@@ -15,9 +15,6 @@
 [Onboarding Slides from IS22] coming soon
 
 ## Ask me anything Zoom sessions
-### Upcoming
--  none currently scheduled
-### Past
 - 2022-02-16 11:30am PST
 - 2022-02-21 6:00pm PST
 
