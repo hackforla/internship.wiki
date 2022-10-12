@@ -38,6 +38,7 @@ TBD
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
+- [RP7 Google Drive folder](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
 
 ### Research Plan (including Audience Identification documentation)
 - The research plan has not been created yet.
@@ -45,12 +46,11 @@ TBD
 ### Scripts
 - The scripts for researching TWE Team volunteers onboarding have not been created yet.
 
-#### Other Relevant Resources
+#### Other Relevant Wiki Pages
 - [TWE Internship Brand Book](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
 - [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
 - [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
   - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
-- [RP7 Google Drive folder](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
 
 #### Sample Onboarding Surveys from HfLA
 - There are surveys distributed to HfLA members' onboarding in the past as references.
