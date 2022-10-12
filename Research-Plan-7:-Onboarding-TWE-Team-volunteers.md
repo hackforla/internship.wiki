@@ -34,6 +34,7 @@ TBD
 ## Outstanding task items
 - Research roadmap needs to be completed.
 - Research plan needs to be created.
+- Existing documentation in Google Drive needs to reviewed, depreciated, or updated with current branding.
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
@@ -49,7 +50,6 @@ TBD
 - [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
 - [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
   - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
-- [New team member FAQ](https://docs.google.com/document/d/1SP9gu86aXQUldd_SiyIBJ5sGRHS7CzWElZ_kfjTn9hQ/edit?usp=sharing)
 - [RP7 Google Drive folder](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
 
 #### Sample Onboarding Surveys from HfLA
