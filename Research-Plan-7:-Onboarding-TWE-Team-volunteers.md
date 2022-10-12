@@ -42,7 +42,7 @@ TBD
 - The research plan has not been created yet.
 
 ### Scripts
-- The scripts for researching TWE Team volunteers onboarding have not been created yet. They are dependent on the research plan.
+- The scripts for researching TWE Team volunteers onboarding have not been created yet.
 
 #### Sample Onboarding Surveys from HfLA
 - There are surveys distributed to HfLA members' onboarding in the past as references.
