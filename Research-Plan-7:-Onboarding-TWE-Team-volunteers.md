@@ -68,6 +68,7 @@ TBD
 - [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
   - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
 - [New team member FAQ](https://docs.google.com/document/d/1SP9gu86aXQUldd_SiyIBJ5sGRHS7CzWElZ_kfjTn9hQ/edit?usp=sharing)
+- [RP7 - Onboarding Team Members research folder on G drive](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
 - [UX Research Guides Templates](https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates)
 
 ### Related Wiki Pages
