@@ -16,7 +16,7 @@
 ### Purpose (Proposed)
 We need to consolidate documentation to create an effective onboarding experience for new TWE team volunteers so that they can quickly catch up on the project status and next steps.
 
-Volunteers in this research plan are specifically referred to as the volunteers on the TWE team who contribute to the planning, organization, and implementation of the project, not the interns or the mentors.
+*Volunteers in this research plan specifically refer to the volunteers on the TWE team who contribute to the planning, organization, and implementation of the project, not the interns or the mentors.
 
 ### Methods
 TBD
@@ -26,11 +26,11 @@ TBD
 
 ## All Issues
 - Label: [Research: RP007](https://github.com/hackforla/internship/labels/Research%3A%20RP007)
-- Label: [feature: Volunteer Onboarding](https://github.com/hackforla/internship/labels/feature%3A%20volunteer%20onboarding) *
-- Label: [feature: FAQ for volunteers](https://github.com/hackforla/internship/labels/feature%3A%20FAQ%20for%20Volunteers) *
-- Label: [feature: recruitment](https://github.com/hackforla/internship/labels/feature%3A%20recruitment) *
+- Label: [feature: Volunteer Onboarding](https://github.com/hackforla/internship/labels/feature%3A%20volunteer%20onboarding) **
+- Label: [feature: FAQ for volunteers](https://github.com/hackforla/internship/labels/feature%3A%20FAQ%20for%20Volunteers) **
+- Label: [feature: recruitment](https://github.com/hackforla/internship/labels/feature%3A%20recruitment) **
 
-* Due to the interchangeable use of volunteers across various issues, the features marked with *s are not exclusively referred to only TWE team volunteers. They sometimes refer to interns and mentors who participate in the project. 
+** Due to the interchangeable use of volunteers across various issues, the features marked with *s are not exclusively referred to only TWE team volunteers. They sometimes refer to interns and mentors who participate in the project. 
 
 ## Outstanding task items
 - Research roadmap needs to be finished, then research plan needs to be created.
