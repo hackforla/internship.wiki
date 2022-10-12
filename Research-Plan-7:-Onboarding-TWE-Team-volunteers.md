@@ -45,6 +45,7 @@ TBD
 - [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
 - [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
   - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
+- [Resources for TWE Volunteers](https://github.com/hackforla/internship/wiki/Resources-for-Volunteers)
 
 ### Research Plan (including Audience Identification documentation)
 - The research plan has not been created yet.
@@ -71,8 +72,7 @@ TBD
 ### Action Items Spreadsheet
 - Not yet created.
 
-### Related Wiki Pages
+### Related Research Wiki Pages
 - [Research Home page](Research)
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
 - [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
-- [Resources for TWE Volunteers](https://github.com/hackforla/internship/wiki/Resources-for-Volunteers)
