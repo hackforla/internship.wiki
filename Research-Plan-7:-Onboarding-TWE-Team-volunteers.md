@@ -14,7 +14,8 @@
 - What are the pain points when TWE team volunteers onboard the project?
 
 ### Purpose
-We need to provide clear and concise documentation to create an effective onboarding experience for new TWE team volunteers so that they can catch up on the project status.
+We need to consolidate clear and concise documentation to create an effective onboarding experience for new TWE team volunteers so that they can quickly catch up on the project status and next steps.
+
 
 ### Methods
 TBD
@@ -58,11 +59,15 @@ TBD
 
 ### Other assets
 - [TWE Internship Brand Book](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
+- [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
+- [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
+  - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
+
+- [UX Research Guides Templates](https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates)
 
 
 ### Related Wiki Pages
 - [Research Home page](Research)
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
 - [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
-- [Research Overview/Research Roadmap Wiki Template] (https://github.com/hackforla/internship/wiki/research-roadmap-wiki-template)
 - [Resources for TWE Volunteers](https://github.com/hackforla/internship/wiki/Resources-for-Volunteers)
