@@ -12,7 +12,7 @@
 
 ## Onboarding
 
-[Onboarding Slides from IS22] coming soon
+[Onboarding Slides from IS22](https://docs.google.com/presentation/d/13tSA70FfojhQgiFoeKM5po29hOdH31wTROs1Ec2M4b8)
 
 ## Ask me anything Zoom sessions
 - 2022-02-16 11:30am PST
