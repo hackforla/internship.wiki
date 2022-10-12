@@ -13,10 +13,9 @@
 - What are the expectations, current skills, and goals for TWE team volunteers to join this project? 
 - What are the pain points when TWE team volunteers onboard the project?
 
-### Purpose (Proposed)
-We need to consolidate documentation to create an effective onboarding experience for new TWE team volunteers* so that they can quickly catch up on the project status and next steps.
-
-*Volunteers in this research plan specifically refer to the volunteers on the TWE team who contribute to the planning, organization, and implementation of the project, not the interns or the mentors.
+### Purpose
+* We need to consolidate documentation to create an effective onboarding experience for new TWE team volunteers so that they can quickly catch up on the project status and next steps.
+* Volunteers in this research plan specifically refer to the volunteers on the TWE team who contribute to the planning, organization, and implementation of the project, not the interns or the mentors.
 
 ### Methods
 TBD
