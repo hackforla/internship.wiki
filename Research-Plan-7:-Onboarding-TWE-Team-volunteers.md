@@ -62,7 +62,7 @@ TBD
 
 ### Action Items Spreadsheet
 
-### Other assets
+### Other Assets
 - [TWE Internship Brand Book](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
 - [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
 - [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
