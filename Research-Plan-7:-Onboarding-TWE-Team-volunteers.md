@@ -9,13 +9,14 @@
 
 ## Summary of Research 
 
-### Question
-- What are their expectations, current skills, and goals for joining TWE as volunteers? 
+### Question (Proposed)
+- What are the expectations, current skills, and goals for TWE team volunteers to join this project? 
 - What are the pain points when TWE team volunteers onboard the project?
 
-### Purpose
+### Purpose (Proposed)
 We need to consolidate clear and concise documentation to create an effective onboarding experience for new TWE team volunteers so that they can quickly catch up on the project status and next steps.
 
+Volunteers in this research plan are specifically referred to as the volunteers on the TWE team who contribute to the planning, organization, and implementation of the project, not the interns or the mentors.
 
 ### Methods
 TBD
@@ -25,7 +26,11 @@ TBD
 
 ## All Issues
 - Label: [Research: RP007](https://github.com/hackforla/internship/labels/Research%3A%20RP007)
-- Label: [Feature: Volunteer Onboarding](https://github.com/hackforla/internship/labels/feature%3A%20volunteer%20onboarding)
+- Label: [feature: Volunteer Onboarding](https://github.com/hackforla/internship/labels/feature%3A%20volunteer%20onboarding) *
+- Label: [feature: FAQ for volunteers](https://github.com/hackforla/internship/labels/feature%3A%20FAQ%20for%20Volunteers) *
+- Label: [feature: recruitment](https://github.com/hackforla/internship/labels/feature%3A%20recruitment) *
+
+* Due to the interchangeable use of volunteers across various issues, the features marked with *s are not exclusively referred to only TWE team volunteers. They sometimes refer to interns and mentors who participate in the project. 
 
 ## Outstanding task items
 - Research roadmap needs to be finished, then research plan needs to be created.
@@ -62,9 +67,8 @@ TBD
 - [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
 - [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
   - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
-
+- [New team member FAQ](https://docs.google.com/document/d/1SP9gu86aXQUldd_SiyIBJ5sGRHS7CzWElZ_kfjTn9hQ/edit?usp=sharing)
 - [UX Research Guides Templates](https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates)
-
 
 ### Related Wiki Pages
 - [Research Home page](Research)
