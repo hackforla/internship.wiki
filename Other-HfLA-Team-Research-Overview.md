@@ -6,6 +6,7 @@
 #### Individual research plans
 * [Research Plan 2: Hack for LA Volunteers - Transferrable Skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
 * [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
+* [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
 
 ### Related but under a different overview
 - Research Plan Wiki Page (placeholder)
