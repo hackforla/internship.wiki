@@ -32,7 +32,8 @@ TBD
 ** Due to the interchangeable use of volunteers across various issues, the features marked with **s are not exclusively referred to only TWE team volunteers. They sometimes refer to interns and mentors who participate in the project. 
 
 ## Outstanding task items
-- Research roadmap needs to be finished, then research plan needs to be created.
+- Research roadmap needs to be completed.
+- Research plan needs to be created.
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
