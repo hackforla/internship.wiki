@@ -44,6 +44,14 @@ TBD
 ### Scripts
 - The scripts for researching TWE Team volunteers onboarding have not been created yet.
 
+#### Other Relevant Resources
+- [TWE Internship Brand Book](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
+- [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
+- [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
+  - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
+- [New team member FAQ](https://docs.google.com/document/d/1SP9gu86aXQUldd_SiyIBJ5sGRHS7CzWElZ_kfjTn9hQ/edit?usp=sharing)
+- [RP7 Google Drive folder](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
+
 #### Sample Onboarding Surveys from HfLA
 - There are surveys distributed to HfLA members' onboarding in the past as references.
   - Surveys distributed to HfLA members, not just TWE Team members:
@@ -61,15 +69,7 @@ TBD
 - No research has been done.	
 
 ### Action Items Spreadsheet
-
-### Other Assets
-- [TWE Internship Brand Book](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
-- [Volunteer Overview](https://github.com/hackforla/internship/wiki/Volunteer-Overview)
-- [Current onboarding process](https://github.com/hackforla/internship/wiki/Joining-the-Team)
-  - [Current onboarding process for project leads](https://github.com/hackforla/internship/wiki/Onboarding-Process-for-Project-Team-Leads)
-- [New team member FAQ](https://docs.google.com/document/d/1SP9gu86aXQUldd_SiyIBJ5sGRHS7CzWElZ_kfjTn9hQ/edit?usp=sharing)
-- [RP7 - Onboarding Team Members research folder on G drive](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
-- [UX Research Guides Templates](https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates)
+- Not yet created.
 
 ### Related Wiki Pages
 - [Research Home page](Research)
