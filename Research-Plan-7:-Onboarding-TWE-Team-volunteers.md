@@ -34,7 +34,7 @@ TBD
 ## Outstanding task items
 - Research roadmap needs to be completed.
 - Research plan needs to be created.
-- Existing documentation in Google Drive needs to reviewed, depreciated, or updated with current branding.
+- Existing documentation in RP007 Google Drive folder needs to reviewed, depreciated, or updated with current branding.
 
 ## Assets
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
