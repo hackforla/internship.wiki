@@ -56,8 +56,13 @@ TBD
 
 ### Action Items Spreadsheet
 
----
+### Other assets
+- [TWE Internship Brand Book](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
+
+
 ### Related Wiki Pages
 - [Research Home page](Research)
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
 - [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
+- [Research Overview/Research Roadmap Wiki Template] (https://github.com/hackforla/internship/wiki/research-roadmap-wiki-template)
+- [Resources for TWE Volunteers](https://github.com/hackforla/internship/wiki/Resources-for-Volunteers)
