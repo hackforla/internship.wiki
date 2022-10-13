@@ -40,6 +40,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Annie Truong | Product Manager |
 | Rabia Shaikh  | Product Manager |
 | Shima Houshyar | UX Researcher |
+| Cristina Martinez | UX Researcher |
 
  
 ## 2021 Summer Internship (inaugural class)
