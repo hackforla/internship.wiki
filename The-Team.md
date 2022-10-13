@@ -13,7 +13,6 @@
 | Angela Darosh | UX Researcher |
 | Linda Kawentel | UX Researcher |
 | Natalia Vechkutova  | UX Researcher | 
-| Shima Houshyar | UX Researcher |
 | Alaisha Sayed | UX Researcher |
 | Yingjie Ou | UX Researcher |
 | Sophie Delsaux | UX Researcher |
@@ -39,6 +38,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Elizabeth Pierotti | Product Manager | 
 | Annie Truong | Product Manager |
 | Rabia Shaikh  | Product Manager |
+| Shima Houshyar | UX Researcher |
 
  
 ## 2021 Summer Internship (inaugural class)
