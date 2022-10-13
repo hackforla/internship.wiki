@@ -7,7 +7,7 @@
 | Sharon Gupta | Product Manager |
 | Alejandra Arevalo  | UI/UX Designer |
 | Christine El Ouardani  | UX Co-Lead | 
-| Sara Brady  | UX Co-Lead |
+| Sara Brady  | UX Research Lead |
 | Aditi Paul  | UX Researcher | 
 | Tin Do  | Business Analyst | 
 | Angela Darosh | UX Researcher |
