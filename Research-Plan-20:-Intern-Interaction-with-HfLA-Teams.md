@@ -1,7 +1,7 @@
 # Research Plan 20: Intern Interaction with HfLA Teams
 
 ## Research Date: 
-September 2022
+Fall 2022
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Roadmap Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
