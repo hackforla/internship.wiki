@@ -50,7 +50,10 @@ The purpose of this research is to explore the experiences that HfLA teams had i
 
 ## Outstanding task items
 * Writing research plan document
-* Writing interview script
+* Create timeline for research plan
+* Write interview script
+* Write recruitment message for Slack (reaching out to participants individually)
+* Finalize consent plan and external research plan
 * Scheduling interviews
 
 ## Assets
