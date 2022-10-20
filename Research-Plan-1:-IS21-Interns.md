@@ -23,15 +23,19 @@ The purpose of this research is to understand:
 ### Methods
 * User Surveys and Interviews
 * Card sorting
+* Directed content analysis
 
 ## Current Status
 * The research analysis was completed, and the presentation of findings was delivered.
+* A new method of analysis has been proposed before the action item spreadsheet is created.
 
 ## All Issues
 - Label: [Research: RP001](https://github.com/hackforla/internship/labels/Research%3A%20RP001)
 
 ## Outstanding task items
-* Recordings Need to be Transcribed
+* Recordings need to be transcribed.
+* Directed content analysis will be conducted on the data.
+* Insights generated using NN/g method will be compared with insights generated from directed content analysis method.
 * An action item spreadsheet needs to be created.
 
 ## Assets
