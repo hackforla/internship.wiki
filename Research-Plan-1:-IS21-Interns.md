@@ -35,6 +35,9 @@ The purpose of this research is to understand:
 * An action item spreadsheet needs to be created.
 
 ## Assets
+### Google Drive folders
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-?usp=sharing)
+- RP Folder: [RP001](https://drive.google.com/drive/folders/1uKUY_izpds3dHInNkiexZsU32ELF_Hze?usp=sharing)
 
 ### Research Plan (including Audience Identification documentation)
 - [Research Plan](https://docs.google.com/document/d/1t98oH0tAFTsiRm8QI75l93thdwjTxQMvXigmVFs7AbA/edit)
