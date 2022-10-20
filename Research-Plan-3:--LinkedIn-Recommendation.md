@@ -11,9 +11,18 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 
 ### Question
 
+
 ### Purpose
+* Learning different strategies that volunteer took to receive the recommendation letter 
+* Understand how these volunteers were able to strengthen their communication and relationship with recommenders
+* Collect volunteer’s thoughts and feelings about recommendation feature on Linkedin
+* Understand the pain points for those who did and did not receive a recommendation
 
 ### Methods
+* Screener Survey and Criteria 
+* Semi structured interview, remote, via zoom
+* Affinity mapping analysis - Miro or Figma jam
+
 
 ## Current Status
 ## All Issues
