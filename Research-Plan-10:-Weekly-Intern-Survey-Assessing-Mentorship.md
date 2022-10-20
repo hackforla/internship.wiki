@@ -27,6 +27,9 @@ This issue is a part of the Mentorship Program.  The Mentorship Program is desig
 * A full research plan document needs to created from the roadmap.
 
 ## Assets
+### Google Drive folders
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-?usp=sharing)
+- RP Folder: [RP010](https://drive.google.com/drive/folders/1h3H8Yx1frfQHUNaUcZaKnGkIsZmU6Xtk)
 
 ### Research Plan (including Audience Identification documentation)
 
