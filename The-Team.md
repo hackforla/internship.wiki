@@ -16,7 +16,8 @@
 | Alaisha Sayed | UX Researcher |
 | Yingjie Ou | UX Researcher |
 | Sophie Delsaux | UX Researcher |
-| Ayah Abo-Basha | UX Researcher |
+| Jessie Liu | UX Researcher |
+| Anuraj Dhillon | UX Researcher |
 
 
 
