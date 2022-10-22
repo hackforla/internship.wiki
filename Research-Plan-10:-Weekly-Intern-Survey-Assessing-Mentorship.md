@@ -23,7 +23,7 @@ This issue is a part of the Mentorship Program.  The Mentorship Program is desig
 - [Guardian Consent Form Issue](https://github.com/hackforla/internship/issues/242)
 
 ## Outstanding task items
-* The roadmap document needs to be [updated](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit#heading=h.9ijga4egfbne). 
+* The [roadmap document](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit#heading=h.9ijga4egfbne) needs to be updated. 
 * A full research plan document needs to created from the roadmap.
 
 ## Assets
