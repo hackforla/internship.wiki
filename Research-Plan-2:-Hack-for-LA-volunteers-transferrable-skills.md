@@ -68,6 +68,7 @@ n/a
 
 ### Action Items Spreadsheet
 
+---
 ### Related Wiki Pages
 - [Research Home page](Research)
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
