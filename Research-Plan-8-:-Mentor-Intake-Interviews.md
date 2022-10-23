@@ -8,7 +8,7 @@ This research needs to be conducted and completed in the first week of the mento
 
 ## Research Roadmap (this research is a subset of this roadmap)
 
-- Wiki page: [Mentor](https://github.com/hackforla/internship/wiki/Mentor-Research-Overview)
+- Wiki page: [Mentor Research Overview](https://github.com/hackforla/internship/wiki/Mentor-Research-Overview)
 - Roadmap document: [TWE22: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
 
