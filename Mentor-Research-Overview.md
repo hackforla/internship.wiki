@@ -10,6 +10,7 @@
 * [Research Plan 13: Mentor Intake Survey](https://github.com/hackforla/internship/wiki/Research-Plan-13:-Mentor-Intake-Survey)
 * [Research Plan 14: Mentor Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews)
 * [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
+* [Research Plan 18 - Weekly Feedback from Mentors](https://github.com/hackforla/internship/wiki/Research-Plan-18:-Weekly-Feedback-from-Mentors)
 
 **Research Participant (Mentor) Recruitment**
 * [Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/1rs530vY6vVZ3nonHqEbWxpt4rBf0zgBdXiRAlTVkafo/edit)
