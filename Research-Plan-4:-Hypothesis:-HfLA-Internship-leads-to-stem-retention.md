@@ -22,6 +22,7 @@
 
 ## Outstanding task items
 * Research Roadmap
+* Research Plan
 
 ## Assets
 
