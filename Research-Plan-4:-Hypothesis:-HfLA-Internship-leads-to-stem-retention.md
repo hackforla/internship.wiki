@@ -1,4 +1,4 @@
-# [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention]
+# Research Plan 4: Hypothesis: HfLA Internship leads to stem retention
 
 ## Research Date: 
 - Start: Jul 29, 2021
