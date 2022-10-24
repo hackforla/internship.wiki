@@ -1,9 +1,7 @@
 # [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention]
 
 ## Research Date: 
-- Start: Month date, 2022
-- UXR Intern Intake Interview Training: June 15, 2022
-- Data Collected: June 20, 2022
+- Start: Jul 29, 2021
 - End: Continuing
 
 ## Research Roadmap (this research is a subset of this roadmap)
