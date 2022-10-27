@@ -2,7 +2,7 @@
 #### Roadmap
 * [TWE: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
-#### Mentor Research Plans and Goals
+#### Mentor Research Plans and Goals (public page)
 * [Mentor Research Plans and Goals](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
 
 #### Individual research plans
