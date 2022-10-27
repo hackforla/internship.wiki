@@ -18,6 +18,7 @@
 | Sophie Delsaux | UX Researcher |
 | Jessie Liu | UX Researcher |
 | Anuraj Dhillon | UX Researcher |
+| Brian Dick | UX Researcher |
 
 
 
