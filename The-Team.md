@@ -19,6 +19,8 @@
 | Jessie Liu | UX Researcher |
 | Anuraj Dhillon | UX Researcher |
 | Brian Dick | UX Researcher |
+| Kathrin Gibson | UX Researcher |
+
 
 
 
