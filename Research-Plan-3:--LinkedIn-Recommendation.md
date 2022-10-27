@@ -7,9 +7,10 @@
 - Roadmap document: 
 
 ## Summary of Research 
-We need to create a research plan to understand HackforLA volunteer who has either received or did not received recommendation letter on LinkedIn
+We need to create a research plan to understand HackforLA volunteer who has either received or did not received recommendation letter on LinkedIn.  List of prospective participants for interviews has been created, along with an interview question guide.  However, timeline for recruiting participants, administering interviews, and synthesizing data has not yet begun.  A timeline needs to be established and then recruitment of participants should be the next steps.
 
 ### Question
+What are the ways participants (volunteers) were able to receive a recommendation letter?
 
 
 ### Purpose
@@ -29,7 +30,8 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 - Label: [Research: RP003 ](https://github.com/hackforla/internship/labels/Research%3A%20RP003)
 
 ## Outstanding task items
-- See Issue [Research Plan: LinkedIn Recommendation #147](https://github.com/hackforla/internship/issues/147)
+- See Issue [Research Plan: LinkedIn Recommendation #147](https://github.com/hackforla/internship/issues/147).    
+Participant recruitment, interviewing, synthesis of interview data, report 
 
 ## Assets
 - [WIP: List of people who have Hack For LA on their LinkedIn Profile](https://docs.google.com/spreadsheets/d/1LITkDq6XewgI-GoDyCRZaHZf8Jx3O8gnoeFXGDhCAws/edit#gid=0) - Includes: recommendation (y/n), peer/supervisor
