@@ -10,6 +10,9 @@
 * Placeholder for Research Plan Wiki Page
 * Placeholder for Research Plan Wiki Page
 
+### Consent
+* Add links to consent assets
+
 ### Related but under a different overview
 - Research Plan Wiki Page
 
