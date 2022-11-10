@@ -32,7 +32,7 @@ What are the ways participants (volunteers) were able to receive a recommendatio
 ## Outstanding task items
 - See Issue [Research Plan: LinkedIn Recommendation #147](https://github.com/hackforla/internship/issues/147).    
 Participant recruitment, interviewing, synthesis of interview data, report 
-- See Issue [TWE: LinkedIn recommendations: Research Plan: Gather people links from HfLA LinkedIn #130] (https://github.com/hackforla/internship/issues/130)
+- See Issue [TWE: LinkedIn recommendations: Research Plan: Gather people links from HfLA LinkedIn #130(https://github.com/hackforla/internship/issues/130)
 
 ## Assets
 - [WIP: List of people who have Hack For LA on their LinkedIn Profile](https://docs.google.com/spreadsheets/d/1LITkDq6XewgI-GoDyCRZaHZf8Jx3O8gnoeFXGDhCAws/edit#gid=0) - Includes: recommendation (y/n), peer/supervisor
