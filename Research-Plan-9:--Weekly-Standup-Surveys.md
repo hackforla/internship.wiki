@@ -29,6 +29,10 @@ Survey--combination of quantitative and qualitative questions.
 ## Outstanding task items
 
 ## Assets
+### Google Drive folders
+- Type folder: [INTERN](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP9](https://drive.google.com/drive/folders/1uKUY_izpds3dHInNkiexZsU32ELF_Hze)
+
 ### Research Plan (including Audience Identification documentation)
 * [External - Intern Research Plans and Goals](https://docs.google.com/document/d/1q7eCpMnrPwNTq-umR4t1h8rwUcOD1GpC__DPR58LiWM/edit)
 
