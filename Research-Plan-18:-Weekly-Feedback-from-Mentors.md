@@ -22,6 +22,9 @@
 ## Outstanding task items
 
 ## Assets
+### Google Drive folders
+- Type folder: [Mentor](https://drive.google.com/drive/folders/19I3g9sDrITthv0z4xV6ORuH1vhq80RQI)
+- RP Folder: [RP18](https://drive.google.com/drive/folders/155vO6qxhhZHCXY0nOA_LZYM55Sprk_rb)
 
 ### Research Plan (including Audience Identification documentation)
 
