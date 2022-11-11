@@ -30,6 +30,9 @@ Anonymous survey administered after each workshop.
 -Synthesize results and report out findings.
 
 ## Assets
+### Google Drive folders
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP11](https://drive.google.com/drive/folders/19VVUk28lerENkilEFI8uDiOIOLUWofVC)
 
 ### Research Plan (including Audience Identification documentation)
 - [RP 11: TWE: IS22 LinkedIn Workshop Exit Surveys Research Plan](https://docs.google.com/document/d/1EpXZBeASoedRMg39bIGFL-Yxc4uv-J8PbzvPRiHvF8w/edit)
