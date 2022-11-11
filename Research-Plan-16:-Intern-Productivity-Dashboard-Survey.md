@@ -36,6 +36,9 @@ We will create a survey and send the survey to the interns to complete.
      - Update the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
 
 ## Assets
+### Google Drive folders
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP16](https://drive.google.com/drive/folders/19LfcGxmqXaON7Zb7aEZ8fTV8mK4qsW0o)
 
 ### Research Plan (including Audience Identification documentation)
 * [TWE: RP16: Research Plan (Internal)](https://docs.google.com/document/d/1GRj7dwAIdAJKwTDcUtvY54uN_w1LzC0f6rkl21S0Gak/edit?usp=sharing)
