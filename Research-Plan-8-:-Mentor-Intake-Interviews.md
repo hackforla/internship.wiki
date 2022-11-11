@@ -68,7 +68,9 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 
 
 ## Assets
-
+### Google Drive folders
+- Type folder: [Mentor](https://drive.google.com/drive/folders/19I3g9sDrITthv0z4xV6ORuH1vhq80RQI)
+- RP Folder: [RP8](https://drive.google.com/drive/folders/1v1MPBJsWSl_xoHJ2ntCO53AZlNziciNn)
 
 
 ### Research Plan (including Audience Identification documentation)
