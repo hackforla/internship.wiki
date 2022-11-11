@@ -49,6 +49,8 @@ Interview instructions were to be reviewed, however, that task has been placed i
 
 ## Assets
 ### Google Drive Folders
+- Type folder: [HfLA website team member] (https://drive.google.com/drive/folders/10hqcOE54U71UZd_Vtu4WPsXSopXZnDdk)
+- RP folder: [RP2] (https://drive.google.com/drive/folders/1ZYQfSPRKZXZCZR_F4tVm-vMiPtfK2KTf)
 
 ### Research Plan (including Audience Identification documentation)
 - [Research Plan](https://docs.google.com/document/d/15jkt2K0k3amrMMCHopNwurRrZpFyXDFhsjZ1YZ0qP9o/edit)
