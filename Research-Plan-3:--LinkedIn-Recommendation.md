@@ -35,6 +35,10 @@ Participant recruitment, interviewing, synthesis of interview data, report
 - See Issue [TWE: LinkedIn recommendations: Research Plan: Gather people links from HfLA LinkedIn #130](https://github.com/hackforla/internship/issues/130) - Issue is closed, however there is an unchecked item. 
 
 ## Assets
+### Google Drive folders
+- Type folder: [OTHER](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
+- RP Folder: [RP3](https://drive.google.com/drive/folders/10I9YwPozK-84oLPWqj8IUIA3XkpbWtWm)
+
 - [WIP: List of people who have Hack For LA on their LinkedIn Profile](https://docs.google.com/spreadsheets/d/1LITkDq6XewgI-GoDyCRZaHZf8Jx3O8gnoeFXGDhCAws/edit#gid=0) - Includes: recommendation (y/n), peer/supervisor
 - [LinkedIn outreach message template](https://docs.google.com/document/d/17B1lQ64HJRXapq7xdHUYajIwiBkeuLrkzZGyWEdbxvM/edit)
 
