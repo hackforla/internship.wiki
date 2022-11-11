@@ -50,7 +50,7 @@ Interview instructions were to be reviewed, however, that task has been placed i
 ## Assets
 ### Google Drive folders
 - Type folder: [TYPE]()
-- RP Folder: [RP###](https://drive.google.com/drive/folders/0ACgRrPVkhnrvUk9PVA)
+- RP Folder: [RP###](https://drive.google.com/drive/folders/1ZYQfSPRKZXZCZR_F4tVm-vMiPtfK2KTf)
 ### Research Plan (including Audience Identification documentation)
 - [Research Plan](https://docs.google.com/document/d/15jkt2K0k3amrMMCHopNwurRrZpFyXDFhsjZ1YZ0qP9o/edit)
 
