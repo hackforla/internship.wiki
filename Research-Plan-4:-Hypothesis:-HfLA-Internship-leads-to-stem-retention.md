@@ -25,6 +25,9 @@
 * Research Plan
 
 ## Assets
+### Google Drive folders
+- Type folder: [OTHER](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
+- RP Folder: [RP4](https://drive.google.com/drive/folders/15HkeJi7hXClJq_aS_UtCaSjFQ6Ny87Gq)
 
 ### Research Plan (including Audience Identification documentation)
 
