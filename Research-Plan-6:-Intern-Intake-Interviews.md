@@ -44,7 +44,9 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
 - Data Presentation
 
 ## Assets
-
+### Google Drive folders
+- Type folder: [INTERN](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP6](https://drive.google.com/drive/folders/1nNA2Qwg3HQjBYvnL6aFOKDFciEtFvhg1)
 
 ### Research Plan (including Audience Identification documentation)
 - [TWE–Research–IS22 Total Research Plan Overview- WIP](https://docs.google.com/document/d/1IrxRUvIUtR-v6EJLQIczfgs6QA3aAfvUIO-lCZDNmd0/edit)
