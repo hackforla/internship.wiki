@@ -49,6 +49,9 @@ A pre-post survey will encompass the following:
 * None
 
 ## Assets
+### Google Drive folders
+- Type folder: [Mentor](https://drive.google.com/drive/folders/19I3g9sDrITthv0z4xV6ORuH1vhq80RQI)
+- RP Folder: [RP13](https://drive.google.com/drive/folders/1SVEhYqko_VULLvJTahumW2LWlNZkCDKQ)
 
 ### Research Plan (including Audience Identification documentation)
 Internal Research Plan: [TWE: RP13 Mentor Post-Onboarding Survey - Research Plan & Survey Items](https://docs.google.com/document/d/1Y2f6_PQd4Gyo7rOwgFm7OYg7FAUg_1yIrsww2MCrsGE/edit?usp=sharing)
