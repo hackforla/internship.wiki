@@ -29,6 +29,9 @@ Interviews
 * Review research plan alignment with intern research roadmap
 
 ## Assets
+### Google Drive folders
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP17](https://drive.google.com/drive/folders/1QJ-5eqtdYTPJZuoN51IcpG4ORGUeEMgZ)
 
 ### Research Plan (including Audience Identification documentation)
 * [TWE: RP017: Productivity Dashboard Interview Research Plan](https://docs.google.com/document/d/1jaLDD15LsRl2cBI-_ysJvzzJeS1g0mZUp0-lXyHfOr8/edit?usp=sharing) - _work in progress_
