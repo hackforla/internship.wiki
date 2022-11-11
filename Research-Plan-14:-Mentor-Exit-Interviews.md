@@ -39,6 +39,9 @@ The purpose of this study is to gather feedback from Hack for LA mentors about t
 * Write up results and recommendations
 
 ## Assets
+### Google Drive folders
+- Type folder: [Mentor](https://drive.google.com/drive/folders/19I3g9sDrITthv0z4xV6ORuH1vhq80RQI)
+- RP Folder: [RP14](https://drive.google.com/drive/folders/1VRKUJx75IAQMtDdsyZBTz9HtJeTK8bR0)
 
 ### Research Plan (including Audience Identification documentation)
 * [RP14: Mentor Exit Interviews Research Plan Goals & Questions](https://docs.google.com/document/d/14oTKedGpwAHo-UWFiaCkHY1i-BohQsbu1eoKo1qMHMA/edit)
