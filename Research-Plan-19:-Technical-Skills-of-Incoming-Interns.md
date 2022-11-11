@@ -22,6 +22,9 @@
 ## Outstanding task items
 
 ## Assets
+### Google Drive folders
+- Type folder: [TYPE]()
+- RP Folder: [RP###]()
 
 ### Research Plan (including Audience Identification documentation)
 
