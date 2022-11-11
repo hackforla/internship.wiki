@@ -37,6 +37,10 @@ TBD
 - Existing documentation in RP007 Google Drive folder needs to reviewed, depreciated, or updated with current branding.
 
 ## Assets
+### Google Drive folders
+- Type folder: [TWE team member (volunteer)](https://drive.google.com/drive/folders/1JLESNzbWzQeCTMW85TaoNQQ9JJcsTEYI)
+- RP Folder: [RP7](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172)
+
 - Issue for [Onboarding & Offboarding Team Members](https://github.com/hackforla/internship/issues/153)
 - [RP7 Google Drive folder](https://drive.google.com/drive/folders/1TpIviRpKlpLllwz879DGp1MsaT_k0172?usp=sharing)
 
