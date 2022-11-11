@@ -37,6 +37,9 @@ In-Progress
 - Present results (slide deck)
 
 ## Assets
+### Google Drive folders
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP12](https://drive.google.com/drive/folders/1Qw1K3uOa-VS25_HkMx-nIKeIy4wlT-OH)
 
 ### Research Plan (including Audience Identification documentation)
 - [TWE: RP12: Research Plan and Overview](https://docs.google.com/document/d/15VvXXlX9-4JDNCaSpqF76jxojjWrpgGk9JQ6OY9JPNw/edit)
