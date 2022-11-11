@@ -21,6 +21,9 @@
 ## Outstanding task items
 
 ## Assets
+### Google Drive folders
+- Type folder: [OTHER](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
+- RP Folder: [RP5](https://drive.google.com/drive/folders/19ftAoeXNAE6Sc7ymPQ7dMtk9vZIAJL5f)
 
 ### Research Plan (including Audience Identification documentation)
 
