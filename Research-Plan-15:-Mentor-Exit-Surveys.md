@@ -35,6 +35,9 @@ Survey: scaled and open-ended items
 - There was a stripped-down public-facing version of the Research Plan created (see link below). However, there needs to be a more thorough Research Plan created that will be used internally for TWE volunteers.
 
 ## Assets
+### Google Drive folders
+- Type folder: [Mentor](https://drive.google.com/drive/folders/19I3g9sDrITthv0z4xV6ORuH1vhq80RQI)
+- RP Folder: [RP15](https://drive.google.com/drive/folders/1j17obDS6E5OeFrisUJPcFE77pavg1GSP)
 
 ### Research Plan (including Audience Identification documentation)
 [Research Plan Google Doc](https://docs.google.com/document/d/1bHYxFmFTX0px0XkgPCXU_FiOQ34v4WFpECpipYrM3vo/edit?usp=sharing)
