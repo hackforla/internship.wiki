@@ -22,6 +22,7 @@
 - [Research: Update](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research+audits%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info
 
 ### Hack for LA Guides (all wip)
+* [Template: Conducting a Peer Review](https://github.com/hackforla/UI-UX/wiki/How-to-Conduct-a-Peer-Review)
 * [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
 * [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
 * [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
