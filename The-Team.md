@@ -14,7 +14,7 @@
 | Linda Kawentel | UX Researcher |
 | Natalia Vechkutova  | UX Researcher | 
 | Alaisha Sayed | UX Researcher |
-| Yingjie Ou | UX Researcher |
+| Yingjie Ou | UX Research Lead |
 | Sophie Delsaux | UX Researcher |
 | Jessie Liu | UX Researcher |
 | Anuraj Dhillon | UX Researcher |
