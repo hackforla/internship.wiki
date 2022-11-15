@@ -36,6 +36,7 @@ We will create a survey and send the survey to the interns to complete.
      - Update the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
      - Construct a timeline for the research
      - Create a consent plan and a consent form
+     - Administer the survey and analyze the data
 
 ## Assets
 ### Google Drive folders
