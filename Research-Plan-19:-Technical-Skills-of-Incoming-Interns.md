@@ -23,8 +23,8 @@
 
 ## Assets
 ### Google Drive folders
-- Type folder: [TYPE]()
-- RP Folder: [RP###]()
+- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
+- RP Folder: [RP19](https://drive.google.com/drive/folders/1L76hXf2YYcl21N27oL65QRJpp8lCRnGi)
 
 ### Research Plan (including Audience Identification documentation)
 
