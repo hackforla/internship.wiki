@@ -34,6 +34,8 @@ We will create a survey and send the survey to the interns to complete.
      - Email to guardians document needs to be updated (see UXR Recruitment assets)
      - Finalize the internal and external research plans
      - Update the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page (public-facing)
+     - Construct a timeline for the research
+     - Create a consent plan and a consent form
 
 ## Assets
 ### Google Drive folders
