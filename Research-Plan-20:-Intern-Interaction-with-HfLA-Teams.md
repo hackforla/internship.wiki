@@ -61,8 +61,6 @@ The purpose of this research is to explore the experiences that HfLA teams had i
 - Type folder: [HfLA website team member](https://drive.google.com/drive/folders/10hqcOE54U71UZd_Vtu4WPsXSopXZnDdk)
 - RP Folder: [RP20](https://drive.google.com/drive/folders/1Mt099BzsWqhBe-y02ReDIEsRHB7vNdWR)
 
-[Spreadsheet on Intern Pull Requests](https://docs.google.com/spreadsheets/d/1Y15zT64U4fPu1QXSQJWwRg_DZZL29wtJZqkLpcdvdCU/edit?usp=sharing)
-
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
