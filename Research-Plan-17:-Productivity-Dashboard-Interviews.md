@@ -25,8 +25,10 @@ Interviews
 - Label: [Research: RP017](https://github.com/hackforla/internship/labels/Research%3A%20RP017)
 
 ## Outstanding task items
-* Write a research plan based upon single interview conducted in 2022
+* Write a research plan (internal and external) based upon single interview conducted in 2022
 * Review research plan alignment with intern research roadmap
+* Construct timeline for completion
+* Locate consent form for the single interview
 
 ## Assets
 ### Google Drive folders
