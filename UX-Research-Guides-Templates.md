@@ -14,7 +14,7 @@
 #### Google Sheet Templates
 - [TWE: Template: Generic Spreadsheet](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
 - [TWE: Template: Interview Session Roll Call Spreadsheet](https://docs.google.com/spreadsheets/d/1dmJJLaBDBiZWy4-dmdxG3XqP4OemR5aJTOScD_GsoLc/template/preview)
-- [TWE: IS[Replace YY]: RP[Replace 000]: [Replace TYPE OF PARTICIPANT] [Replace TYPE OF INTERVIEW]  Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/edit?usp=sharing)
+- [TWE: Template: Interview Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/edit?usp=sharing)
 #### Issue Templates
 - [Research: Roadmap](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roadmap%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+0.50pt&template=research--roadmap.md&title=TWE%3A+Research+Roadmap+%5Bname+of+type%5D) The start of a new roadmap
 - [Research: Setup Structure](https://github.com/hackforla/internship/issues/new?assignees=&labels=epic%2C+feature%3A+research%2C+milestone%3A+missing%2C+p-feature%3A+wiki%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--setup-structure.md&title=TWE%3A+Research+Structure+for+%5Bname+of+research%5D) The prework before a new research plan
