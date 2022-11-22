@@ -27,6 +27,7 @@ All in [Internship Program Research Presentation](https://drive.google.com/drive
 - RP Folder: [RP19](https://drive.google.com/drive/folders/1L76hXf2YYcl21N27oL65QRJpp8lCRnGi)
 
 ### Research Plan (including Audience Identification documentation)
+[Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
 
 ### Scripts
 
