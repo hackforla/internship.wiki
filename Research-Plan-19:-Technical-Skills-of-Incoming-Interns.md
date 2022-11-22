@@ -34,6 +34,7 @@
 ### Interview recordings & Transcripts
 
 ### Synthesis (Miro or Figjam)
+[Figjam](https://www.figma.com/file/NrFj8MrAgNiU6xUT2qUg4p/Themed-Analysis-%26-Insights?node-id=120%3A579)
 
 ### Presentation of Findings	
 [Key Findings](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gf135b4c7d4_0_214)
