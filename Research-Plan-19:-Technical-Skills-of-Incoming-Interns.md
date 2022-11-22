@@ -8,12 +8,12 @@
 
 ## Summary of Research 
 
-### Question [Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
+### Question 
 
-### Purpose [Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
+### Purpose 
 
-### Methods [Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
-
+### Methods 
+All in [Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
 ## Current Status
 
 ## All Issues
