@@ -10,10 +10,10 @@
 
 ### Question 
 
-### Purpose 
+### Purpose [Research Goals and Metrics](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gea24f90547_0_94)
 
-### Methods 
-All in [Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
+### Methods [Research Methodologies Used](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gea24f90547_0_121)
+
 ## Current Status
 
 ## All Issues
@@ -36,6 +36,7 @@ All in [Internship Program Research Presentation](https://drive.google.com/drive
 ### Synthesis (Miro or Figjam)
 
 ### Presentation of Findings	
+[Key Findings](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gf135b4c7d4_0_214)
 
 ### Action Items Spreadsheet
 
