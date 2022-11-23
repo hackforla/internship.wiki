@@ -20,6 +20,8 @@
 - Label: [Research: RP019](https://github.com/hackforla/internship/labels/Research%3A%20RP019)
 
 ## Outstanding task items
+* Develop the research roadmap details
+* Create a full research plan
 
 ## Assets
 ### Google Drive folders
@@ -27,17 +29,14 @@
 - RP Folder: [RP19](https://drive.google.com/drive/folders/1L76hXf2YYcl21N27oL65QRJpp8lCRnGi)
 
 ### Research Plan (including Audience Identification documentation)
-[Internship Program Research Presentation](https://drive.google.com/drive/folders/1aB8C2iXhFKNsu95BMjW2wYcobHSHqaJA)
 
 ### Scripts
 
 ### Interview recordings & Transcripts
 
 ### Synthesis (Miro or Figjam)
-[Figjam](https://www.figma.com/file/NrFj8MrAgNiU6xUT2qUg4p/Themed-Analysis-%26-Insights?node-id=120%3A579)
 
 ### Presentation of Findings	
-[Key Findings](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gf135b4c7d4_0_214)
 
 ### Action Items Spreadsheet
 
