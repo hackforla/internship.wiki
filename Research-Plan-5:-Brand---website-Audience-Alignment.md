@@ -9,12 +9,19 @@
 ## Summary of Research 
 
 ### Question
+- Do the Tech Work Experience (TWE) value words, taglines words, designs, project name that appear during searches match stated TWE values?
+- Are searches targeting the correct audience?
 
 ### Purpose
+To determine if TWE brands and searches match what we intend and to spread visibility. Proper visibility and online presence allows us to find funders, potential jobs, and future interns.
 
 ### Methods
+- Google search with keywords
+    - “Learning STEM from Doing”
+    - “Internship Program Initiatives”
 
 ## Current Status
+Currently compiling information from issues with “RP005” labels
 ## All Issues
 - Label: [Research: RP005](https://github.com/hackforla/internship/labels/Research%3A%20RP005)
 
