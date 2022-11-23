@@ -10,9 +10,9 @@
 
 ### Question 
 
-### Purpose [Research Goals and Metrics](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gea24f90547_0_94)
+### Purpose
 
-### Methods [Research Methodologies Used](https://docs.google.com/presentation/d/1i83YamHc64eBGIjtkb9PJ-Gnhwkafo-uRFD0qjTZKWo/edit#slide=id.gea24f90547_0_121)
+### Methods
 
 ## Current Status
 
