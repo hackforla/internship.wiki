@@ -13,7 +13,7 @@
 - Are searches targeting the correct audience?
 
 ### Purpose
-To determine if TWE brands and searches match what we intend and to spread visibility. Proper visibility and online presence allows us to find funders, potential jobs, and future interns.
+To determine if TWE searches match the values we intend to. Proper visibility allows us to garner sponsorships and investments while also reaching out to future prospective interns.
 
 ### Methods
 - Google search with keywords
