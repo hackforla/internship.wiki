@@ -19,6 +19,10 @@ To determine if TWE searches match the values we intend to. Proper visibility al
 - Google search with keywords
     - “Learning STEM from Doing”
     - “Internship Program Initiatives”
+    - "We have fun while working on visible projects addressing real world problems"
+    - "Everyone makes mistakes, so why can't you"
+    - "We believe a program should be structured to reach your goals, and adaptive to your learning methodologies and creative thinking"
+    - "Internship curious inclusive friendly welcoming supportive encouraging help on the journey"
 
 ## Current Status
 Currently compiling information from issues with “RP005” labels
