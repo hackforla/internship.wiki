@@ -25,11 +25,15 @@ To determine if TWE searches match the values we intend to. Proper visibility al
     - "Internship curious inclusive friendly welcoming supportive encouraging help on the journey"
 
 ## Current Status
-Currently compiling information from issues with “RP005” labels
+Paused due to methodological issues. See outstanding task items.
+
 ## All Issues
 - Label: [Research: RP005](https://github.com/hackforla/internship/labels/Research%3A%20RP005)
 
 ## Outstanding task items
+- Needs a formal research plan that describes methods used to identify brands in [#96](https://github.com/hackforla/internship/issues/98). 
+- Issue [#96](https://github.com/hackforla/internship/issues/96) requires user testing 
+- Update Roadmap to include RP5.
 
 ## Assets
 ### Google Drive folders
