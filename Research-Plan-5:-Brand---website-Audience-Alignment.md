@@ -31,8 +31,8 @@ Paused due to methodological issues. See outstanding task items.
 - Label: [Research: RP005](https://github.com/hackforla/internship/labels/Research%3A%20RP005)
 
 ## Outstanding task items
-- Needs a formal research plan that describes methods used to identify brands in [#96](https://github.com/hackforla/internship/issues/98). 
-- Issue [#96](https://github.com/hackforla/internship/issues/96) requires user testing 
+- Needs a formal research plan that describes methods used in [#96](https://github.com/hackforla/internship/issues/98) for replication. 
+- Issue [#96](https://github.com/hackforla/internship/issues/96) requires user testing to determine which URL is preferable.
 - Update Roadmap to include RP5.
 
 ## Assets
