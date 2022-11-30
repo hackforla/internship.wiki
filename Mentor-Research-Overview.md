@@ -24,6 +24,8 @@
 ### Related but under a different overview
 - [Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
 
+### Google Drive folder
+- [Mentor](https://drive.google.com/drive/folders/19I3g9sDrITthv0z4xV6ORuH1vhq80RQI)
 ---
 Related Wiki Pages
 * [Research Home page](https://github.com/hackforla/internship/wiki/Research)
