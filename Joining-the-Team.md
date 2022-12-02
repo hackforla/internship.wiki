@@ -17,7 +17,7 @@ Welcome to the internship team overview! This guide will help get you up to spee
 ### Meeting Times
 1. All-team meeting Thursdays: 10 am PST
 1. Research Meeting Tuesdays: 3 pm PST (only researchers need to attend)
-1. PM/Org Meetings Monday 9:30-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
+1. PM/Org Meetings Monday & Wednesday 10-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
 
 ### How we work
 - our [GitHub project board](https://github.com/hackforla/internship/projects/1) uses Kanban automation and methodology
