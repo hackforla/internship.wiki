@@ -31,16 +31,18 @@ Paused due to methodological issues. See outstanding task items.
 - Label: [Research: RP005](https://github.com/hackforla/internship/labels/Research%3A%20RP005)
 
 ## Outstanding task items
-- Needs a formal research plan that describes methods used in [#96](https://github.com/hackforla/internship/issues/98) for replication. 
+- Needs a formal research plan that describes methods used in [#98](https://github.com/hackforla/internship/issues/98) for replication. 
 - Issue [#96](https://github.com/hackforla/internship/issues/96) requires user testing to determine which URL is preferable.
 - Update Roadmap to include RP5.
 
 ## Assets
+
 ### Google Drive folders
 - Type folder: [OTHER](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
 - RP Folder: [RP5](https://drive.google.com/drive/folders/19ftAoeXNAE6Sc7ymPQ7dMtk9vZIAJL5f)
 
 ### Research Plan (including Audience Identification documentation)
+- [Internship Program Visibility Deck](https://docs.google.com/presentation/d/1V8QX5AI2S76NzQ_jr4go2x7ZPQ-Bxex_s13eCT02qlI/edit?usp=sharing)
 
 ### Scripts
 
