@@ -4,7 +4,7 @@
 | ------------- | -------------|
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
-| Sharon Gupta | Product Manager |
+| Christian Butcher | Product Manager |
 | Alejandra Arevalo  | UI/UX Designer |
 | Christine El Ouardani  | UX Co-Lead | 
 | Sara Brady  | UX Research Lead |
