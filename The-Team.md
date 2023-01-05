@@ -5,8 +5,6 @@
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
 | Christian Butcher | Product Manager |
-| Alejandra Arevalo  | UI/UX Designer |
-| Christine El Ouardani  | UX Co-Lead | 
 | Sara Brady  | UX Research Lead |
 | Aditi Paul  | UX Researcher | 
 | Tin Do  | Business Analyst | 
@@ -47,6 +45,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Shima Houshyar | UX Researcher |
 | Cristina Martinez | UX Researcher |
 | Christine El Ouardani  | UX Co-Lead | 
+| Alejandra Arevalo  | UI/UX Designer |
 
  
 ## 2021 Summer Internship (inaugural class)
