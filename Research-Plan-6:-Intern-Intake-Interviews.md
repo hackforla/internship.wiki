@@ -125,7 +125,7 @@ Looking to build up your resume as a UI/UX researcher with hands-on experience c
 - [TWE: RP6: Intern Intake Interview Session Table](https://docs.google.com/spreadsheets/d/11agqyxXr-sD_nCbUQJoh49NACqr9GiThd25lGe6ajQw/edit#gid=1585831764)
 
 
-### Interview recordings & transcripts
+### Interview recordings & transcriptions tracking
 - [TWE: Template: IS[Replace YY]: RP[Replace 000]: [Replace TYPE OF PARTICIPANT] [Replace TYPE OF INTERVIEW]  Recording Tracking Sheet] This is just a template, will replace after the tracking sheet has been populated.
 - [Intern Onboarding Interview Recordings Folder](https://drive.google.com/drive/folders/1SP5mXGrDqgMjx3rdOxfTdto1xr4evRYp)
 
