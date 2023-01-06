@@ -127,7 +127,7 @@ Looking to build up your resume as a UI/UX researcher with hands-on experience c
 
 ### Interview recordings & transcriptions tracking
 - [TWE: Template: IS[Replace YY]: RP[Replace 000]: [Replace TYPE OF PARTICIPANT] [Replace TYPE OF INTERVIEW]  Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview) This is just a template, will replace after the tracking sheet has been populated.
-- [Intern Onboarding Interview Recordings Folder](https://drive.google.com/drive/folders/1SP5mXGrDqgMjx3rdOxfTdto1xr4evRYp)
+- [Intern Intake Interview Recordings Folder](https://drive.google.com/drive/folders/1SP5mXGrDqgMjx3rdOxfTdto1xr4evRYp)
 
 ### Synthesis (Miro or Figjam)
 
