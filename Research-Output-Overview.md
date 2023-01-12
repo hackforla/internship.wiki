@@ -35,12 +35,6 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
 - [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
 
----
-### Related Wiki Pages
-- [Research Home page](Research)
-- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
-- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
-
 #### Research being audited
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
 - [Research Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
@@ -74,3 +68,5 @@ This page will house all the research done by the Internship team.  It's current
 ---
 ### Related Wiki Pages
 - [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
+- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
