@@ -24,7 +24,7 @@
 - [Research: Research Plan](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+board+%2F+google+drive+%2F+tools%2C+feature%3A+missing%2C+feature%3A+research+plan%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--research-plan.md&title=TWE%3A+Create+Research+Plan+for+RP%5B%23%23%23%5D) The start of a new research plan
 - [Research: Update](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research+audits%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info
 
-### Hack for LA Guides (all wip)
+### Hack for LA and TWE Guides (all wip)
 * [Template: Conducting a Peer Review](https://github.com/hackforla/UI-UX/wiki/How-to-Conduct-a-Peer-Review)
 * [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
 * [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
