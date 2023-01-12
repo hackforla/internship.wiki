@@ -30,6 +30,7 @@
 * [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
 * [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
 * Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
+*  [ TWE: Naming Convention for Research Participants and UX Researchers](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744/edit?usp=share_link)
 
 ### External Resources
 * [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
