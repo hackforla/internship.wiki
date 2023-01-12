@@ -13,8 +13,8 @@
 | Yingjie Ou | UX Research Lead |
 | Sophie Delsaux | UX Researcher |
 | Jessie Liu | UX Researcher |
-| Anuraj Dhillon | UX Researcher |
 | Brian Dick | UX Researcher |
+| Dewy Tran | UX Researcher |
 | Kathrin Gibson | UX Researcher |
 
 
@@ -42,6 +42,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Sharon Gupta | Product Manager |
 | Shima Houshyar | UX Researcher |
 | Cristina Martinez | UX Researcher |
+| Anuraj Dhillon | UX Researcher |
 | Christine El Ouardani  | UX Co-Lead | 
 | Alejandra Arevalo  | UI/UX Designer |
 | Aditi Paul  | UX Researcher | 
