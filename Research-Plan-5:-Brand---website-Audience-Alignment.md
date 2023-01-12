@@ -31,7 +31,7 @@ Paused due to methodological issues. See outstanding task items.
 - Label: [Research: RP005](https://github.com/hackforla/internship/labels/Research%3A%20RP005)
 
 ## Outstanding task items
-- Needs a formal research plan that describes methods used in [#98](https://github.com/hackforla/internship/issues/98) for replication. 
+- Needs a formal research plan that describes methods that need to be used in [#98](https://github.com/hackforla/internship/issues/98).  Issue needs to be cleaned up and put back into the prioritized backlog.
 - Issue [#96](https://github.com/hackforla/internship/issues/96) requires user testing to determine which URL is preferable.
 - Update Roadmap to include RP5.
 
