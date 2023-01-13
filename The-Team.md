@@ -5,6 +5,7 @@
 | Bonnie Wolfe  | Program Design/Agile Coach |
 | Priyanka Talwar | Product Manager |
 | Christian Butcher | Product Manager |
+| Dionne Williams | Product Manager |
 | Sara Brady  | UX Research Lead |
 | Angela Darosh | UX Researcher |
 | Linda Kawentel | UX Researcher |
