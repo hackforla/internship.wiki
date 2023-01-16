@@ -10,7 +10,8 @@
 ### Related but under a different overview
 - Research Plan Wiki Page (placeholder)
 
-
+### Label for Participant Type
+- [Participant Type: HfLA Team member](https://github.com/hackforla/internship/labels/Participant%20Type%3A%20HfLA%20Team%20member)
 ---
 Related Wiki Pages
 * [Research Home page](https://github.com/hackforla/internship/wiki/Research)
