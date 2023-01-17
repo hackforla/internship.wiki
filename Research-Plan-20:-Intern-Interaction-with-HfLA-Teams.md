@@ -28,7 +28,7 @@ The purpose of this research is to explore the experiences that HfLA teams had i
   - Other developers
 
 ### Participant Type
-HfLA team members
+*HfLA team members
 
 ### Methods
 #### Quantitative Analysis
