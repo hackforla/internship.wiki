@@ -14,6 +14,9 @@ This issue is a part of the Mentorship Program.  The Mentorship Program is desig
 
 ### Purpose
 
+### Participant Type
+* Interns
+
 ### Methods
 
 ## Current Status
