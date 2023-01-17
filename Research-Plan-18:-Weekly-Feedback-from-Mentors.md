@@ -12,6 +12,9 @@
 
 ### Purpose
 
+### Participant Type
+* Mentors
+
 ### Methods
 
 ## Current Status
