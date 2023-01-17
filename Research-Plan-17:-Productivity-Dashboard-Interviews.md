@@ -13,6 +13,9 @@ What are the interns' perceptions, thoughts, and feelings about the productivity
 ### Purpose
 To understand interns' experiences with the productivity tracker
 
+### Participant Type
+* Interns
+
 ### Methods
 Interviews
 
