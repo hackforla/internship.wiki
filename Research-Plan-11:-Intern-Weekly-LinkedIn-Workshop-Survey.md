@@ -16,6 +16,9 @@ How do the LinkedIn workshops affect intern confidence in their ability to perfo
 ### Purpose
 To get weekly feedback on the weekly LinkedIn workshops in order to improve the workshops in the future.
 
+### Participant Type
+* Interns
+
 ### Methods
 Anonymous survey administered after each workshop.
 
