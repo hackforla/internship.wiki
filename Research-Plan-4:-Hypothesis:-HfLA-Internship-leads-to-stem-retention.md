@@ -14,6 +14,9 @@
 
 ### Purpose
 
+### Participant Type
+* Other
+
 ### Methods
 
 ## Current Status
