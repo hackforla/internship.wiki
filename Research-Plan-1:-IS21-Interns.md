@@ -20,6 +20,9 @@ The purpose of this research is to understand:
 * How to guide students better when it comes to researching and timely implementation of their work projects, communicating and coordinating with their peers, documenting their work for the people they report to, finding mentors outside of their department for guidance, presenting their education and work on their LinkedIn profiles, keeping their team/peers informed of their work asynchronously
 * The scopes of improvement regarding the logistics (time and other constraints) of the program
 
+### Participant Type
+* Interns
+
 ### Methods
 * User Surveys and Interviews
 * Card sorting
