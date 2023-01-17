@@ -22,6 +22,9 @@ This study seeks to answer the following questions:
 ### Purpose
 The purpose of this study is to gather feedback from Hack for LA mentors about their mentorship experience so as to inform Hack for LA program improvement, planning, fundraising, and marketing.
 
+### Participant Type
+* Mentors
+
 ### Methods
 * Semi-structured qualitative interviews will be conducted with Hack for LA mentors. 
 * Rapid qualitative methods will be used to analyze collected interview data.
