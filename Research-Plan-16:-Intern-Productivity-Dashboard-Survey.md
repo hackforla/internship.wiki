@@ -19,6 +19,9 @@
 ### Purpose
 The purpose of this study is to understand interns’ experiences using the Productivity Dashboard in order to improve the usability of the product.
 
+### Participant Type
+* Interns
+
 ### Methods
 We will create a survey and send the survey to the interns to complete.
 
