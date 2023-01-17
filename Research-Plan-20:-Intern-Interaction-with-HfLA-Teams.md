@@ -27,6 +27,9 @@ The purpose of this research is to explore the experiences that HfLA teams had i
   - PM
   - Other developers
 
+### Participant Type
+HfLA team members
+
 ### Methods
 #### Quantitative Analysis
    * Conduct an analysis of pull request data on the Website team for all interns.
