@@ -10,6 +10,7 @@ This page will house all the research done by the Internship team.  It's current
    - all HfLA teams for Project Management interns (Product Managers)
 5. [Other](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
 6. [Partners]
+7. [Guardians]
 
 ## Research Documents by each plan
 
