@@ -12,6 +12,8 @@ We need to create a research plan to understand HackforLA volunteer who has eith
 ### Question
 What are the ways participants (volunteers) were able to receive a recommendation letter?
 
+### Participant Type
+* Other
 
 ### Purpose
 * Learning different strategies that volunteer took to receive the recommendation letter 
