@@ -19,6 +19,8 @@ The purpose of this study is to understand:
 1. Perceived challenges or barriers they faced as a mentor.
 1. Changes in their perceptions of themselves as an effective mentor.
 
+### Participant Type
+* Mentors
 
 ### Methods
 Survey: scaled and open-ended items
