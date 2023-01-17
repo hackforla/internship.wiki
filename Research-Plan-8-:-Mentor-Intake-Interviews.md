@@ -38,6 +38,8 @@ The goal is to collect more background on the mentors on the following:
 * Preparedness
 * How they work on their LinkedIn (when I need a job, all the time, etc.)
 
+### Participant Type
+* Mentors
 
 ### Methods
 Interviews to be conducted over Zoom that include a range of qualitative and quantitative questions. To be video recorded and transcribed, as well as recorded in a Google Sheets questionnaire.
