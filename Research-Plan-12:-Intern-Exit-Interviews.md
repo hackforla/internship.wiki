@@ -23,6 +23,9 @@ The purpose of this study is to understand:
 - If intern confidence increased over the course of the internship
 - If interns’ college or career plans changed over the course of the internship
 
+### Participant Type
+* Interns
+
 ### Methods
 We conducted Zoom interviews with interns, which will consist of a combination of qualitative and quantitative responses.  They were video recorded and transcribed, as well as recorded in a Google Sheets questionnaire. 
 
