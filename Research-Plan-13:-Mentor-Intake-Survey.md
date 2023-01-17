@@ -28,6 +28,8 @@ The purpose of this study is to understand:
    * The kind of support (not previously defined during onboarding) that mentors need moving forward.
 * Perceived challenges or barriers to being an effective mentor.
 
+### Participant Type
+* Mentors
 
 ### Methods
 A pre-post survey will encompass the following: 
