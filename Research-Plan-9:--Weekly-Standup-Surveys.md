@@ -16,6 +16,9 @@ What are the intern's perceived value of the weekly intern standup meetings?
 ### Purpose
 We will be administering weekly surveys to assess what interns are getting out of the daily standup sessions and how these sessions can be improved.  
 
+### Participant Type
+* Interns
+
 ### Methods
 Survey--combination of quantitative and qualitative questions.
 
