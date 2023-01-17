@@ -20,6 +20,9 @@
 ### Purpose
 Understand how the interns are impacted by TWEs Recruitment Process, Post Recruitment phase (includes all messaging & scheduling) and Expectations of the internship. To create a model that shows the range of experience that potential interns have before they apply to the internship including: exposure to prior Mentoring programs, confidence in their ability and future goal achievement, what high school and other support structures they have in preparation for College and their demographic profiles.
 
+### Participant Type
+* Interns
+
 ### Methods
 Interviews conducted over Zoom that include a range of qualitative and quantitative questions. They were video recorded and transcribed, as well as recorded in a Google Sheets questionnaire.
 
