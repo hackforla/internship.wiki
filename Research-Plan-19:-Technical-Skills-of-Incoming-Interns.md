@@ -12,6 +12,9 @@
 
 ### Purpose
 
+### Participant Type
+* Interns
+
 ### Methods
 
 ## Current Status
