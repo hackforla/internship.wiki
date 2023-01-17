@@ -15,6 +15,9 @@
 ### Purpose
 To determine if TWE searches match the values we intend to. Proper visibility allows us to garner sponsorships and investments while also reaching out to future prospective interns.
 
+### Participant Type
+* Other
+
 ### Methods
 - Google search with keywords
     - “Learning STEM from Doing”
