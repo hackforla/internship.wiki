@@ -9,8 +9,6 @@
 | Sara Brady  | UX Research Lead |
 | Angela Darosh | UX Researcher |
 | Linda Kawentel | UX Researcher |
-| Natalia Vechkutova  | UX Researcher | 
-| Alaisha Sayed | UX Researcher |
 | Yingjie Ou | UX Research Lead |
 | Sophie Delsaux | UX Researcher |
 | Jessie Liu | UX Researcher |
@@ -40,14 +38,16 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Elizabeth Pierotti | Product Manager | 
 | Annie Truong | Product Manager |
 | Rabia Shaikh  | Product Manager |
+| Christine El Ouardani  | UX Co-Lead | 
+| Alejandra Arevalo  | UI/UX Designer |
+| Aditi Paul  | UX Researcher | 
+| Tin Do  | Business Analyst |
 | Sharon Gupta | Product Manager |
 | Shima Houshyar | UX Researcher |
 | Cristina Martinez | UX Researcher |
 | Anuraj Dhillon | UX Researcher |
-| Christine El Ouardani  | UX Co-Lead | 
-| Alejandra Arevalo  | UI/UX Designer |
-| Aditi Paul  | UX Researcher | 
-| Tin Do  | Business Analyst | 
+| Natalia Vechkutova  | UX Researcher | 
+| Alaisha Sayed | UX Researcher | 
 
  
 ## 2021 Summer Internship (inaugural class)
