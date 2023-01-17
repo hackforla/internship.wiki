@@ -25,6 +25,8 @@ The purpose of this research is to understand
 
 * How to devise, schedule, and allocate projects and issues for interns from different backgrounds, which would help them in learning, practicing and implementing industry-ready & cross-functional skills
 
+### Participant Type
+* HfLA team members
 
 ### Methods
 
