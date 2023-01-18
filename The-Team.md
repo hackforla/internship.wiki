@@ -10,7 +10,6 @@
 | Angela Darosh | UX Researcher |
 | Linda Kawentel | UX Researcher |
 | Yingjie Ou | UX Research Lead |
-| Sophie Delsaux | UX Researcher |
 | Jessie Liu | UX Researcher |
 | Brian Dick | UX Researcher |
 | Dewy Tran | UX Researcher |
@@ -48,6 +47,7 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Anuraj Dhillon | UX Researcher |
 | Natalia Vechkutova  | UX Researcher | 
 | Alaisha Sayed | UX Researcher | 
+| Sophie Delsaux | UX Researcher |
 
  
 ## 2021 Summer Internship (inaugural class)
