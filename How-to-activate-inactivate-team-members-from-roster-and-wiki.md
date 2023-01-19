@@ -1,6 +1,9 @@
 ## Overview
 Update the active/inactive team members in roster and wiki page to keep project information up to date.
 
+## Video Guide
+![Choose to open update team member status video guide](https://docs.google.com/drawings/d/e/2PACX-1vSLFMDqYetOAHF6ZtyXyE4Kl1oqUhwgmxyVyJbDYPbtg-8aW4LjN8StVq76kalWyslblxXopRKaJ_cZ/pub?w=959&h=470)
+
 ## Instructions
 1. Open "Team Roster" spreadsheet
 2. In the main "Roster" tab, check that team member's status is accurate (are they currently "active" or "inactive" in your team?)
