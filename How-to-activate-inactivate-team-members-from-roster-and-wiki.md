@@ -2,7 +2,7 @@
 Update the active/inactive team members in roster and wiki page to keep project information up to date.
 
 ## Video Guide
-![Choose to open update team member status video guide](https://docs.google.com/drawings/d/e/2PACX-1vSLFMDqYetOAHF6ZtyXyE4Kl1oqUhwgmxyVyJbDYPbtg-8aW4LjN8StVq76kalWyslblxXopRKaJ_cZ/pub?w=959&h=470)(https://drive.google.com/file/d/1GghkKG7Q86eAfghv6weN5PJr0yOo-fHS/view?usp=sharing)
+<a href="https://drive.google.com/file/d/1GghkKG7Q86eAfghv6weN5PJr0yOo-fHS/view?usp=sharing" rel="update team member status video guide">![Foo](https://docs.google.com/drawings/d/e/2PACX-1vSLFMDqYetOAHF6ZtyXyE4Kl1oqUhwgmxyVyJbDYPbtg-8aW4LjN8StVq76kalWyslblxXopRKaJ_cZ/pub?w=959&h=470)</a>
 
 ## Instructions
 1. Open "Team Roster" spreadsheet
