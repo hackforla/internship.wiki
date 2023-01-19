@@ -16,35 +16,41 @@
 
 
 Former Team members who have contributed to making the 2022 Internship happen
-| Name          | Role         |
-| ------------- | -------------|
-| Prakhar Singh  | UI/UX Designer | 
-| Maricel Dizon  | UX Researcher | 
-| Michelle Tran  | UX Researcher | 
-| Justin Lee  | UX Researcher |
-| Kelly Choe   | Lead Designer |
-| Susan Zhuang  | UI Designer | 
-| Cherilyn Seetho  | UI Designer |  
-| Maria Sailo  | UX Researcher |
-| Seena Iype  | Product Manager |
-| Bilkish Gautham  | Product Manager |
-| Grace Amaogu  | Product Manager | 
-| Snigdha Behara  | UX delivery lead | 
-| Elizabeth Pierotti | Product Manager | 
-| Annie Truong | Product Manager |
-| Rabia Shaikh  | Product Manager |
-| Christine El Ouardani  | UX Co-Lead | 
-| Alejandra Arevalo  | UI/UX Designer |
-| Aditi Paul  | UX Researcher | 
-| Tin Do  | Business Analyst |
-| Sharon Gupta | Product Manager |
-| Shima Houshyar | UX Researcher |
-| Cristina Martinez | UX Researcher |
-| Anuraj Dhillon | UX Researcher |
-| Natalia Vechkutova  | UX Researcher | 
-| Alaisha Sayed | UX Researcher | 
-| Sophie Delsaux | UX Researcher |
-
+| Name                  | Role                  | LinkedIn                                                                                                                                           |
+| --------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Snigdha Behara        | UX Researcher         | [https://www.linkedin.com/in/sniux/](https://www.linkedin.com/in/sniux/)                                                                           |
+| Rabia Shaikh          | Product Manager       | [https://www.linkedin.com/in/rabiashaikhs/](https://www.linkedin.com/in/rabiashaikhs/)                                                             |
+| Michelle Tran         | UX Designer           | [https://www.linkedin.com/in/michelle-tran-664523131/](https://www.linkedin.com/in/michelle-tran-664523131/)                                       |
+| Justin Lee            | UX Researcher         | [www.linkedin.com/in/justin-lee98](http://www.linkedin.com/in/justin-lee98)                                                                        |
+| Tin Do                | Data Analyst          | [https://www.linkedin.com/in/tin-do95/](https://www.linkedin.com/in/tin-do95/)                                                                     |
+| Maricel Dizon         | UX Researcher         | [https://www.linkedin.com/in/mariceldizon/](https://www.linkedin.com/in/mariceldizon/)                                                             |
+| Martha Alter Hines    | UX Researcher         | [https://www.linkedin.com/in/martha-alter-hines-uxdesign/](https://www.linkedin.com/in/martha-alter-hines-uxdesign/)                               |
+| Kelly Choe            | Lead UX/UI Designer   | [https://www.linkedin.com/in/kelly-choe/](https://www.linkedin.com/in/kelly-choe/)                                                                 |
+| Aditi Paul            | Co-lead UX Researcher | [https://www.linkedin.com/in/draditipaul/](https://www.linkedin.com/in/draditipaul/)                                                               |
+| Susan Zhuang          | UI Designer           | [https://www.linkedin.com/in/yuyingsusanz/](https://www.linkedin.com/in/yuyingsusanz/)                                                             |
+| Maria Sailo           | Co-lead UX Researcher | [https://www.linkedin.com/in/maria-s-3318b58/](https://www.linkedin.com/in/maria-s-3318b58/)                                                       |
+| Bilkish Gautham       | Product Manager       | \-                                                                                                                                                 |
+| Cherilyn Seetho       | UX/UI Designer        | [https://www.linkedin.com/in/seetho/](https://www.linkedin.com/in/seetho/)                                                                         |
+| Grace Amaogu          | Product Manager       | [https://www.linkedin.com/in/graceamaogu/](https://www.linkedin.com/in/graceamaogu/)                                                               |
+| Prakhar Singh         | UX/UI Designer        | [https://www.linkedin.com/in/prakharsingh2209/](https://www.linkedin.com/in/prakharsingh2209/)                                                     |
+| Alejandra Arevalo     | UX/UI Designer        | [https://www.linkedin.com/in/alejandrarevalo/](https://www.linkedin.com/in/alejandrarevalo/)                                                       |
+| Christine El Ouardani | UX Research Co-Lead   | [https://www.linkedin.com/in/christine-nutter-el-ouardani-b2ba9379/](https://www.linkedin.com/in/christine-nutter-el-ouardani-b2ba9379/)           |
+| Annie Truong          | Product Manager       | [https://www.linkedin.com/in/annieandco/](https://www.linkedin.com/in/annieandco/)                                                                 |
+| Elizabeth Pierotti    | Product Manager       | [https://www.linkedin.com/in/elizabeth-pierotti/](https://www.linkedin.com/in/elizabeth-pierotti/)                                                 |
+| Aparna Gopal          | UX Researcher         | [https://www.linkedin.com/in/aparnagopal/](https://www.linkedin.com/in/aparnagopal/)                                                               |
+| Linda Kawentel        | UX Researcher         | [https://www.linkedin.com/in/lindakawentel/](https://www.linkedin.com/in/lindakawentel/)                                                           |
+| Rachel Newcomb        | UX Researcher         | [https://www.linkedin.com/in/rachelnewcomb/](https://www.linkedin.com/in/rachelnewcomb/)                                                           |
+| Shima Houshyar        | UX Researcher         | [https://www.linkedin.com/in/shima-houshyar/](https://www.linkedin.com/in/shima-houshyar/)                                                         |
+| Natalia Vechkutova    | UX Researcher         | [https://www.linkedin.com/in/natalia-v/](https://www.linkedin.com/in/natalia-v/)                                                                   |
+| Angela Darosh         | UX Researcher         | [https://www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                                                             |
+| Alaisha Sayed         | UX Researcher         | [https://www.linkedin.com/in/alaisha/](https://www.linkedin.com/in/alaisha/)                                                                       |
+| Sharon Gupta          | Product Manager       | \-                                                                                                                                                 |
+| Sophie Delsaux        | UX researcher         | [https://www.linkedin.com/in/sophie-delsaux/](https://www.linkedin.com/in/sophie-delsaux/)                                                         |
+| Cristina Martinez     | UX Researcher         | [https://www.linkedin.com/in/cristina-mart%C3%ADnez-istillarte-05247534/](https://www.linkedin.com/in/cristina-mart%C3%ADnez-istillarte-05247534/) |
+| Ayah Abo-Basha        | UX Researcher         | [https://www.linkedin.com/in/ayah-abo-basha/](https://www.linkedin.com/in/ayah-abo-basha/)                                                         |
+| Jessie Liu            | UX Researcher         | [https://www.linkedin.com/in/yuehan-jessie-liu/](https://www.linkedin.com/in/yuehan-jessie-liu/)                                                   |
+| Anuraj Dhillon        | UX Researcher         | [www.linkedin.com/in/anuraj-dhillon](http://www.linkedin.com/in/anuraj-dhillon)                                                                    |
+| Kathrin Gibson        | UX Researcher         | [https://www.linkedin.com/in/kathrin-gibson-879670218/](https://www.linkedin.com/in/kathrin-gibson-879670218/)                                     |
  
 ## 2021 Summer Internship (inaugural class)
 ### HfLA Delivery Team
