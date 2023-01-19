@@ -1,19 +1,15 @@
 ## Current Team 
 (needs people added)
-| Name          | Role         |
-| ------------- | -------------|
-| Bonnie Wolfe  | Program Design/Agile Coach |
-| Priyanka Talwar | Product Manager |
-| Christian Butcher | Product Manager |
-| Dionne Williams | Product Manager |
-| Sara Brady  | UX Research Lead |
-| Angela Darosh | UX Researcher |
-| Linda Kawentel | UX Researcher |
-| Yingjie Ou | UX Research Lead |
-| Jessie Liu | UX Researcher |
-| Brian Dick | UX Researcher |
-| Dewy Tran | UX Researcher |
-| Kathrin Gibson | UX Researcher |
+| Name              | Role                                       | LinkedIn                                                                                                           |
+| ----------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [https://www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)                             |
+| Priyanka Talwar   | Product Manager                            | [https://www.linkedin.com/in/priyankatalwar/](https://www.linkedin.com/in/priyankatalwar/)                         |
+| Sara Brady        | UX Research Co-Lead                        | [https://www.linkedin.com/in/sara-brady/](https://www.linkedin.com/in/sara-brady/)                                 |
+| Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                              |
+| Brian Dick        | UX Researcher                              | [https://www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                                 |
+| Dewey Tran        | UX Researcher                              | [https://www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                                 |
+| Christian Butcher | Product Manager                            | [https://www.linkedin.com/in/christian-butcher-703b0224/](https://www.linkedin.com/in/christian-butcher-703b0224/) |
+| Dionne Williams   | Product Manager                            | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                                    |
 
 
 
