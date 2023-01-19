@@ -12,9 +12,6 @@
 | Dionne Williams   | Product Manager                            | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                                    |
 
 
-
-
-
 Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                           |
 | --------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
