@@ -69,7 +69,7 @@ The purpose of this research is to explore the experiences that HfLA teams had i
 ### Scripts
 
 ### Interview recordings & Transcripts
-- [TWE: IS22: RP020: HfLA Team member Exit Interview Roll Call and Session Table](https://docs.google.com/spreadsheets/d/1OdItAQY7Ep_q8U76gWZrBbS7tRfV37dVTAtZE4HQ4lw/edit?usp=sharing)
+
 
 ### Synthesis (Miro or Figjam)
 
