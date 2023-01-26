@@ -38,7 +38,6 @@ Former Team members who have contributed to making the 2022 Internship happen
 | Rachel Newcomb        | UX Researcher         | [https://www.linkedin.com/in/rachelnewcomb/](https://www.linkedin.com/in/rachelnewcomb/)                                                           |
 | Shima Houshyar        | UX Researcher         | [https://www.linkedin.com/in/shima-houshyar/](https://www.linkedin.com/in/shima-houshyar/)                                                         |
 | Natalia Vechkutova    | UX Researcher         | [https://www.linkedin.com/in/natalia-v/](https://www.linkedin.com/in/natalia-v/)                                                                   |
-| Angela Darosh         | UX Researcher         | [https://www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                                                             |
 | Alaisha Sayed         | UX Researcher         | [https://www.linkedin.com/in/alaisha/](https://www.linkedin.com/in/alaisha/)                                                                       |
 | Sharon Gupta          | Product Manager       | \-                                                                                                                                                 |
 | Sophie Delsaux        | UX researcher         | [https://www.linkedin.com/in/sophie-delsaux/](https://www.linkedin.com/in/sophie-delsaux/)                                                         |
