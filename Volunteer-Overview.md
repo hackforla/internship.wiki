@@ -23,7 +23,7 @@ As a volunteer, you too will earn the technical knowledge and people skills requ
 ### Current Volunteer Opportunities
 - [UX Researcher](https://github.com/hackforla/internship/wiki/Open-Role:-UX-Researcher)
 - UX Designer
-- UX Co-lead
+- [UX Co-lead] (https://github.com/hackforla/UI-UX/projects/2#card-86010500)
 
 ## Learn more
 - [project one sheet](https://docs.google.com/document/d/1vovX2o0qiw4z9BUrH1Wb5RL9AzaveguQ1KMZ27nj11w/preview)
