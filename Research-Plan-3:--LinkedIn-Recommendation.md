@@ -34,7 +34,7 @@ What are the ways participants (volunteers) were able to receive a recommendatio
 ## Outstanding task items
 - See Issue [Research Plan: LinkedIn Recommendation #147](https://github.com/hackforla/internship/issues/147).    
 Participant recruitment, interviewing, synthesis of interview data, report 
-- See Issue [TWE: LinkedIn recommendations: Research Plan: Gather people links from HfLA LinkedIn #130](https://github.com/hackforla/internship/issues/130) - Issue is closed, however there is an unchecked item. 
+- We might end up categorizing the LinkedIn profiles with information about the type of person giving the review, but we have not yet established that it will be necessary at this point.
 
 ## Assets
 ### Google Drive folders
