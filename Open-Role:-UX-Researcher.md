@@ -7,7 +7,7 @@
 
 **Who to communicate your interest to**
 - Slack channel link: #internship
-- Slack name of person to contact in the channel: Sara Brady
+- Slack name of person to contact in the channel: Ying O
 
 Read more about the [TWE project](https://github.com/hackforla/internship/wiki/Volunteer-Overview) and our current [prioritized backlog of issues for research](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+ui%2Fux+research%22#column-14736603).
 
