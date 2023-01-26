@@ -45,9 +45,11 @@ Participant recruitment, interviewing, synthesis of interview data, report
 - [LinkedIn outreach message template](https://docs.google.com/document/d/17B1lQ64HJRXapq7xdHUYajIwiBkeuLrkzZGyWEdbxvM/edit)
 
 ### Research Plan (including Audience Identification documentation)
-- [Research Plan: LinkedIn Recommendation](https://docs.google.com/document/d/15_iabeCRzoB8FLML2xW5MpWtQxUIhfkt6mi6NDJJDG0/edit)
-### Scripts
+- [Research Plan RP003](https://docs.google.com/document/d/1h3bTouN0xFXQk8rq6AugjnDLIeHS9u8RNM8uQPFnrkE/edit#heading=h.zawpdnkvfls4) 
 
+
+### Scripts
+- WIP [Research Plan RP003 Questions for Interview](https://docs.google.com/document/d/1kAiypipymYM3tzxeFEAWcYq7VstUEwK0fiNLzOOTGpw/edit#)
 ### Interview recordings & Transcripts
 
 ### Synthesis (Miro or Figjam)
