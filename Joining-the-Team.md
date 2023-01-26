@@ -17,6 +17,7 @@ Welcome to the internship team overview! This guide will help get you up to spee
 ### Meeting Times
 1. All-team meeting Thursdays: 10 am PST
 1. Research Meeting Tuesdays: 3 pm PST (only researchers need to attend)
+1. Research Lead/PM Wednesday: 4 pm PST (only lead researchers and Product Manager need to attend)
 1. PM/Org Meetings Monday & Wednesday 10-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
 
 ### How we work
