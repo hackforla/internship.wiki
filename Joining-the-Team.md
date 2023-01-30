@@ -13,6 +13,7 @@ Welcome to the internship team overview! This guide will help get you up to spee
    1. Adding you to GitHub
    1. Adding you to Figma
    1. Adding you to 1Password if needed
+1. Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
 ### Meeting Times
 1. All-team meeting Thursdays: 10 am PST
