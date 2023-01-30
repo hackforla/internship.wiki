@@ -60,7 +60,7 @@ The purpose of this study is to gather feedback from Hack for LA mentors about t
 
 ### Interview recordings & Transcripts
 * General Folder for [mentor recordings](https://drive.google.com/drive/folders/1PyxK1lb6T3qZuU_mzYkRkhTb9Zqwr1os?usp=sharing)
-- [TWE: IS22: RP014: Mentor Exit Interview Roll Call and Session Table](https://docs.google.com/spreadsheets/d/1u_Ibg5v16mAtUNi8yOYCijgwBJM5phDTPpHe5zkt52I/edit?usp=sharing)
+- [TWE: IS22: RP014: Mentor Exit Interview Roll Call and Session Table](https://docs.google.com/spreadsheets/d/1Zr_B6CtJqY7pPa74uEDnBSTgSRa5XYIKu_Ztrd2cRMc/edit?usp=share_link)
 
 ### Synthesis (Miro or Figjam)
 
