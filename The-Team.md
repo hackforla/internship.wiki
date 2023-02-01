@@ -10,6 +10,7 @@
 | Dewey Tran        | UX Researcher                              | [https://www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                                 |
 | Christian Butcher | Product Manager                            | [https://www.linkedin.com/in/christian-butcher-703b0224/](https://www.linkedin.com/in/christian-butcher-703b0224/) |
 | Dionne Williams   | Product Manager                            | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                                    |
+| Kathleen Francois | Product Manager                            | [https://www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)                   |
 
 Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                           |
