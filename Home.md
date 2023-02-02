@@ -10,7 +10,7 @@ The interns gain confidence, competence and deliverables, filling the skill gap 
 * Find mentors
 * Present education and work experience on their LinkedIn profile
 
-**Summer 2022 Internship applications are closed.  Check back January, 2023.**
+**Summer 2022 Internship applications are closed.  There will **not** be a summer internship in 2023.  Check back January, 2024.**
 
 <br />
 <a href="https://github.com/hackforla/internship/wiki/Project-Introduction-for-Interns">
