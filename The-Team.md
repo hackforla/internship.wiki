@@ -1,18 +1,21 @@
 ## Current Team 
-| Name              | Role                                       | LinkedIn                                                                                 |
-| ----------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)           |
-| Priyanka Talwar   | Product Manager                            | [www.linkedin.com/in/priyankatalwar/](https://www.linkedin.com/in/priyankatalwar/)       |
-| Sara Brady        | UX Research Co-Lead                        | [www.linkedin.com/in/sara-brady/](https://www.linkedin.com/in/sara-brady/)               |
-| Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)           |
-| Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                    |
-| Brian Dick        | UX Researcher                              | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)               |
-| Dewey Tran        | UX Researcher                              | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)               |
-| Christian Butcher | Product Manager                            | [www.linkedin.com/in/christianbutcher](http://www.linkedin.com/in/christianbutcher)      |
-| Dionne Williams   | Product Manager                            | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)          |
-| Kathleen Francois | Product Manager                            | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/) |
-| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                     |
-| Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)   |
+| Name              | Role                                       | LinkedIn                                                                                       |
+| ----------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)                 |
+| Priyanka Talwar   | Product Manager                            | [www.linkedin.com/in/priyankatalwar/](https://www.linkedin.com/in/priyankatalwar/)             |
+| Sara Brady        | UX Research Co-Lead                        | [www.linkedin.com/in/sara-brady/](https://www.linkedin.com/in/sara-brady/)                     |
+| Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                 |
+| Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                          |
+| Brian Dick        | UX Researcher                              | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                     |
+| Dewey Tran        | UX Researcher                              | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                     |
+| Christian Butcher | Product Manager                            | [www.linkedin.com/in/christianbutcher](http://www.linkedin.com/in/christianbutcher)            |
+| Dionne Williams   | Product Manager                            | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                |
+| Kathleen Francois | Product Manager                            | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)       |
+| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                           |
+| Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)         |
+| Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/) |
+| Jiah Yoo          | UX researcher                              | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                              |
+| Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)             |
 
 Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                           |
