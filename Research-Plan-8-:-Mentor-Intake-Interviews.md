@@ -85,8 +85,6 @@ Intake surveys at the beginning, then deploying post-onboarding & weekly surveys
 * [Summer 2022 Internship Mentor Interest Form](https://docs.google.com/forms/d/1rs530vY6vVZ3nonHqEbWxpt4rBf0zgBdXiRAlTVkafo/edit)
 
 ### Interview recordings & Transcripts
-* [TWE: IS22: RP008: Mentor Intake Interview Roll Call and Session Table](https://docs.google.com/spreadsheets/d/1vs935reOFgB6NwHElKFJwomKVpHH8TOCGR0Z_UvkK-U/edit?usp=sharing)
-
 
 ### Synthesis (Miro or Figjam)
 
