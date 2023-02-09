@@ -18,6 +18,7 @@
 | Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)             |
 | Robin Elayn  | UX/UI Designer                              | [www.linkedin.com/in/robinelayn/]([www.linkedin.com/in/robinelayn](http://www.linkedin.com/in/robinelayn))         |
 | Minji Kim  | UX/UI Designer                              | [www.linkedin.com/in/meetminji/]([www.linkedin.com/in/robinelayn](http://www.linkedin.com/in/meetminji))         |
+
 Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                           |
 | --------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
