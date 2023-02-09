@@ -16,6 +16,7 @@
 | Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/) |
 | Jiah Yoo          | UX researcher                              | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                              |
 | Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)             |
+| Robin Elayn  | UX/UI Designer                              | [www.linkedin.com/in/robinelayn/]([www.linkedin.com/in/robinelayn](http://www.linkedin.com/in/robinelayn))         |
 
 Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                           |
