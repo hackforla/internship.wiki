@@ -3,6 +3,13 @@
 ## Research Date: 
 - Start: Jul 29, 2021
 - End: Continuing
+- Research Year: 2021 
+- Participant Type: Other
+  - Participant Type Abbreviation: 
+  - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
+- Interview Type:
+- Research plan has not been made, therefore so research method has been identified.
+
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Other Research Overview](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
