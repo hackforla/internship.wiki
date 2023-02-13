@@ -5,7 +5,7 @@
 - Participant Type: Mentor
   - Participant Type Abbreviation: M 
   - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
-- Research Method: Survey
+- Survey Type: Repeated
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Mentor Research Overview](https://github.com/hackforla/internship/wiki/Mentor-Research-Overview)
