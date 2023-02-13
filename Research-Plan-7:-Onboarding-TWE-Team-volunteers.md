@@ -2,6 +2,11 @@
 
 ## Research Date: 
 - This research plan was not completed in time. No data was collected during IS22.
+- Research Year: 
+- Participant Type: TWE Team Members
+  - Participant Type Abbreviation: TWETM 
+  - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
+- Interview Type: Intake
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [TWE team member (volunteer)](https://github.com/hackforla/internship/wiki/TWE-Volunteers-Research-Overview)
