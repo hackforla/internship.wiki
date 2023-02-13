@@ -2,6 +2,11 @@
 
 ## Research Date: 
 This research can happen any time during the calendar year.
+- Research Year: 2021
+- Participant Type: Hack for LA Volunteers
+  - Participant Type Abbreviation: HfLAV 
+  - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
+- Interview Type: 
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
