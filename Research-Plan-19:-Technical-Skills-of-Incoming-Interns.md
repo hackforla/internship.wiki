@@ -1,6 +1,11 @@
 # Technical Skills of Incoming Interns
 
 ## Research Date: 
+- Research Year: 
+- Participant Type: Interns
+  - Participant Type Abbreviation: I
+  - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
+- Interview Type: Research plan needs to be made, therefore no research methods have been decided.
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
