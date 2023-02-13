@@ -2,15 +2,16 @@
 This page will house all the research done by the Internship team.  It's currently a work in progress; help us get all the current research onto the wiki
 
 ## Research Documents by overview type
-1. [Mentor](Mentor-Research-Overview)
-2. [Intern](Intern-Research-Overview)
-3. [TWE team member (volunteer)](TWE-Volunteers-Research-Overview)
-4. [HfLA team member](Other-HfLA-Team-Research-Overview)
-   - mostly HfLA Website Volunteers for engineers interns (leads, and other volunteers)
-   - all HfLA teams for Project Management interns (Product Managers)
+1. [Mentor](Mentor-Research-Overview) (Mentors' Abbreviation: M)
+2. [Intern](Intern-Research-Overview) (Interns' Abbreviation: I)
+3. [TWE team member (volunteer)](TWE-Volunteers-Research-Overview) (TWE Team Members' Abbreviation: TWETM)
+4. [HfLA team member](Other-HfLA-Team-Research-Overview) 
+   - mostly HfLA Website Volunteers for engineers interns (leads, and other volunteers) (HfLA Website Team Members' Abbreviation: HfLAWTM)
+   - all HfLA teams for Project Management interns (Product Managers) (HfLA Volunteers' Abbreviation: HfLAV)
 5. [Other](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
-6. [Partners]
-7. [Guardians]
+   - [Partners]  (Partners' Abbreviation: P)
+   - [Guardians]  (Guardians' Abbreviation: G)
+   - [Other] / [All] /* Q: do we need to add Other and All to this overview type?*/ 
 
 ## Research Documents by each plan
 
