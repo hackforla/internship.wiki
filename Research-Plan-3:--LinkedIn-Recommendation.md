@@ -1,6 +1,11 @@
 # Research Plan 3:  LinkedIn Recommendation
 
 ## Research Date: 
+- Research Year: 2021 
+- Participant Type: Hack for LA Volunteers
+  - Participant Type Abbreviation: HfLAV
+  - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
+- Interview Type:
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: [Other Research Overview](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
