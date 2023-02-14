@@ -21,7 +21,7 @@
 * Mentors
 
 ### Methods
-- Survey
+- Survey: https://docs.google.com/forms/d/1mZ8ZMtRbfqBa2_x_YhtOxnJCvZpfMu3VQyynGURv2io/edit
 
 ## Current Status
 
