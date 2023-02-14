@@ -38,7 +38,6 @@
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
-- 
 
 ### Interview recordings & Transcripts
 
