@@ -21,6 +21,7 @@
 * Mentors
 
 ### Methods
+- Survey
 
 ## Current Status
 
@@ -37,6 +38,7 @@
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
+- 
 
 ### Interview recordings & Transcripts
 
@@ -44,7 +46,9 @@
 
 ### Presentation of Findings	
 
-### Action Items Spreadsheet
+### Action Items
+- Research plan needs to be created
+
 
 ---
 ### Related Wiki Pages
