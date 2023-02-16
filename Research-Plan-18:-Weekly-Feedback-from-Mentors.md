@@ -16,6 +16,7 @@
 ### Question
 
 ### Purpose
+- To baseline their (mentors') experience quantitatively and qualitative
 
 ### Participant Type
 * Mentors
@@ -24,6 +25,7 @@
 - Survey: https://docs.google.com/forms/d/1mZ8ZMtRbfqBa2_x_YhtOxnJCvZpfMu3VQyynGURv2io/edit
 
 ## Current Status
+- On pause
 
 ## All Issues
 - Label: [Research: RP018](https://github.com/hackforla/internship/labels/Research%3A%20RP018)
