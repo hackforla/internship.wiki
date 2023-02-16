@@ -1,7 +1,7 @@
 ## Where are in the design process:
 
 ### Brand book
-[Brand Book PDF]
+([Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC32VBuN4QpZCJTI2Pb/view?usp=sharing))
 
 ### Color Palette ([Design System: Color Palette](https://github.com/hackforla/internship/wiki/Design-System:-Palette))
 ![image](https://user-images.githubusercontent.com/37763229/169384495-bdaf196d-535b-47db-baba-893d5bd203e4.png)
