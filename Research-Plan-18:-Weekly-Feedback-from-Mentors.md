@@ -16,7 +16,7 @@
 ### Question
 
 ### Purpose
-- To baseline their (mentors') experience quantitatively and qualitative
+
 
 ### Participant Type
 * Mentors
