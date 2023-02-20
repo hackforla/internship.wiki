@@ -30,6 +30,18 @@
 ## Outstanding task items
 * Develop the research roadmap details
 * Create a full research plan
+* Research Plan (internal)
+* Timeline
+* Forms/Survey/Script
+* emails text (if required)
+* recruitment plan (if required)
+* identification of recruitment channels
+* messaging for each type of channel
+* interest forms
+* selection criteria
+* Consent Plan
+* Research Plan (external) - this is a subset of the internal
+* Consent Form
 
 ## Assets
 ### Google Drive folders
