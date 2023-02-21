@@ -32,9 +32,9 @@
   - [Research Conducted](Research-Process)
 - Cohort 2022 (second cohort - currently forming)
   - [2022 Internship Cohort Program Overview](https://github.com/hackforla/internship/wiki/The-2022-Internship-Program-Process-Overview)
-- [TWE Team Members Research Plans and Goals]
+- [TWE Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/TWE-Team-Member-Research-Plans-and-Goals)
 - [Other HfLA Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Member-Research-Plans-and-Goals)
-
+- [Other HfLA Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-Research-Plans-and-Goals)
 
 ***
 
