@@ -24,7 +24,7 @@
 * Mentors
 
 ### Methods
-- Survey: https://docs.google.com/forms/d/1mZ8ZMtRbfqBa2_x_YhtOxnJCvZpfMu3VQyynGURv2io/edit
+- [Survey](https://docs.google.com/forms/d/1mZ8ZMtRbfqBa2_x_YhtOxnJCvZpfMu3VQyynGURv2io/edit) _It was supposed to be a weekly survey, but it was conducted only once due to limit of bandwidth._
 
 ## Current Status
 - The mentorship program research team has decided not to do an intake interview during their initial meetings for the year 2022.
