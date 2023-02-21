@@ -1,4 +1,4 @@
-### Mentor Research Plans & Goals
+### Other HfLA Team Member Research Plans & Goals
 
 Below we have detailed all of the research we intend to perform during the 2022 TWE Internship. 
 
