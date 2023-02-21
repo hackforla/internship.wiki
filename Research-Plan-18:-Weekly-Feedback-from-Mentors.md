@@ -51,7 +51,10 @@
 
 ### Action Items
 - Research plan needs to be created
-
+- Create a timeline
+- Create a consent form
+- Collect data
+- Analyze quantitative and qualitative data separately
 
 ---
 ### Related Wiki Pages
