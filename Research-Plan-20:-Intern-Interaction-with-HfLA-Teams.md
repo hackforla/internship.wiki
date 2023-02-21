@@ -2,7 +2,7 @@
 
 ## Research Date: 
 Fall 2022 (Didn't happen in 2022)
-* Research Year: 2022 since the research plan was started in 2022
+- Research Year: 2022 since the research plan was started in 2022
 - Participant Type: Hack for LA Website Team Members
   - Participant Type Abbreviation: HfLAWTM
   - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
