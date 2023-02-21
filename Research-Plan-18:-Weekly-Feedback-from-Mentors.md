@@ -14,6 +14,8 @@
 ## Summary of Research 
 
 ### Question
+- To baseline their experience quantitatively and qualitative
+
 
 ### Purpose
 
