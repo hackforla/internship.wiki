@@ -6,3 +6,7 @@ Read our project overview (this wiki is public facing, so you are seeing what pe
 
 Review the [current project one sheet](https://docs.google.com/document/d/e/2PACX-1vSwDrxc8ATuJbQJH9tdbEualorlN1DU4MUIge3RvuokSmGNhggxpkR7CIdDyxm1Vv1M7x-h_uLPIuYi/pub) to see the project history and future goals
 
+Review the [Markdown guide](https://www.markdownguide.org/basic-syntax/)
+
+If you haven't used 1Password read this guide [Guide: Log into a Google Account with 2-Step Verification Using 1Password](https://docs.google.com/document/d/1hL3gYqoV6EWl4bUa2VYLgq0N__CjTvSw4Da2M4x2Hxk/edit)
+
