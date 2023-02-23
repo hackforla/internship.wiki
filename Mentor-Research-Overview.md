@@ -3,8 +3,7 @@
 * [TWE: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
 #### Mentor Research Plans and Goals (public page)
-* [Mentor Research Plans and Goals](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
-* [Research Plans and Goals Chart: Mentor](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
+* [Research Plans and Goals Chart: M](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
 
 #### Individual research plans
 * [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
