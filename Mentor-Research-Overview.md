@@ -4,6 +4,7 @@
 
 #### Mentor Research Plans and Goals (public page)
 * [Mentor Research Plans and Goals](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
+* [Research Plans and Goals Chart](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
 
 #### Individual research plans
 * [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
