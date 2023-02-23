@@ -1,4 +1,5 @@
-### TWE Volunteers Research assets
+### TWE Team Members (Volunteers)  Research assets
+(Abbreviation: TWETM)
 
 #### Roadmap
 * [Research Roadmap: TWETM](https://docs.google.com/document/d/1BLQSqhIB2cN8jGywxICT0hf6vEV1ltcAIhTTetsRQ_k/edit?usp=sharing) work-in-progress
