@@ -2,7 +2,7 @@
 
 #### Roadmap
 * [TWE: Research Roadmap: Interns](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit?usp=sharing)
-
+* [Research Plans & Goals Chart: Interns](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals)
 #### Individual research plans
 * [Research Plan 1 - IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 * [Research Plan 6 - Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
