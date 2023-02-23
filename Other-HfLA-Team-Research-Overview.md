@@ -7,7 +7,7 @@ The interns interacted with Hack for LA Volunteers (HFLAV)
 
 #### Roadmap
 * [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) (_Work-in-Progress_)
-* [Research Plans and Goals Chart: HfLAV]()
+* [Research Plans and Goals Chart: HfLAV](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Member-Research-Plans-and-Goals)
 
 #### Other Hack for LA Team Member Research Plans and Goals (public page)
 * [Other Hack for LA Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Member-Research-Plans-and-Goals)
