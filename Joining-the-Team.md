@@ -1,6 +1,6 @@
 ### Introduction
 
-Welcome to the internship team overview! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the internship team.  This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
