@@ -1,7 +1,6 @@
 # Research Plan 20: Intern Interaction with HfLA Teams
 
-## Research Date: 
-Fall 2022 (Didn't happen in 2022)
+## Proposed Research Agenda: 
 - Research Year: 2022 since the research plan was started in 2022
 - Participant Type: Hack for LA Website Team Members
   - Participant Type Abbreviation: HfLAWTM
