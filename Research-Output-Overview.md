@@ -5,7 +5,7 @@ This page will house all the research done by the Internship team.  It's current
 1. [Mentor](Mentor-Research-Overview) (Mentors' Abbreviation: M)
 2. [Intern](Intern-Research-Overview) (Interns' Abbreviation: I)
 3. [TWE team member (volunteer)](TWE-Volunteers-Research-Overview) (TWE Team Members' Abbreviation: TWETM)
-4. [HfLA volunteers(Other-HfLA-Team-Research-Overview) (HFLAV) - inclusive of the subset of Hack for LA Website Team Members (HfLAWTM)
+4. [HfLA volunteers](Other-HfLA-Team-Research-Overview) (HFLAV) - inclusive of the subset of Hack for LA Website Team Members (HfLAWTM)
 5. [Other](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
    - [Partners]  (Partners' Abbreviation: P)
    - [Guardians]  (Guardians' Abbreviation: G)
