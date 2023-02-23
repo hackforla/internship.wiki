@@ -48,6 +48,8 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
 - Label: [Research: RP006](https://github.com/hackforla/internship/labels/Research%3A%20RP006)
 
 ## Outstanding task items
+- find the internal research plan doc
+- reconcile the work in progress document with the research plan document
 - Data Analysis
 - Data Presentation
 
@@ -58,7 +60,7 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
 
 ### Research Plan (including Audience Identification documentation)
 - [TWE–Research–IS22 Total Research Plan Overview- WIP](https://docs.google.com/document/d/1IrxRUvIUtR-v6EJLQIczfgs6QA3aAfvUIO-lCZDNmd0/edit)
-- [TWE Intern Intake Interview Research Plan Goals and Questions](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview)
+- [TWE Intern Intake Interview Research Plan Goals and Questions](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview) - this is probably the external version
 ### Scripts
 - [TWE RP6 Intern Intake Interview Script/Form](https://docs.google.com/forms/d/17MC9FRH3ToYvM4BFEZGxJHdOVAl1CeJw96xQpqSCLG8/edit)
 - [TWE RP6 Intern Intake Interview Upload Form](https://docs.google.com/forms/d/e/1FAIpQLSfZ-SJAPQQECS_fH3AhDydAc06OpXu6JwjHfSuH6mpupiKb6A/viewform)
