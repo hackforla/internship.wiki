@@ -3,7 +3,9 @@
 
 #### Roadmap
 * [TWE: Research Roadmap: Other](https://docs.google.com/document/d/1j0FOrYd6eyoSb3u8Ek0QDZeFq9_9Qecz8JtUG021ZoA/edit#)
-* [Research Plans and Goals: Other](https://github.com/hackforla/internship/wiki/Other-Research-Plans-and-Goals)
+
+#### Other Research Plans and Goals (public page)
+* [Research Plans and Goals Chart: Other](https://github.com/hackforla/internship/wiki/Other-Research-Plans-and-Goals)
 
 #### Individual research plans
 * [Research Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
