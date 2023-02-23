@@ -1,4 +1,4 @@
-### Other: HfLA Volunteers Research assets
+### HfLA Volunteers Research assets
 
 #### Note:
 The interns interacted with Hack for LA Volunteers (HFLAV)
