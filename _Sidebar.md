@@ -22,7 +22,7 @@
 
 ### HfLA Volunteers
 - [Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Volunteers)
-- [Research Plans and Goals]()
+- [Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Member-Research-Plans-and-Goals)
 
 ### TWE Team Members
 (People making the internship program happen)
@@ -34,11 +34,10 @@
   - [2021 Internship Cohort Program Overview](The-2021-Internship-Program-Process-Overview)
   - [LinkedIn Workshops](LinkedIn-Process)
   - [Research Conducted](Research-Process)
-- Cohort 2022 (second cohort - currently forming)
+- Cohort 2022 (second cohort)
   - [2022 Internship Cohort Program Overview](https://github.com/hackforla/internship/wiki/The-2022-Internship-Program-Process-Overview)
-- [TWE Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/TWE-Team-Member-Research-Plans-and-Goals)
-- [Other HfLA Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Member-Research-Plans-and-Goals)
-- [Other Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-Research-Plans-and-Goals)
+  - [TWE Team Member Research Plans and Goals](https://github.com/hackforla/internship/wiki/TWE-Team-Member-Research-Plans-and-Goals)
+
 
 ***
 
