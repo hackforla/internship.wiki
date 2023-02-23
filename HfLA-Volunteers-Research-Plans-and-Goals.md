@@ -1,4 +1,4 @@
-### Other HfLA Team Member Research Plans & Goals
+### HfLA Volunteers Research Plans & Goals (including HfLA Website Team Members)
 
 Below we have detailed all of the research we intend to perform during the 2022 TWE Internship. 
 
