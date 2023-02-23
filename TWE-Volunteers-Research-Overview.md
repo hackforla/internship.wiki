@@ -1,7 +1,8 @@
 ### TWE Volunteers Research assets
 
 #### Roadmap
-* [TWE: Research Roadmap: TWE Team Volunteers](https://docs.google.com/document/d/1BLQSqhIB2cN8jGywxICT0hf6vEV1ltcAIhTTetsRQ_k/edit?usp=sharing) work-in-progress
+* [Research Roadmap: TWETM](https://docs.google.com/document/d/1BLQSqhIB2cN8jGywxICT0hf6vEV1ltcAIhTTetsRQ_k/edit?usp=sharing) work-in-progress
+* [Research Plans and Goals: TWETM](https://github.com/hackforla/internship/wiki/TWE-Team-Member-Research-Plans-and-Goals)
 
 #### Individual research plans
 * [Research Plan 7: Onboarding TWE team volunteers](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-TWE-Team-volunteers)
