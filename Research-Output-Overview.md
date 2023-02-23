@@ -2,14 +2,13 @@
 This page will house all the research done by the Internship team.  It's currently a work in progress; help us get all the current research onto the wiki
 
 ## Research Documents by overview type
-1. [Mentor](Mentor-Research-Overview) (Mentors' Abbreviation: M)
-2. [Intern](Intern-Research-Overview) (Interns' Abbreviation: I)
-3. [TWE team member (volunteer)](TWE-Volunteers-Research-Overview) (TWE Team Members' Abbreviation: TWETM)
-4. [HfLA volunteers](Other-HfLA-Team-Research-Overview) (HFLAV) - inclusive of the subset of Hack for LA Website Team Members (HfLAWTM)
+1. [Mentor](Mentor-Research-Overview) (Abbreviation: M)
+2. [Intern](Intern-Research-Overview) (Abbreviation: I)
+3. [TWE team member (volunteer)](TWE-Volunteers-Research-Overview) (Abbreviation: TWETM)
+4. [HfLA volunteers](Other-HfLA-Team-Research-Overview) (Abbreviation: HFLAV) - inclusive of the subset of Hack for LA Website Team Members (Abbreviation: HfLAWTM)
 5. [Other](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
-   - [Partners]  (Partners' Abbreviation: P)
-   - [Guardians]  (Guardians' Abbreviation: G)
-   - [Other] / [All] /* Q: do we need to add Other and All to this overview type?*/ 
+   - [Partners]  (Abbreviation: P)
+   - [Guardians]  (Abbreviation: G)
 
 ## Research Documents by each plan
 
