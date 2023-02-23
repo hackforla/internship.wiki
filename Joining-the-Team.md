@@ -26,10 +26,30 @@ Welcome to the internship team.  This guide will help get you up to speed on wha
 - Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
 - Follow these guidelines
   1. Items in the prioritized backlog column are not assigned yet
-  2. Items that are assigned should be in the In progress column
-  3. Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
-  4. Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
-  5. If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment).  Please do not assign the person you need help from to the issue.  _This is how Bonnie got assigned to 100 issues. 💀_
+  1. Items that are assigned should be in the In progress column
+  1. Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
+  1. Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
+  1. If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment).  Please do not assign the person you need help from to the issue.  _This is how Bonnie got assigned to 100 issues. 💀_
+  1. Provide weekly updates (in comments at the bottom of your issue) using this template
+     ```
+     Please provide update
+     1. Progress: 
+     2. Blockers: 
+     3. Availability:
+     4. ETA: 
+     5. Pictures (if necessary): 
+     ```
+     <details>
+     <summary>How to fill out the template</summary>
+   
+     Please provide update
+     Progress: "What is the current status of your project? What have you completed and what is left to do?"
+     Blockers: "Difficulties or errors encountered."
+     Availability: "How much time will you have this week to work on this issue?"
+     ETA: "When do you expect this issue to be completed?"
+     Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
+     </details>
+  1. Review your notes with the team at team meetings.
 
 ### Role
 - [Research](Research)
