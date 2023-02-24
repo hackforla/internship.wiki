@@ -1,4 +1,6 @@
 ### All Mentor Research assets
+(Abbreviation: M) 
+
 #### Roadmap
 * [TWE: Research Roadmap: Mentor](https://docs.google.com/document/d/1ywAYj0NMXQy53kVuEOmtVUdvGy51HqT67xak0EJrFXE/)
 
