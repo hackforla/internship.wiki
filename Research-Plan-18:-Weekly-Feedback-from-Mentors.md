@@ -33,6 +33,11 @@
 - Label: [Research: RP018](https://github.com/hackforla/internship/labels/Research%3A%20RP018)
 
 ## Outstanding task items
+- Research plan needs to be created
+- Create a timeline
+- Create a consent form
+- Collect data
+- Analyze quantitative and qualitative data separately
 
 ## Assets
 ### Google Drive folders
@@ -49,12 +54,7 @@
 
 ### Presentation of Findings	
 
-### Action Items
-- Research plan needs to be created
-- Create a timeline
-- Create a consent form
-- Collect data
-- Analyze quantitative and qualitative data separately
+### Action Items spreadsheet
 
 ---
 ### Related Wiki Pages
