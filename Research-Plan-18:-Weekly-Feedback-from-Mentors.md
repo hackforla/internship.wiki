@@ -1,6 +1,6 @@
 # Weekly Feedback from Mentors
 
-## Research Date: 
+## Proposed Research Agenda: 
 - Research Year: 2022 
 - Participant Type: Mentor
   - Participant Type Abbreviation: M 
