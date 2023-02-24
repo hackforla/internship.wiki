@@ -1,7 +1,7 @@
 ### HfLA Volunteers Research assets
 
 #### Note:
-The interns interacted with Hack for LA Volunteers (HFLAV)
+The interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV)
 - engineering interns went to the website team where they interacted with HfLA Website Team Members (Abbreviation: HfLAWTM)
 - all Project Management interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV) on the Product-Management Community of Practice
 
