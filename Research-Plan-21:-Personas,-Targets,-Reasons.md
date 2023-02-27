@@ -1,7 +1,7 @@
 # Personas, Targets, Reasons
 
-## Research Date: 
-- Research Year: 
+## Proposed Research Agenda: 
+- Research Year: 2022
 - Participant Type: 
   - Participant Type Abbreviation: 
   - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
