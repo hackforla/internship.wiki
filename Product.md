@@ -10,3 +10,12 @@ Review the [Markdown guide](https://www.markdownguide.org/basic-syntax/) to lear
 
 If you haven't used 1Password read this guide to set up your Hackforla Google Chrome user profile [Guide: Log into a Google Account with 2-Step Verification Using 1Password](https://docs.google.com/document/d/1hL3gYqoV6EWl4bUa2VYLgq0N__CjTvSw4Da2M4x2Hxk/edit)
 
+Review the [Getting Started Guide](https://github.com/hackforla/product-management/wiki#product)
+
+To add dropdown text to comment or issue
+<details>
+<summary>text here</summary>
+
+insert content here (leaving a space after summary)
+</details>
+
