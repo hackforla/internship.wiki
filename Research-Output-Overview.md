@@ -13,9 +13,13 @@ This page will house all the research done by the Internship team.  It's current
 ## Research Documents by each plan
 
 ### WIKI audit
+- [Research Plan 18: Weekly Feedback from Mentors](https://github.com/hackforla/internship/wiki/Research-Plan-18:-Weekly-Feedback-from-Mentors)
+- [Research Plan 19: Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 
 ### Setup
 - [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
+- [Research Plan 16: Intern Productivity Dashboard Survey](https://github.com/hackforla/internship/wiki/Research-Plan-16:-Intern-Productivity-Dashboard-Survey)
+- [Research Plan 17: Productivity Dashboard Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Productivity-Dashboard-Interviews)
 
 ### Interview prep
 
