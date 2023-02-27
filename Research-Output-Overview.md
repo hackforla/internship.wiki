@@ -21,6 +21,7 @@ This page will house all the research done by the Internship team.  It's current
 ### Interviews
 
 ### Data collection and preprocessing
+- [Research Plan 12: Intern Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-12:-Intern-Exit-Interviews)
 
 ### Data analysis and synthesis
 
