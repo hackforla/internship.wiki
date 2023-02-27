@@ -15,6 +15,7 @@ This page will house all the research done by the Internship team.  It's current
 ### WIKI audit
 
 ### Setup
+- [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
 
 ### Interview prep
 
@@ -23,6 +24,7 @@ This page will house all the research done by the Internship team.  It's current
 ### Data collection and preprocessing
 - [Research Plan 12: Intern Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-12:-Intern-Exit-Interviews)
 - [Research Plan 13: Mentor Intake Survey](https://github.com/hackforla/internship/wiki/Research-Plan-13:-Mentor-Intake-Survey)
+- [Research Plan 14: Mentor Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews)
 
 ### Data analysis and synthesis
 
