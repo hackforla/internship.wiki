@@ -36,12 +36,13 @@ The purpose of this study is to understand:
 We conducted Zoom interviews with interns, which will consist of a combination of qualitative and quantitative responses.  They were video recorded and transcribed, as well as recorded in a Google Sheets questionnaire. 
 
 ## Current Status
-In-Progress
+In-Progress. The data collection was done. Data needs to be transcribed, cleaned, and analyzed.  
 
 ## All Issues
 - Label: [Research: RP012](https://github.com/hackforla/internship/labels/Research%3A%20RP012)
 
 ## Outstanding task items
+- Transcribe data
 - Analyze data
 - Present results (slide deck)
 
