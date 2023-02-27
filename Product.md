@@ -12,10 +12,5 @@ If you haven't used 1Password read this guide to set up your Hackforla Google Ch
 
 Review the [Getting Started Guide](https://github.com/hackforla/product-management/wiki#product)
 
-To add dropdown text to comment or issue
-<details>
-<summary>text here</summary>
-
-insert content here (leaving a space after summary)
-</details>
+Issues update template (https://github.com/hackforla/admin/wiki/GitHub---Saved-Replies)
 
