@@ -12,5 +12,5 @@ If you haven't used 1Password read this guide to set up your Hackforla Google Ch
 
 Review the [Getting Started Guide](https://github.com/hackforla/product-management/wiki#product)
 
-Issues update template (https://github.com/hackforla/admin/wiki/GitHub---Saved-Replies)
+[Issues update template](https://github.com/hackforla/admin/wiki/GitHub---Saved-Replies)
 
