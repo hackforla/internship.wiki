@@ -53,7 +53,9 @@ A pre-post survey will encompass the following:
 - Label: [Research: RP013](https://github.com/hackforla/internship/labels/Research%3A%20RP013)
 
 ## Outstanding task items
-* None
+* Data preprocessing
+* Data analysis and reporting
+* Presentation deck
 
 ## Assets
 ### Google Drive folders
