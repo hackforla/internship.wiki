@@ -22,7 +22,7 @@
 
 ### HfLA Volunteers
 - [Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Volunteers)
-- [Research Plans and Goals](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Member-Research-Plans-and-Goals)
+- [Research Plans and Goals](https://github.com/hackforla/internship/wiki/HfLA-Volunteers-Research-Plans-and-Goals)
 
 ### TWE Team Members
 (People making the internship program happen)
