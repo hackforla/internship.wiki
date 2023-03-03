@@ -1,4 +1,4 @@
-Product Manager
+##Product Manager
 
 Welcome to the team.  Here are some resources to get you started.  Don't forget to ask questions and add to this onboarding for product.
 
@@ -15,4 +15,7 @@ If you haven't used 1Password read this guide to set up your Hackforla Google Ch
 Review the [Getting Started Guide](https://github.com/hackforla/product-management/wiki#product)
 
 [Issues update template](https://github.com/hackforla/admin/wiki/GitHub---Saved-Replies)
+
+### Product Manager Duties and Responsibilities
+
 
