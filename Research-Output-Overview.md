@@ -24,7 +24,7 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 19: Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 - [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
 
-#### Setup 2022
+#### Setup
 - [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 - [Research Plan 17: Productivity Dashboard Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Productivity-Dashboard-Interviews)
 - [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
