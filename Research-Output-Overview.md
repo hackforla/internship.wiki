@@ -20,7 +20,8 @@ This page will house all the research done by the Internship team.  It's current
 - [Research Plan 19: Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 - [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
 
-### Setup
+### Setup 2022
+- [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 - [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
 - [Research Plan 16: Intern Productivity Dashboard Survey](https://github.com/hackforla/internship/wiki/Research-Plan-16:-Intern-Productivity-Dashboard-Survey)
 - [Research Plan 17: Productivity Dashboard Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Productivity-Dashboard-Interviews)
@@ -40,6 +41,15 @@ This page will house all the research done by the Internship team.  It's current
 
 ### Reporting and dissemination
 
+#### 2024
+### WIKI
+### Setup
+- [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
+### Interview Prep
+### Interviews
+### Data collection and preprocessing
+### Data analysis and synthesis
+### Reporting and dissemination
 
 ---
 #### Research plans to be sorted into above
