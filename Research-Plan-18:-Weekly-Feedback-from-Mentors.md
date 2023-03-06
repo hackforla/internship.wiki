@@ -37,6 +37,7 @@
 - Create a timeline
 - Create a consent form
 - Collect data
+- Update the roadmap with the Analyzation method
 - Analyze quantitative and qualitative data separately
 
 ## Assets
