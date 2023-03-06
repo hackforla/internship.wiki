@@ -10,7 +10,7 @@ This page will house all the research done by the Internship team.  It's current
    - [Partners]  (Abbreviation: P)
    - [Guardians]  (Abbreviation: G)
 
-## Research Documents by each plan
+## Research by where it is in the process
 
 ### WIKI audit
 - [Research Plan 18: Weekly Feedback from Mentors](https://github.com/hackforla/internship/wiki/Research-Plan-18:-Weekly-Feedback-from-Mentors)
