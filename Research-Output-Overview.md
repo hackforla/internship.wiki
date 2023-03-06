@@ -1,7 +1,6 @@
 # Research Output Overview
 This page will house all the research done by the Internship team.  It's currently a work in progress; help us get all the current research onto the wiki
 
----
 ## Research Documents by overview type
 1. [Mentor](Mentor-Research-Overview) (Abbreviation: M)
 2. [Intern](Intern-Research-Overview) (Abbreviation: I)
@@ -11,15 +10,15 @@ This page will house all the research done by the Internship team.  It's current
    - [Partners]  (Abbreviation: P)
    - [Guardians]  (Abbreviation: G)
 
----
 ## Research Plan By Process 
 - [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
 - [Future Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
 
 ## Research by Plan #
 - [Research Plans, sorted by number](https://github.com/hackforla/internship/wiki/Research:-Plans:-by-Number)
----
-### Consent Process
+
+
+## Consent Process
 - [Hack for LA Internship Program Disclosure - Reply requested](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo)
 - [Hack for LA Internship Program Additional Disclosure - Reply requested](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8)
 - Consent form 1 edit | view
@@ -27,8 +26,7 @@ This page will house all the research done by the Internship team.  It's current
 - Consent form 2 edit | view
   - Response Sheet
 
----
-### Issue Links
+## Issue Links
 - [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
 
 ---
