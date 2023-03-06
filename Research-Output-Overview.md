@@ -57,6 +57,7 @@ This page will house all the research done by the Internship team.  It's current
 - Consent form 2 edit | view
   - Response Sheet
 
+---
 ### Issue Links
 - [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
 
