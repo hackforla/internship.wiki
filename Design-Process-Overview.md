@@ -1,14 +1,15 @@
 ## Where are in the design process:
 
 ### Brand book
-([Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC32VBuN4QpZCJTI2Pb/view?usp=sharing))
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464046-7aeb4864-f23b-4507-8f8b-6e97c542719f.jpg"> 
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464743-a5ecf709-53cd-44e0-b8a6-f6cf5b0ebfb5.jpg">
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464757-e64819d8-3400-4c0b-9695-de060e7ea075.jpg">
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464766-1ba38296-4d6b-4d72-a8c7-84c4873d4a1b.jpg">
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464786-81d698e7-5aee-4d68-9fcd-f66c4ab957e6.jpg">
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464775-02aa482c-a079-4a42-8e91-7e3db96f154d.jpg">
-* <img width="400" src="https://user-images.githubusercontent.com/98731489/219464793-f01a9959-f5c0-4869-9b38-65c1fcefe44f.jpg">
+View the Brand [Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC32VBuN4QpZCJTI2Pb/view?usp=sharing) to see full size 
+
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464046-7aeb4864-f23b-4507-8f8b-6e97c542719f.jpg"> 
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464743-a5ecf709-53cd-44e0-b8a6-f6cf5b0ebfb5.jpg">
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464757-e64819d8-3400-4c0b-9695-de060e7ea075.jpg">
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464766-1ba38296-4d6b-4d72-a8c7-84c4873d4a1b.jpg">
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464786-81d698e7-5aee-4d68-9fcd-f66c4ab957e6.jpg">
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464775-02aa482c-a079-4a42-8e91-7e3db96f154d.jpg">
+<img width="100" src="https://user-images.githubusercontent.com/98731489/219464793-f01a9959-f5c0-4869-9b38-65c1fcefe44f.jpg">
 
 
 ### Color Palette ([Design System: Color Palette](https://github.com/hackforla/internship/wiki/Design-System:-Palette))
