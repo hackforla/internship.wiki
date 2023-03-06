@@ -27,7 +27,7 @@ The interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV)
 - [Participant Type: HfLA Team member](https://github.com/hackforla/internship/labels/Participant%20Type%3A%20HfLA%20Team%20member)
 
 ### Google Drive folder
-- [HfLA Team Member](https://drive.google.com/drive/folders/10hqcOE54U71UZd_Vtu4WPsXSopXZnDdk?usp=share_link)
+- [HfLA Volunteers](https://drive.google.com/drive/folders/10hqcOE54U71UZd_Vtu4WPsXSopXZnDdk?usp=share_link)
 ---
 Related Wiki Pages
 * [Research Home page](https://github.com/hackforla/internship/wiki/Research)
