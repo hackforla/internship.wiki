@@ -37,7 +37,11 @@ Interviews
 * Write a research plan (internal and external) based upon single interview conducted in 2022
 * Review research plan alignment with intern research roadmap
 * Construct timeline for completion
-* Locate consent form for the single interview
+* Data de-identification
+* Data analysis
+* Data synthesis 
+* Presentation
+Note: The participant's consent was obtained during the interview since it was a single interview and the participant was over 18. No formal consent document was created for this research plan in 2022.
 
 ## Assets
 ### Google Drive folders
