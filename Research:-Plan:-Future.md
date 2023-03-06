@@ -27,10 +27,10 @@ none currently
 - [Research Plan 5: Brand / website Audience Alignment](https://github.com/hackforla/internship/wiki/Research-Plan-5:-Brand---website-Audience-Alignment)
 
 ### Interviews
-- [Research Plan 11: Weekly LinkedIn Workshop Survey](https://github.com/hackforla/internship/wiki/Research-Plan-11:-Weekly-Intern-LinkedIn-Workshop-Survey)
+none currently
 
 ### Data collection and preprocessing
-none currently
+- [Research Plan 11: Weekly LinkedIn Workshop Survey](https://github.com/hackforla/internship/wiki/Research-Plan-11:-Weekly-Intern-LinkedIn-Workshop-Survey)
 
 ### Data analysis and synthesis
 none currently
