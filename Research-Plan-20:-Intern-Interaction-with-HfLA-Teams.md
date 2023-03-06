@@ -8,7 +8,7 @@
 - Interview Type: Exit
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Roadmap Wiki page: [Other HfLA Team Research Overview](https://github.com/hackforla/internship/wiki/Other-HfLA-Team-Research-Overview)
+- Roadmap Wiki page: [HfLA Volunteers Research Overview](https://github.com/hackforla/internship/wiki/HfLA-Volunteers-Research-Overview)
 - Roadmap document: [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) -(WIP as of 2022-08-31)
 
 ## Summary of Research 
