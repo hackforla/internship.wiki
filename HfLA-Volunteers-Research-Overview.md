@@ -6,7 +6,7 @@ The interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV)
 - all Project Management interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV) on the Product-Management Community of Practice
 
 #### Roadmap
-* [Research Roadmap: Other HfLA Team](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) (_Work-in-Progress_)
+* [Research Roadmap: HfLA Volunteers](https://docs.google.com/document/d/1fVOsbi4yZqxMMguIsC3dOFxRkpoBImNbDCG53wxLn7Q/edit?usp=sharing) (_Work-in-Progress_)
 
 #### HfLA Volunteers Research Plans and Goals (public page)
 * [Research Plans and Goals Chart: HfLAV](https://github.com/hackforla/internship/wiki/HfLA-Volunteers-Research-Plans-and-Goals) - including the research conducted on the subset of Hack for LA Website Team Members (Abbreviation: HfLAWTM)
