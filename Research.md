@@ -1,5 +1,5 @@
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
-  - [Research Documents by overview type](https://github.com/hackforla/internship/wiki/Research-Output-Overview#research-documents-by-overview-type)
+  - [Research Overviews by: [Participant type](https://github.com/hackforla/internship/wiki/Research-Output-Overview#research-documents-by-overview-type)
   - Research Plan by Process: [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
   - Research Plan by Process: [Future Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
   - [All Research Plans](https://github.com/hackforla/internship/wiki/Research:-Plans:-by-Number) - sorted by number
