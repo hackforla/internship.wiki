@@ -19,7 +19,6 @@ none currently
 - [Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
 - [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
 - [Research Plan 16: Intern Productivity Dashboard Survey](https://github.com/hackforla/internship/wiki/Research-Plan-16:-Intern-Productivity-Dashboard-Survey)
-- [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
 - [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention](https://github.com/hackforla/internship/wiki/Research-Plan-4:-Hypothesis:-HfLA-Internship-leads-to-stem-retention)
 - [Research Plan 7: Onboarding TWE team volunteers](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-TWE-Team-volunteers)
 ### Interview Prep
