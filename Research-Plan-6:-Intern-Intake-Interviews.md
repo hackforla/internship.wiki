@@ -48,10 +48,18 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
 - Label: [Research: RP006](https://github.com/hackforla/internship/labels/Research%3A%20RP006)
 
 ## Outstanding task items
-- find the internal research plan doc
-- reconcile the work in progress document with the research plan document
+- Setup
+  - Research Plan
+    - find the internal research plan doc
+    - reconcile the work in progress document with the research plan document
+ - Roadmap
+    - update Roadmap with Data Analysis type (Rapid qualitative analysis)
+- Interview Prep
+  - Roll Call & Session table setup
+- Data De-dentification
 - Data Analysis
 - Data Presentation
+- Updating this wiki page
 
 ## Assets
 ### Google Drive folders
