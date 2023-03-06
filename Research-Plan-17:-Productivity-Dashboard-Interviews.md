@@ -41,7 +41,7 @@ Interviews
 * Data analysis
 * Data synthesis 
 * Presentation
-* Note: The participant's consent was obtained during the interview since it was a single interview and the participant was over 18. No formal consent document was created for this research plan in 2022.
+* Note: The participant's consent was obtained during the interview since it was a single interview and the participant was over 18. No formal consent document was created for this research plan in 2022. For future research, consent documents need to be created.
 
 ## Assets
 ### Google Drive folders
