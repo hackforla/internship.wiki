@@ -41,36 +41,7 @@ This page will house all the research done by the Internship team.  It's current
 ### Data analysis and synthesis
 
 ### Reporting and dissemination
----
-#### Future Research
-### WIKI
-### Setup
-- [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
-- [Research Plan 10: Weekly Intern Survey Assessing Mentorship](https://github.com/hackforla/internship/wiki/Research-Plan-10:-Weekly-Intern-Survey-Assessing-Mentorship)
-- [Research Plan 15: Mentor Exit Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-15:-Mentor-Exit-Surveys)
-- [Research Plan 16: Intern Productivity Dashboard Survey](https://github.com/hackforla/internship/wiki/Research-Plan-16:-Intern-Productivity-Dashboard-Survey)
-- [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
-- [Research Plan 4: Hypothesis: HfLA Internship leads to stem retention](https://github.com/hackforla/internship/wiki/Research-Plan-4:-Hypothesis:-HfLA-Internship-leads-to-stem-retention)
-- [Research Plan 7: Onboarding TWE team volunteers](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-TWE-Team-volunteers)
-### Interview Prep
-- [Research Plan 3: LinkedIn Recommendation](https://github.com/hackforla/internship/wiki/Research-Plan-3:--LinkedIn-Recommendation)
-- [Research Plan 5: Brand / website Audience Alignment](https://github.com/hackforla/internship/wiki/Research-Plan-5:-Brand---website-Audience-Alignment)
-### Interviews
-- [Research Plan 11: Weekly LinkedIn Workshop Survey](https://github.com/hackforla/internship/wiki/Research-Plan-11:-Weekly-Intern-LinkedIn-Workshop-Survey)
-### Data collection and preprocessing
-### Data analysis and synthesis
-### Reporting and dissemination
 
-#### Research not yet started or issues made
-- [IP: Personas - User Stories and Journeys [Template with examples]](https://docs.google.com/document/d/1B1ZQN4DOkNukcVQefCQpT9AfkUVaIDf1QQQVHf_gFQg/copy) - A list of persons can be found in this document and we will need research plans to be able to create them
-- [TWI: Personas, targets, reasons](https://docs.google.com/spreadsheets/d/1ajLL4MMGVUOE0A3N6UEcLqYjKiT3QRinx9uHAUaDjsA/edit#gid=0)
-- What technical skills did the interns have coming into the internship 
-  - Scale to use for skills assessment: `1-Never heard of it; 2-I've heard of it; 3-I studied it; 4-I've done it; 5-I'm fully fluent in it`
-- TWE Team
-  - PMs
-  - Researchers
-  - BA
-  - Designer
 
 ### Consent Process
 - [Hack for LA Internship Program Disclosure - Reply requested](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo)
@@ -79,6 +50,9 @@ This page will house all the research done by the Internship team.  It's current
   - Response Sheet
 - Consent form 2 edit | view
   - Response Sheet
+
+### Future research
+- [TWE Research not yet started](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
 
 ### Issue Links
 - [All research issues excluding research plans](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
