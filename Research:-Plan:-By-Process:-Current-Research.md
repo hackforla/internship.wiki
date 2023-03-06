@@ -1,0 +1,31 @@
+## Research: Plan: By Process: Current Research
+
+### 2022 Cohort
+#### WIKI audit
+- [Research Plan 18: Weekly Feedback from Mentors](https://github.com/hackforla/internship/wiki/Research-Plan-18:-Weekly-Feedback-from-Mentors)
+- [Research Plan 19: Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
+- [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
+
+#### Setup
+- [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
+- [Research Plan 17: Productivity Dashboard Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Productivity-Dashboard-Interviews)
+- [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
+- [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
+
+#### Interview prep
+
+#### Interviews
+
+#### Data collection and preprocessing
+- [Research Plan 12: Intern Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-12:-Intern-Exit-Interviews)
+- [Research Plan 13: Mentor Intake Survey](https://github.com/hackforla/internship/wiki/Research-Plan-13:-Mentor-Intake-Survey)
+- [Research Plan 14: Mentor Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews)
+- [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
+- [Research Plan 9: Weekly Standup Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-9:--Weekly-Standup-Surveys)
+
+#### Data analysis and synthesis
+
+#### Reporting and dissemination
+
+### Future Cohorts
+- [TWE Research not yet started](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
