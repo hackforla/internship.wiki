@@ -13,7 +13,7 @@ The interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV)
 
 #### Individual research plans
 * [Research Plan 2: Hack for LA Volunteers - Transferrable Skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
-* [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
+* [Research Plan 20: Intern Interaction with HfLA Website Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Website-Team)
 
 **Consent**
 * [Informed Consent Overview]
