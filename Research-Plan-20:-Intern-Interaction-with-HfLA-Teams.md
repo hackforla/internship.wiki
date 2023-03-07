@@ -26,13 +26,13 @@ For the background of the goals of the Internship Program see [Hack for LA Inter
 3. How effective were the interns compared to ordinary HfLA volunteers in their work on the Website team?
 
 ### Purpose
-The purpose of this research is to explore the experiences that HfLA teams had in interacting with interns involved with the TWE Internship Program. These people could include but are not limited to the following:
+The purpose of this research is to explore the experiences that HfLA website team had in interacting with interns involved with the TWE Internship Program. These people could include but are not limited to the following:
   - Tech leads
   - PM
   - Other developers
 
 ### Participant Type
-* HfLA team members
+* HfLA website team members (Abbreviation: HfLAWTM)
 
 ### Methods
 #### Quantitative Analysis
@@ -47,7 +47,7 @@ The purpose of this research is to explore the experiences that HfLA teams had i
             * % contribution of all pull requests during the internship time period (all pull requests)
 
 #### Qualitative Interviews
-   * Semi-structured interviews with the HfLA team members who interacted with the interns (based upon the quantitative data collected).
+   * Semi-structured interviews with the HfLA website team members who interacted with the interns (based upon the quantitative data collected).
 
 ## Current Status
 * We are currently writing the research plan.
