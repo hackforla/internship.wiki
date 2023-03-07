@@ -1,4 +1,4 @@
-# Research Plan 20: Intern Interaction with HfLA Teams
+# Research Plan 20: Intern Interaction with HfLA Website Team
 
 ## Proposed Research Agenda: 
 - Research Year: 2022 since the research plan was started in 2022
@@ -14,7 +14,7 @@
 ## Summary of Research 
 The goal of this research is to conduct generative, exploratory research on the HfLA volunteers who interacted with the interns. 
 
-During the TWE Internship Program 2022, almost all of the interns who worked on a HfLA team worked on the HfLA Website Team. Therefore, the focus of this research will be on researching HfLA Website team volunteers who interacted with the interns.
+During the TWE Internship Program 2022, almost all of the interns who worked on a HfLA team worked on the HfLA Website Team. Therefore, the focus of this research will be on researching HfLA Website team members who interacted with the interns.
 
 For the background of the goals of the Internship Program see [Hack for LA Internship Project Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Internship-Project-Overview).
 
@@ -65,7 +65,7 @@ The purpose of this research is to explore the experiences that HfLA website tea
 
 ## Assets
 ### Google Drive folders
-- Type folder: [HfLA website team member](https://drive.google.com/drive/folders/10hqcOE54U71UZd_Vtu4WPsXSopXZnDdk)
+- Type folder: [HfLA Volunteers](https://drive.google.com/drive/folders/10hqcOE54U71UZd_Vtu4WPsXSopXZnDdk)
 - RP Folder: [RP20](https://drive.google.com/drive/folders/1Mt099BzsWqhBe-y02ReDIEsRHB7vNdWR)
 
 ### Research Plan (including Audience Identification documentation)
