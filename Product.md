@@ -27,17 +27,14 @@ Some that might be included: <br>
  - Setup meeting agendas (_**before meetings**_)
  - Check/respond to questions (**_before meetings_**) <br>
  - Check/respond to questions (**_before meetings_**) <br>
-
  - Weekly issue audit (_weekly_)<br>
  - Review/respond to issues in question/review (_weekly_) <br>
-
  - Respond to blockers/questions OR close completed issues (_as needed)_ <br>
  - Approve new issues (_as needed)_ <br>
  - Test issues (_as needed)_<br>
  - Update program process overview (_as needed)_<br>
  - Onboard/offboard PM team members (and any other team members that don't have a lead) (_as needed)_ <br>
  - Request updates on issues (_as needed)_ <br>
-
  - Update product one-sheet (_annually_) <br>
  - Update product roadmap (_annually_) <br>
 
