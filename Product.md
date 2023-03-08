@@ -24,16 +24,17 @@ Regular PM Duties/Responsibilities:
 * Add who each item is done with (alone, with PM team, etc.)
 
 Some that might be included: <br>
+ - Setup meeting agendas (_**before meetings**_)
+ - Check/respond to questions (**_before meetings_**) <br>
+ - Check/respond to questions (**_before meetings_**) <br>
  - Weekly issue audit (_weekly_)<br>
- - Check/respond to questions (before meetings) <br>
- - Review/respond to issues in question/review (weekly) <br>
+ - Review/respond to issues in question/review (_weekly_) <br>
  - Respond to blockers/questions OR close completed issues <br>
  - Approve new issues <br>
  - Test issues <br>
- - Update product one-sheet (annually)
-update product roadmap (annually)
-setup meeting agendas (before meetings)
-update program process overview
-Onboard/offboard PM team members (and any other team members that don't have a lead) (as needed)
-Request updates on issues
+ - Update product one-sheet (_annually_)
+ - Update product roadmap (_annually_)
+ - Update program process overview
+ - Onboard/offboard PM team members (and any other team members that don't have a lead) (_as needed)_
+ - Request updates on issues
 
