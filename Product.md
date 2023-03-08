@@ -23,13 +23,13 @@ Regular PM Duties/Responsibilities:
 * Label as weekly, before meeting, monthly, as needed, etc.
 * Add who each item is done with (alone, with PM team, etc.)
 
- -Some that might be included: .<br>
-weekly issue audit (weekly)
-check/respond to questions (before meetings)
-review/respond to issues in question/review (weekly)
-respond to blockers/questions OR close completed issues
-approve new issues
-test issues
+ -Some that might be included: <br>
+Weekly issue audit (weekly)<br>
+Check/respond to questions (before meetings) <br>
+Review/respond to issues in question/review (weekly) <br>
+Respond to blockers/questions OR close completed issues <br>
+Approve new issues <br>
+Test issues <br>
 update product one-sheet (annually)
 update product roadmap (annually)
 setup meeting agendas (before meetings)
