@@ -27,13 +27,13 @@ Regular PM Duties/Responsibilities:
    - Weekly issue audit (weekly)
    - Check/respond to questions (before meetings)
    - Review/respond to issues in question/review (weekly)
-      - Respond to blockers/questions OR close completed issues
-   - Approve new issues
-   - Test issues
+      - Respond to blockers/questions OR close completed issues (as needed)
+   - Approve new issues (as needed)
+   - Test issues (as needed)
    - Update product one-sheet (annually)
    - Update product roadmap (annually)
    - Setup meeting agendas (before meetings)
-   - Update program process overview
+   - Update program process overview (as needed)
    - Onboard/offboard PM team members (and any other team members that don't have a lead) (as needed)
-   - Request updates on issues
+   - Request updates on issues (as needed)
 
