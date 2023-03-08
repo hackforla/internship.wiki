@@ -20,7 +20,7 @@ Review the [Getting Started Guide](https://github.com/hackforla/product-manageme
 
 Regular PM Duties/Responsibilities:
 
-Label as weekly, before meeting, monthly, as needed, etc.
+* Label as weekly, before meeting, monthly, as needed, etc.
  -- Add who each item is done with (alone, with PM team, etc.)
 some that might be included:
 weekly issue audit (weekly)
