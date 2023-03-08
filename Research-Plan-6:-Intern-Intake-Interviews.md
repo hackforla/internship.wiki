@@ -55,7 +55,7 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
  - Roadmap
     - update Roadmap with Data Analysis type (Rapid qualitative analysis)
 - Interview Prep
-  - Roll Call & Session table setup
+  - Roll Call & Session table setup (it shows below that there is already one. Is it a shared one that needs to be separated so that de-identification can happen)
 - Data De-dentification
 - Data Analysis
 - Data Presentation
