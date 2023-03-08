@@ -18,4 +18,21 @@ Review the [Getting Started Guide](https://github.com/hackforla/product-manageme
 
 ### Product Manager Duties and Responsibilities
 
+Regular PM Duties/Responsibilities:
+
+Label as weekly, before meeting, monthly, as needed, etc.
+ -- Add who each item is done with (alone, with PM team, etc.)
+some that might be included:
+weekly issue audit (weekly)
+check/respond to questions (before meetings)
+review/respond to issues in question/review (weekly)
+respond to blockers/questions OR close completed issues
+approve new issues
+test issues
+update product one-sheet (annually)
+update product roadmap (annually)
+setup meeting agendas (before meetings)
+update program process overview
+Onboard/offboard PM team members (and any other team members that don't have a lead) (as needed)
+Request updates on issues
 
