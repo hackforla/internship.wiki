@@ -23,35 +23,17 @@ Regular PM Duties/Responsibilities:
 * Label as weekly, before meeting, monthly, as needed, etc.
 * Add who each item is done with (alone, with PM team, etc.)
 
-Some that might be included: <br>
- - Setup meeting agendas (_**before meetings**_)
- - Check/respond to questions (**_before meetings_**) <br>
- - Check/respond to questions (**_before meetings_**) <br>
- - Weekly issue audit (_weekly_)<br>
- - Review/respond to issues in question/review (_weekly_) <br>
- - Respond to blockers/questions OR close completed issues (_as needed)_ <br>
- - Approve new issues (_as needed)_ <br>
- - Test issues (_as needed)_<br>
- - Update program process overview (_as needed)_<br>
- - Onboard/offboard PM team members (and any other team members that don't have a lead) (_as needed)_ <br>
- - Request updates on issues (_as needed)_ <br>
- - Update product one-sheet (_annually_) <br>
- - Update product roadmap (_annually_) <br>
-
-Add Regular PM Duties/Responsibilities Section:
-- label as weekly, before meeting, monthly, as needed, etc.
-- add who each item is done with (alone, with PM team, etc.)
-- some that might be included:
-   - weekly issue audit (weekly)
-   - check/respond to questions (before meetings)
-   - review/respond to issues in question/review (weekly)
-      - respond to blockers/questions OR close completed issues
-   - approve new issues
-   - test issues
-   - update product one-sheet (annually)
-   - update product roadmap (annually)
-   - setup meeting agendas (before meetings)
-   - update program process overview
+- Some that might be included:
+   - Weekly issue audit (weekly)
+   - Check/respond to questions (before meetings)
+   - Review/respond to issues in question/review (weekly)
+      - Respond to blockers/questions OR close completed issues
+   - Approve new issues
+   - Test issues
+   - Update product one-sheet (annually)
+   - Update product roadmap (annually)
+   - Setup meeting agendas (before meetings)
+   - Update program process overview
    - Onboard/offboard PM team members (and any other team members that don't have a lead) (as needed)
    - Request updates on issues
 
