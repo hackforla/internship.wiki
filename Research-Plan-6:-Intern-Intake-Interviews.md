@@ -56,6 +56,7 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
     - update Roadmap with Data Analysis type (Rapid qualitative analysis)
 - Interview Prep
   - Roll Call & Session table setup (it shows below that there is already one. Is it a shared one that needs to be separated so that de-identification can happen)
+- [All Completed Interview Issues](https://github.com/hackforla/internship/issues?q=label%3A%22Research%3A+RP006%22+is%3Aclosed+label%3A%22feature%3A+interview%28s%29%22+) - will need to be deidentified
 - Data De-dentification
 - Data Analysis
 - Data Presentation
@@ -141,9 +142,12 @@ Looking to build up your resume as a UI/UX researcher with hands-on experience c
 - Use on Monday, June 20th during interviews with Interns
   - [TWE: UXR Interview Clarifications](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/b3edd739-b713-4513-8480-88c9c03067ae)
 
+## Interviews
 ### Who interviewed Who
 - [TWE: RP6: Intern Intake Interview Session Table](https://docs.google.com/spreadsheets/d/11agqyxXr-sD_nCbUQJoh49NACqr9GiThd25lGe6ajQw/edit#gid=1585831764)
 
+### Interview Issues
+- [All Completed Interview Issues](https://github.com/hackforla/internship/issues?q=label%3A%22Research%3A+RP006%22+is%3Aclosed+label%3A%22feature%3A+interview%28s%29%22+) - need to be deidentified
 
 ### Interview recordings & transcriptions tracking
 - [TWE: Template: IS[Replace YY]: RP[Replace 000]: [Replace TYPE OF PARTICIPANT] [Replace TYPE OF INTERVIEW]  Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview) This is just a template, will replace after the tracking sheet has been populated.
