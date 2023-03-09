@@ -44,7 +44,7 @@ The purpose of this research is to understand:
 * Recordings need to be transcribed.
 * Rapid Qualitative Analysis will be conducted on the data.
 * Insights generated using NN/g method will be compared with insights generated from directed content analysis method.
-* An action item spreadsheet needs to be created.
+* ~An action item spreadsheet needs to be created.~ see [TWE: Research: Outstanding items for Research Plans](https://docs.google.com/spreadsheets/d/1EYACJCWPRNp-ybnBuiYwrxMLcW9Lh8BtdVup5h3e9EY/edit#gid=491992055)
 
 ## Assets
 ### Google Drive folders
