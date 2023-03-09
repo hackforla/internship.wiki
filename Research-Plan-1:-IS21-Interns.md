@@ -42,7 +42,7 @@ The purpose of this research is to understand:
 
 ## Outstanding task items
 * Recordings need to be transcribed.
-* Directed content analysis will be conducted on the data.
+* Rapid Qualitative Analysis will be conducted on the data.
 * Insights generated using NN/g method will be compared with insights generated from directed content analysis method.
 * An action item spreadsheet needs to be created.
 
