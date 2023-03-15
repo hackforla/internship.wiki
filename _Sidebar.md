@@ -20,7 +20,7 @@
 - [Time Expectations](https://github.com/hackforla/internship/wiki/Mentors:-2022-Dates-and-Time-Expectations#time-expectations)
 - [Research Plans and Goals](https://github.com/hackforla/internship/wiki/Mentor-Research-Plans-and-Goals)
 
-### HfLA Volunteers
+### ![HfLA Volunteers](https://user-images.githubusercontent.com/98001179/225410190-ef1094d7-b908-4016-a8bc-96780f72b562.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Volunteers)
 - [Research Plans and Goals](https://github.com/hackforla/internship/wiki/HfLA-Volunteers-Research-Plans-and-Goals)
 
