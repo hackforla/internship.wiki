@@ -8,9 +8,8 @@
 | Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                          |
 | Brian Dick        | UX Researcher                              | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                     |
 | Dewey Tran        | UX Researcher                              | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                     |
-| Christian Butcher | Product Manager                            | [www.linkedin.com/in/christianbutcher](http://www.linkedin.com/in/christianbutcher)            |
-
-| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                           |
+|  Christian Butcher| Product Manager                            | [www.linkedin.com/in/christianbutcher/](https://www.linkedin.com/in/christianbutcher/)                  
+| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                     |
 | Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)         |
 | Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/) |
 | Jiah Yoo          | UX researcher                              | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                              |
