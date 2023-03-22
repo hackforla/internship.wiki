@@ -9,7 +9,7 @@
 | Brian Dick        | UX Researcher                              | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                     |
 | Dewey Tran        | UX Researcher                              | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                     |
 | Christian Butcher | Product Manager                            | [www.linkedin.com/in/christianbutcher](http://www.linkedin.com/in/christianbutcher)            |
-| Kathleen Francois | Product Manager                            | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)       |
+|
 | Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                           |
 | Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)         |
 | Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/) |
@@ -55,7 +55,8 @@
 | Anuraj Dhillon        | UX Researcher         | [www.linkedin.com/in/anuraj-dhillon](http://www.linkedin.com/in/anuraj-dhillon)                                                            |
 | Kathrin Gibson        | UX Researcher         | [www.linkedin.com/in/kathrin-gibson-879670218/](https://www.linkedin.com/in/kathrin-gibson-879670218/)                                     |
 | Dionne Williams       | Product Manager       | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                                                            |
- 
+| Kathleen Francois | Product Manager                            | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)       |
+
 ## 2021 Summer Internship (inaugural class)
 ### HfLA Delivery Team
 | Name          | Role         |
