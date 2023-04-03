@@ -1,4 +1,4 @@
-##Product Manager
+## Product Manager
 
 Welcome to the team.  Here are some resources to get you started.  Don't forget to ask questions and add to this onboarding for product.
 
@@ -37,4 +37,4 @@ Regular PM Duties/Responsibilities:
    - Onboard/offboard PM team members (and any other team members that don't have a lead) (as needed)
    - Request updates on issues (as needed)
 
-[Product Manager Duties & Responsibilities Sheet](https://docs.google.com/spreadsheets/d/1T2clu4Heq-F0CUbqv52eysYOVyJGuxY0FipKt0REdFs/edit#gid=0)
+### [Product Manager Duties & Responsibilities Sheet](https://docs.google.com/spreadsheets/d/1T2clu4Heq-F0CUbqv52eysYOVyJGuxY0FipKt0REdFs/edit#gid=0)
