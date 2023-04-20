@@ -1,7 +1,7 @@
 # Research Output Overview
 This page will house all the research done by the Internship team.  It's currently a work in progress; help us get all the current research onto the wiki
 
-## Research Documents by user type
+## Research Documents by User Type
 1. [Mentor](Mentor-Research-Overview) (Abbreviation: M)
 2. [Intern](Intern-Research-Overview) (Abbreviation: I)
 3. [TWE team member (volunteer)](TWE-Volunteers-Research-Overview) (Abbreviation: TWETM)
