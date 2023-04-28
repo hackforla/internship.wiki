@@ -12,6 +12,8 @@ Below we have detailed all of the research we intend to perform during the 2022 
 - [Informed Consent Overview]
 - [Consent Google Form URL]
 - All surveys and interviews are voluntary.  At the beginning of each survey/interview mentors are asked for their consent choice (yes/or no). 
+- [TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Overview](https://docs.google.com/document/d/1wGQjOVO3lbk-rlnXn5zH6qlOCScOpK1IcGwIzHIXG4Y/edit?usp=sharing)
+- [TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Form for Surveys/Interviews](https://forms.gle/emv8mYD3au8Jd7rg9)
 
 
 #### See screenshot of survey template we use
