@@ -22,6 +22,19 @@
 - Label: [Feature: RP###]()
 
 ## Outstanding task items
+- Research Plan (internal)
+- Timeline
+- Forms/Survey/Script
+- Emails text (if required)
+- Recruitment plan (if required)
+- Identification of recruitment channels
+- Messaging for each type of channel
+- Interest forms
+- Selection criteria
+- Consent Plan
+- Research Plan (external) - this is a subset of the internal
+- Consent Form
+
 
 ## Assets
 ### Google Drive folders
