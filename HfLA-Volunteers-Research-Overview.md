@@ -16,8 +16,8 @@ The interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV)
 * [Research Plan 20: Intern Interaction with HfLA Website Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Website-Team)
 
 **Consent**
-* [Informed Consent Overview](https://docs.google.com/document/d/1wGQjOVO3lbk-rlnXn5zH6qlOCScOpK1IcGwIzHIXG4Y/edit?usp=sharing)
-* [Informed Consent Form](https://forms.gle/emv8mYD3au8Jd7rg9)
+* [TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Overview](https://docs.google.com/document/d/1wGQjOVO3lbk-rlnXn5zH6qlOCScOpK1IcGwIzHIXG4Y/edit?usp=sharing)
+* [TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Form for Surveys/Interviews](https://forms.gle/emv8mYD3au8Jd7rg9)
 * All surveys and interviews are voluntary.  At the beginning of each survey/interview, mentors are asked for their consent choice (yes/or no)
 
 
