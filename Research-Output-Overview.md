@@ -14,7 +14,7 @@ This page will house all the research done by the Internship team.  It's current
 - [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
 - [Future Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
 
-## Research by Plan #
+## Research by Plan Number
 - [Research Plans, sorted by number](https://github.com/hackforla/internship/wiki/Research:-Plans:-by-Number)
 
 
