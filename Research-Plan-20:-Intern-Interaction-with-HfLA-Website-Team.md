@@ -71,6 +71,9 @@ The purpose of this research is to explore the experiences that HfLA website tea
 ### Research Plan (including Audience Identification documentation)
 
 ### Scripts
+-[TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Overview](https://docs.google.com/document/d/1wGQjOVO3lbk-rlnXn5zH6qlOCScOpK1IcGwIzHIXG4Y/edit?usp=sharing)
+-[TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Form for Surveys/Interviews](https://forms.gle/emv8mYD3au8Jd7rg9)
+
 
 ### Interview recordings & Transcripts
 * [TWE: IS22: RP020: HfLA Website Team Members Exit Interview Roll Call and Session Table](https://docs.google.com/spreadsheets/d/1Gl4RK35YOeSwjuShfAQsKlgGSiEM7Es_MZ7kD72m_sQ/edit?usp=sharing)
