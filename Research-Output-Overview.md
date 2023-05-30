@@ -10,7 +10,7 @@ This page will house all the research done by the Internship team.  It's current
    - [Partners]  (Abbreviation: P)
    - [Guardians]  (Abbreviation: G)
 
-## Research Plan By Process 
+## Research Plan By Status 
 - [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
 - [Future Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
 
