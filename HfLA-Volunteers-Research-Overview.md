@@ -19,6 +19,8 @@ The interns interacted with Hack for LA Volunteers (Abbreviation: HfLAV)
 * [Informed Consent Overview]
 * [Informed Consent Form]
 * All surveys and interviews are voluntary.  At the beginning of each survey/interview, mentors are asked for their consent choice (yes/or no)
+- [TWE: IS22: RP020: HfLA Website Team Member Research Informed Consent Overview](https://docs.google.com/document/d/1wGQjOVO3lbk-rlnXn5zH6qlOCScOpK1IcGwIzHIXG4Y/edit?usp=sharing)
+- [WE: IS22: RP020: HfLA Website Team Member Research Informed Consent Form for Surveys/Interviews](https://forms.gle/emv8mYD3au8Jd7rg9)
 
 ### Related but under a different overview
 - Research Plan Wiki Page (placeholder)
