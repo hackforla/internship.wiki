@@ -25,9 +25,6 @@
 - Research Plan (internal)
 - Timeline
 - Forms/Survey/Script
-- Emails text (if required)
-- Recruitment plan (if required)
-- Identification of recruitment channels
 - Messaging for each type of channel
 - Interest forms
 - Selection criteria
