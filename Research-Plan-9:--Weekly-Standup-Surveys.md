@@ -1,6 +1,6 @@
 # Weekly Standup Surveys
 
-## Research Date:
+## Proposed Research Agenda:
 * Survey to be administered every week of the Internship program
 * IS22 administered survey once on 2022-07-14
 - Research Year: 2022 
