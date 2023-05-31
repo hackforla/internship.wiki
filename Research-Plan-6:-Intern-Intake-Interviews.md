@@ -1,6 +1,6 @@
 # Research Plan 6: Intern Intake Interviews
 
-## Research Date: 
+## Proposed Research Agenda: 
 - Start: June 8, 2022
 - UXR Intern Intake Interview Training: June 15, 2022
 - Data Collected: June 20, 2022
