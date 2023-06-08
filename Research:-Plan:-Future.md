@@ -12,7 +12,7 @@
   - Designer
 
 ### WIKI
-none currently
+* [Research Plan 22 - Soft Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-22:-Soft-Skills-of-Incoming-Interns)
 
 ### Setup
 - [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
