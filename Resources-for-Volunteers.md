@@ -19,7 +19,7 @@
 - [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
 - [Slack's style guide](https://a.slack-edge.com/4d5bb/marketing/img/media-kit/slack_brand_guidelines_september2020.pdf)
 
-### Development
+### Developers
 - [If you see a security update warning Internship GitHub](https://github.com/hackforla/internship/wiki/Security-Updates)
 
 #### Additional Resources that don't have specific links
