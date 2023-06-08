@@ -25,7 +25,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP###]()
+- Label: [Research: RP022](https://github.com/hackforla/internship/labels/Research%3A%20RP022)
 
 ## Outstanding task items
   - Research Plan (internal)
