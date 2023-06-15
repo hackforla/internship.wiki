@@ -1,4 +1,4 @@
-# [Name of Research]
+# # Research Plan 23: LinkedIn of Incoming Interns
 
 ## Proposed Research Agenda:
 - Research Year/Date:  
