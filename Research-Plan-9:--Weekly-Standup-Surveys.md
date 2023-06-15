@@ -42,7 +42,7 @@ Survey--combination of quantitative and qualitative questions.
 - RP Folder: [RP009](https://drive.google.com/drive/folders/1oWqYfw5oTjUGBQQ9IdjDLEFJZcSXZHQr?usp=share_link)
 
 ### Research Plan (including Audience Identification documentation)
-* [External - Intern Research Plans and Goals](https://docs.google.com/document/d/1q7eCpMnrPwNTq-umR4t1h8rwUcOD1GpC__DPR58LiWM/edit)
+* [External - End of Week Standup Intern SurveyResearch Plan Goals & Questions](https://docs.google.com/document/d/1q7eCpMnrPwNTq-umR4t1h8rwUcOD1GpC__DPR58LiWM/edit)
 
 ### Scripts or Survey Forms
 - [Weekly Standup Survey](https://docs.google.com/forms/d/1fPgL9a4ObfuUbUW1l6Wo_YbLOK-0mekoyhfM4H35ShU/edit)
