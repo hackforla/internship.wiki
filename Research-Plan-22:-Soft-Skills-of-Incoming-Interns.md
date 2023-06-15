@@ -45,7 +45,7 @@
 ## Assets
 ### Google Drive folders
 - Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
-- RP Folder: [RP22](https://drive.google.com/drive/folders/14S2vWomlZqLYGAyLr-UOufCsXxJJ2KDY)
+- RP Folder: [RP22](https://drive.google.com/drive/folders/1SOPBgWomH-17MF6hEaHphkpykDvDn5sT)
 
 ### Research Plan (including Audience Identification documentation)
 
