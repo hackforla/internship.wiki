@@ -1,4 +1,4 @@
-# Research Plan 23: LinkedIn of Incoming Interns
+# Research Plan 24: LinkedIn of Incoming Interns
 
 ## Proposed Research Agenda:
 - Research Year/Date:  
@@ -25,7 +25,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Research: RP023](https://github.com/hackforla/internship/labels/Research%3A%20RP023)
+- Label: [Research: RP024](https://github.com/hackforla/internship/labels/Research%3A%20RP024)
 
 ## Outstanding task items
   - Research Plan (internal)
