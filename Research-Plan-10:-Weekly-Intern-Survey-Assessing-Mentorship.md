@@ -13,7 +13,7 @@
 - Roadmap document: [TWE: Research Roadmap: Interns](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit?usp=sharing)
 
 ## Summary of Research 
-This issue is a part of the Mentorship Program.  The Mentorship Program is designed for the mentors of the Tech Work Experience (Internship) program at Hack for LA. 
+The Mentorship Program is designed to provide guidance and mentorship to interns at the Tech Work Experience (Internship) program at Hack for LA. We need to create a survey to assess the mentorship quality and its effects on interns. 
 
 ### Question
 
