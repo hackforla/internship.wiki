@@ -59,9 +59,6 @@
 | Asad Haider           | UX researcher         | [www.linkedin.com/in/asadhaider333/](https://www.linkedin.com/in/asadhaider333/) |
 
 
-
-</google-sheets-html-origin>
-
 ## 2021 Summer Internship (inaugural class)
 ### HfLA Delivery Team
 | Name          | Role         |
