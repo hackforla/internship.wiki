@@ -12,11 +12,10 @@
 | Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                     |
 | Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)         |
 | Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/) |
-| Jiah Yoo          | UX researcher                              | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                              |
 | Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)             |
 | Minji Kim         | UX/UI Designer                             | [https://www.linkedin.com/in/meetminji/](https://www.linkedin.com/in/meetminji/)               |
 | Robin Elayn       | UX/UI Designer                             | [www.linkedin.com/in/robinelayn](http://www.linkedin.com/in/robinelayn)                        |
-| Asad Haider       | UX researcher                              | [https://www.linkedin.com/in/asadhaider333/](https://www.linkedin.com/in/asadhaider333/)       |
+| Jessie Liu       | UX researcher                              | [www.linkedin.com/in/yuehan-jessie-liu/](https://www.linkedin.com/in/yuehan-jessie-liu/)       |
 
 ## Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                   |
@@ -54,7 +53,15 @@
 | Anuraj Dhillon        | UX Researcher         | [www.linkedin.com/in/anuraj-dhillon](http://www.linkedin.com/in/anuraj-dhillon)                                                            |
 | Kathrin Gibson        | UX Researcher         | [www.linkedin.com/in/kathrin-gibson-879670218/](https://www.linkedin.com/in/kathrin-gibson-879670218/)                                     |
 | Dionne Williams       | Product Manager       | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                                                            |
-| Kathleen Francois | Product Manager                            | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)       |
+| Kathleen Francois     | Product Manager       | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)       
+|
+| Dewey Tran            | UX researcher                              | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                                         |                        
+| Jiah Yoo              | UX researcher         | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                              |
+| Asad Haider           | UX researcher         | [www.linkedin.com/in/asadhaider333/](https://www.linkedin.com/in/asadhaider333/)
+|
+
+
+</google-sheets-html-origin>
 
 ## 2021 Summer Internship (inaugural class)
 ### HfLA Delivery Team
