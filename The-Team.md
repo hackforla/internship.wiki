@@ -53,9 +53,8 @@
 | Anuraj Dhillon        | UX Researcher         | [www.linkedin.com/in/anuraj-dhillon](http://www.linkedin.com/in/anuraj-dhillon)                                                            |
 | Kathrin Gibson        | UX Researcher         | [www.linkedin.com/in/kathrin-gibson-879670218/](https://www.linkedin.com/in/kathrin-gibson-879670218/)                                     |
 | Dionne Williams       | Product Manager       | [www.linkedin.com/in/williamsdionne](http://www.linkedin.com/in/williamsdionne)                                                            |
-| Kathleen Francois     | Product Manager       | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)       
-|
-| Dewey Tran            | UX researcher                              | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                                         |                        
+| Kathleen Francois     | Product Manager       | [www.linkedin.com/in/kathleenmfrancois/](https://www.linkedin.com/in/kathleenmfrancois/)   |
+| Dewey Tran            | UX researcher         | [www.linkedin.com/in/deweywtran/](https://www.linkedin.com/in/deweywtran/)                                         |                        
 | Jiah Yoo              | UX researcher         | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                              |
 | Asad Haider           | UX researcher         | [www.linkedin.com/in/asadhaider333/](https://www.linkedin.com/in/asadhaider333/)
 |
