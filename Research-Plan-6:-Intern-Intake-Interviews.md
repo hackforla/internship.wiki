@@ -68,7 +68,7 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
 - RP Folder: [RP6](https://drive.google.com/drive/folders/1nNA2Qwg3HQjBYvnL6aFOKDFciEtFvhg1)
 
 ### Research Plan (including Audience Identification documentation)
-- [TWE–Research–IS22 Total Research Plan Overview- WIP](https://docs.google.com/document/d/1IrxRUvIUtR-v6EJLQIczfgs6QA3aAfvUIO-lCZDNmd0/edit)
+
 - [TWE Intern Intake Interview Research Plan Goals and Questions](https://docs.google.com/document/d/11owu6zVKn2KkonqngAef5wXYQi3OEe6Q6x6fqn8Huts/preview) - this is probably the external version
 ### Scripts
 - [TWE RP6 Intern Intake Interview Script/Form](https://docs.google.com/forms/d/17MC9FRH3ToYvM4BFEZGxJHdOVAl1CeJw96xQpqSCLG8/edit)
