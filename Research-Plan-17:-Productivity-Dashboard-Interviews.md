@@ -45,7 +45,7 @@ Interviews
 
 ## Assets
 ### Product Links
-- [Productivity Tracker](https://lookerstudio.google.com/u/0/reporting/98d7a4a7-9092-44f9-937f-cd3cd2a9cd27) 
+- [Productivity Tracker](https://lookerstudio.google.com/u/0/reporting/98d7a4a7-9092-44f9-937f-cd3cd2a9cd27) - _work in progress_
 
 ### Google Drive folders
 - Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
