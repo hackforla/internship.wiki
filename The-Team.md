@@ -15,7 +15,6 @@
 | Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                          |
 | Eric Vennemeyer   | Developer                                  | [https://www.linkedin.com/in/eric-vennemeyer-11453612/](https://www.linkedin.com/in/eric-vennemeyer-11453612/) |
 | Joshua Fishman    | Product Manager - Engineering              | [https://www.linkedin.com/in/joshua-f/](https://www.linkedin.com/in/joshua-f/)                                 |
-|                   |                                            |
 
 ## Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                   |
