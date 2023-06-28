@@ -1,21 +1,21 @@
 ## Current Team 
-| Name              | Role                                       | LinkedIn                                                                                       |
-| ----------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)                 |
-| Priyanka Talwar   | Product Manager                            | [www.linkedin.com/in/priyankatalwar/](https://www.linkedin.com/in/priyankatalwar/)             |
-| Sara Brady        | UX Research Co-Lead                        | [www.linkedin.com/in/sara-brady/](https://www.linkedin.com/in/sara-brady/)                     |
-| Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                 |
-| Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                          |
-| Brian Dick        | UX Researcher                              | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                     |
-| Eric Vennemeyer        | Developer                              | [https://www.linkedin.com/in/eric-vennemeyer-11453612/](https://www.linkedin.com/in/eric-vennemeyer-11453612/)                     |
-|  Joshua Fishman| Developer                            | [https://www.linkedin.com/in/joshua-f/](https://www.linkedin.com/in/joshua-f/)                  
-| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                     |
-| Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)         |
-| Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/) |
-| Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)             |
-| Minji Kim         | UX/UI Designer                             | [https://www.linkedin.com/in/meetminji/](https://www.linkedin.com/in/meetminji/)               |
-| Robin Elayn       | UX/UI Designer                             | [www.linkedin.com/in/robinelayn](http://www.linkedin.com/in/robinelayn)                        |
-| Jessie Liu       | UX researcher                              | [www.linkedin.com/in/yuehan-jessie-liu/](https://www.linkedin.com/in/yuehan-jessie-liu/)       |
+ Name              | Role                                       | LinkedIn                                                                                                       |
+| ----------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| Andrew Salvatore  | UX researcher                              | [https://www.linkedin.com/in/andrew-salvatore/](https://www.linkedin.com/in/andrew-salvatore/)                 |
+| Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                                 |
+| Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)                                 |
+| Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)                             |
+| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                                           |
+| Jessie Liu        | UX Researcher                              | [www.linkedin.com/in/yuehan-jessie-liu/](https://www.linkedin.com/in/yuehan-jessie-liu/)                       |
+| Minji Kim         | UX/UI Designer                             | [https://www.linkedin.com/in/meetminji/](https://www.linkedin.com/in/meetminji/)                               |
+| Natalie Aguilar   | UX/UI Designer                             | [https://www.linkedin.com/in/natalie-a-aguilar/](https://www.linkedin.com/in/natalie-a-aguilar/)               |
+| Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze/](https://www.linkedin.com/in/nino-dzotsenidze/)                         |
+| Priyanka Talwar   | Product Manager                            | [www.linkedin.com/in/priyankatalwar/](https://www.linkedin.com/in/priyankatalwar/)                             |
+| Sara Brady        | UX Research Co-Lead                        | [www.linkedin.com/in/sara-brady/](https://www.linkedin.com/in/sara-brady/)                                     |
+| Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                          |
+| Eric Vennemeyer   | Developer                                  | [https://www.linkedin.com/in/eric-vennemeyer-11453612/](https://www.linkedin.com/in/eric-vennemeyer-11453612/) |
+| Joshua Fishman    | Product Manager - Engineering              | [https://www.linkedin.com/in/joshua-f/](https://www.linkedin.com/in/joshua-f/)                                 |
+|                   |                                            |
 
 ## Former Team members who have contributed to making the 2022 Internship happen
 | Name                  | Role                  | LinkedIn                                                                                                                                   |
