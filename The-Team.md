@@ -5,6 +5,7 @@
 | Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                                 |
 | Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)                                 |
 | Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)                             |
+| Brian Dick            | UX Researcher         | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                                                                 |
 | Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                                           |
 | Jessie Liu        | UX Researcher                              | [www.linkedin.com/in/yuehan-jessie-liu/](https://www.linkedin.com/in/yuehan-jessie-liu/)                       |
 | Minji Kim         | UX/UI Designer                             | [https://www.linkedin.com/in/meetminji/](https://www.linkedin.com/in/meetminji/)                               |
@@ -28,7 +29,6 @@
 | Asad Haider           | UX researcher         | [https://www.linkedin.com/in/asadhaider333/](https://www.linkedin.com/in/asadhaider333/)                                                   |
 | Ayah Abo-Basha        | UX Researcher         | [www.linkedin.com/in/ayah-abo-basha/](https://www.linkedin.com/in/ayah-abo-basha/)                                                         |
 | Bilkish Gautham       | Product Manager       | \-                                                                                                                                         |
-| Brian Dick            | UX Researcher         | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                                                                 |
 | Cherilyn Seetho       | UX/UI Designer        | [www.linkedin.com/in/seetho/](https://www.linkedin.com/in/seetho/)                                                                         |
 | Christian Butcher     | Product Manager       | [www.linkedin.com/in/christianbutcher](http://www.linkedin.com/in/christianbutcher)                                                        |
 | Christine El Ouardani | UX Research Co-Lead   | [www.linkedin.com/in/christine-nutter-el-ouardani-b2ba9379/](https://www.linkedin.com/in/christine-nutter-el-ouardani-b2ba9379/)           |
