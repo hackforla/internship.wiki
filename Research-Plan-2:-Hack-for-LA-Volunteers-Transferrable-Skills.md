@@ -1,4 +1,4 @@
-# Research Plan 2: Hack for LA volunteers transferrable skills
+# Research Plan 2: Hack for LA Volunteers Transferrable Skills
 
 ## Proposed Research Agenda: 
 This research can happen any time during the calendar year.
