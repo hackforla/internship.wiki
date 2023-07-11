@@ -23,6 +23,7 @@
 ### Methods
 
 ## Current Status
+- No research has been completed for this RP.
 
 ## All Issues
 - Label: [Research: RP024](https://github.com/hackforla/internship/labels/Research%3A%20RP024)
