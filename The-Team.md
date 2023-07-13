@@ -5,6 +5,7 @@
 | Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh/](https://www.linkedin.com/in/angeladarosh/)                                 |
 | Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe/](https://www.linkedin.com/in/bonnieawolfe/)                                 |
 | Bryanna Lim       | UX/UI Designer                             | [https://www.linkedin.com/in/bryannalim/](https://www.linkedin.com/in/bryannalim/)                             |
+| Natalie Aguilar       | UX/UI Designer                             | [https://github.com/Natalie-Aguilar](https://github.com/Natalie-Aguilar)                             |
 | Brian Dick            | UX Researcher         | [www.linkedin.com/in/brian-dick/](https://www.linkedin.com/in/brian-dick/)                                                                 |
 | Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh/](https://www.linkedin.com/in/sandyoh/)                                           |
 | Jessie Liu        | UX Researcher                              | [www.linkedin.com/in/yuehan-jessie-liu/](https://www.linkedin.com/in/yuehan-jessie-liu/)                       |
