@@ -1,6 +1,6 @@
 # Research Plan 22: Soft Skills of Incoming Interns
 
-## Proposed Research Agenda: 
+## Proposed Research Agenda: Next possible cohort year, which will be 2024
 - Research Year/Date:  
 - Participant Type: Intern  
   - Participant Type Abbreviation: I
