@@ -2,7 +2,7 @@
 
 ## Research Date: 
 - Research was not conducted in 2022
-- Research Year: 
+- Research Year: Next possible cohort year, which will be 2024
 - Participant Type: Intern
   - Participant Type Abbreviation: I
   - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
