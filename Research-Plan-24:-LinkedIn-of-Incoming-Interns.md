@@ -1,7 +1,7 @@
 # Research Plan 24: LinkedIn of Incoming Interns
 
 ## Proposed Research Agenda:
-- Research Year/Date:  
+- Research Year/Date:  Next possible cohort year, which will be 2024
 - Participant Type: Intern
   - Participant Type Abbreviation: I
   - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
