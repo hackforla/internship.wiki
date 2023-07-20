@@ -29,12 +29,23 @@ Survey--combination of quantitative and qualitative questions.
 
 ## Current Status
 - This survey was administered once during 2022 and there are four responses in the survey link (see Assets below).
-- Next steps involve creating a detailed (internal) research plan and creating a survey for every week of the internship.
+- Next steps involve creating a detailed (internal) research plan and creating a survey for every week for the future internship cohort.
 
 ## All Issues
 - Label: [Research: RP009 ](https://github.com/hackforla/internship/labels/Research%3A%20RP009)
 
 ## Outstanding task items
+* Review the 4 responses collected in 2022 and see if they bring any value to the research plan
+* Research Plan: Design a research plan either retroactively based on the existing survey or start a new research plan that can be incorporated into the future cohorts
+* Survey (range of qualitative and quantitative questions)
+     * Review the existing survey 
+     * Revise the survey based on future research needs 
+* Data collection
+     * The 2022 cohort only collected 4 survey responses
+     * Will have the survey ready to be distributed for future cohorts
+* Data Analysis
+     * We will review the 4 survey responses and decide how to analyze them
+* Data Presentation
 
 ## Assets
 ### Google Drive folders
