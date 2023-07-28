@@ -4,5 +4,6 @@ Our design principles serve as a foundation for creating a visually engaging and
 - [Design Glossary](https://github.com/hackforla/internship/wiki/Design-Glossary)
 - [Design Elements for use by all team members](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
 - [Figma](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file)
-- [All issues for Design](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22role%3A+UI%2FUX+design%22)
+- All issues for Design: [Issue tab](https://github.com/hackforla/internship/issues?q=is%3Aissue+label%3A%22role%3A+UI%2FUX+design%22) | [Project Board](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+ui%2Fux+design%22)
+
 
