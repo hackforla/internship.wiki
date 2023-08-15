@@ -77,7 +77,7 @@ The purpose of this research is to explore the experiences that HfLA website tea
 
 ### Interview recordings & Transcripts
 * [TWE: IS22: RP020: HfLA Website Team Members Exit Interview Roll Call and Session Table](https://docs.google.com/spreadsheets/d/1Gl4RK35YOeSwjuShfAQsKlgGSiEM7Es_MZ7kD72m_sQ/edit?usp=sharing)
-- [[TWE: IS22: RP020: HfLA Website Team Members Exit Interview Recording Upload Form](https://forms.gle/sU9PmhTyfQFz6thZA)](https://docs.google.com/forms/d/e/1FAIpQLScYOCcbP_1ADokLSsHA4yILlLA_Eqy3o1abTKicr4SmAn63aQ/closedform)
+- [TWE: IS22: RP020: HfLA Website Team Members Exit Interview Recording Upload Form](https://forms.gle/sU9PmhTyfQFz6thZA)](https://docs.google.com/forms/d/e/1FAIpQLScYOCcbP_1ADokLSsHA4yILlLA_Eqy3o1abTKicr4SmAn63aQ/closedform)
 
 
 ### Synthesis (Miro or Figjam)
