@@ -48,13 +48,9 @@ View the Brand [Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC
 - [Template](https://docs.google.com/presentation/d/1m7cYJ9jeH-z6bUv9xiHOjxmBUmANZrKs7YtQbNVfqgY/template/preview)
 - Screenshot ![image](https://user-images.githubusercontent.com/37763229/184443768-1c2726c8-c564-4b8a-9e70-f71a1f4ed331.png)
 
-
 ## What needs to be done:
 - We need a [design system](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?node-id=2%3A11)
 - We need a website
-- Finish the Brand Book.  See [Brand Book Overview](https://github.com/hackforla/internship/wiki/Internship-Brand-Book)
-- Create a Slide Deck See [Design System: Presentation Slide Deck](https://github.com/hackforla/internship/wiki/Design-System:-Presentation-Slide-Deck)
-
 
 ## Relevant Links:
 - [Website team figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3) - this team has a working design system and color palette
