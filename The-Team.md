@@ -18,7 +18,7 @@ Jason McGrath | Engineer | www.linkedin.com/in/jason-mcgrath21
 Karina Sato | UX/UI Designer Lead | www.linkedin.com/in/satokarina/
 Annie Sun | Product Manager | https://www.linkedin.com/in/annie-sun-1b2443170/
 
-
+## Former Team members who have contributed to making the 2022 Internship happen
 Name | Role | LinkedIn
 -- | -- | --
 Aditi Paul | Co-lead UX Researcher | www.linkedin.com/in/draditipaul/
