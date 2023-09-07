@@ -16,10 +16,8 @@ Welcome to the internship team.  This guide will help get you up to speed on wha
 1. Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 
 ### Meeting Times
-1. All-team meeting Thursdays: 10 am PST
-1. Research Meeting Tuesdays: 3 pm PST (only researchers need to attend)
-1. Research Lead/PM Wednesday: 4 pm PST (only lead researchers and Product Manager need to attend)
-1. PM/Org Meetings Monday & Wednesday 10-11 am PST / Thursday 9:30 am PST (only PMs need to attend)
+Our meeting times can be found on the [HfLA website, TechWorkExperience page](https://www.hackforla.org/projects/tech-work-experience) 
+- Please note that any meetings that fall on the 1st through the 7th are leads only planning.
 
 ### How we work
 - our [GitHub project board](https://github.com/hackforla/internship/projects/1) uses Kanban automation and methodology
