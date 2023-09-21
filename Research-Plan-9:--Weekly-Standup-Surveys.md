@@ -46,6 +46,8 @@ Survey--combination of quantitative and qualitative questions.
 * Data Analysis
      * We will review the 4 survey responses and decide how to analyze them
 * Data Presentation
+     * Create Action Items spreadsheet
+     * Create presentation (slides) if necessary
 
 ## Assets
 ### Google Drive folders
