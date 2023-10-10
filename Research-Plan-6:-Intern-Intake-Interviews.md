@@ -54,6 +54,7 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
     - reconcile the work in progress document with the research plan document
  - Roadmap
     - update Roadmap with Data Analysis type (Rapid qualitative analysis)
+    - add link to the public facing doc we made for the guardians and parents (found on the [Intern Research Plans and Goals](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals) wiki page)
 - Interview Prep
   - Roll Call & Session table setup (it shows below that there is already one. Is it a shared one that needs to be separated so that de-identification can happen)
 - [All Completed Interview Issues](https://github.com/hackforla/internship/issues?q=label%3A%22Research%3A+RP006%22+is%3Aclosed+label%3A%22feature%3A+interview%28s%29%22+) - will need to be deidentified
