@@ -15,7 +15,7 @@
 * [Research Plan 11 - LinkedIn Workshop Survey](https://github.com/hackforla/internship/wiki/Weekly-Research-Plan-11:-Weekly-LinkedIn-Workshop-Survey)
 * [Research Plan 12 - Intern Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-12:-Intern-Exit-Interviews)
 * [Research Plan 16 - Intern Productivity Dashboard Survey](https://github.com/hackforla/internship/wiki/Research-Plan-16:-Intern-Productivity-Dashboard-Survey)
-* [Research Plan 17 - Productivity Dashboard Interview](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Productivity-Dashboard-Interviews)
+* [Research Plan 17 - Activity Dashboard Interview](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Activity-Dashboard-Interviews)
 * [Research Plan 19 - Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 * [Research Plan 22 - Soft Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-22:-Soft-Skills-of-Incoming-Interns)
 * [Research Plan 24 - LinkedIn of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-24:-LinkedIn-of-Incoming-Interns)
