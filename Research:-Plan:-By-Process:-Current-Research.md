@@ -9,7 +9,6 @@
 
 #### Setup
 - [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
-- [Research Plan 17: Activity Dashboard Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Activity-Dashboard-Interviews)
 - [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
 
@@ -23,6 +22,7 @@
 - [Research Plan 14: Mentor Exit Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-14:-Mentor-Exit-Interviews)
 - [Research Plan 1: IS21 Interns](https://github.com/hackforla/internship/wiki/Research-Plan-1:-IS21-Interns)
 - [Research Plan 9: Weekly Standup Surveys](https://github.com/hackforla/internship/wiki/Research-Plan-9:--Weekly-Standup-Surveys)
+- [Research Plan 17: Activity Dashboard Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Activity-Dashboard-Interviews)
 
 #### Data analysis and synthesis
 
