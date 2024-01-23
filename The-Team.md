@@ -4,14 +4,12 @@ Name | Role | LinkedIn
 Andrew Salvatore | UX researcher | www.linkedin.com/in/andrew-salvatore/
 Angela Darosh | UX Researcher | www.linkedin.com/in/angeladarosh/
 Bonnie Wolfe | Portfolio Manager, Executive Director HfLA | www.linkedin.com/in/bonnieawolfe/
-Brian Dick | UX Researcher | www.linkedin.com/in/brian-dick/
 Hyun Joo Sandy Oh | UX Research Co-Lead | www.linkedin.com/in/sandyoh/
 Jessie Liu | UX Researcher | www.linkedin.com/in/yuehan-jessie-liu/
 Minji Kim | UX/UI Designer | www.linkedin.com/in/meetminji/
 Natalie Aguilar | UX/UI Designer | www.linkedin.com/in/natalie-a-aguilar/
 Nino Dzotsenidze | UX researcher | www.linkedin.com/in/nino-dzotsenidze/
 Priyanka Talwar | Product Manager | www.linkedin.com/in/priyankatalwar/
-Sara Brady | UX Research Co-Lead | www.linkedin.com/in/sara-brady/
 Yingjie Ou | UX Research Lead | www.linkedin.com/in/yingjieou
 Joshua Fishman | Product Manager - Engineering | www.linkedin.com/in/joshua-f/
 Jason McGrath | Engineer | www.linkedin.com/in/jason-mcgrath21
@@ -30,6 +28,7 @@ Aparna Gopal | UX Researcher | www.linkedin.com/in/aparnagopal/
 Asad Haider | UX researcher | https://www.linkedin.com/in/asadhaider333/
 Ayah Abo-Basha | UX Researcher | www.linkedin.com/in/ayah-abo-basha/
 Bilkish Gautham | Product Manager | -
+Brian Dick | UX Researcher | www.linkedin.com/in/brian-dick/
 Bryanna Lim | UX/UI Designer | www.linkedin.com/in/bryannalim/
 Cherilyn Seetho | UX/UI Designer | www.linkedin.com/in/seetho/
 Christian Butcher | Product Manager | www.linkedin.com/in/christianbutcher
@@ -54,6 +53,7 @@ Prakhar Singh | UX/UI Designer | www.linkedin.com/in/prakharsingh2209/
 Rabia Shaikh | Product Manager | www.linkedin.com/in/rabiashaikhs/
 Rachel Newcomb | UX Researcher | www.linkedin.com/in/rachelnewcomb/
 Robin Elayn | UX/UI Designer | www.linkedin.com/in/robinelayn
+Sara Brady | UX Research Co-Lead | www.linkedin.com/in/sara-brady/
 Sharon Gupta | Product Manager | -
 Shima Houshyar | UX Researcher | www.linkedin.com/in/shima-houshyar/
 Snigdha Behara | UX Researcher | www.linkedin.com/in/sniux/
