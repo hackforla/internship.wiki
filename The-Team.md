@@ -7,16 +7,16 @@ Angela Darosh | UX Researcher | www.linkedin.com/in/angeladarosh
 Bonnie Wolfe | Portfolio Manager, Executive Director HfLA | www.linkedin.com/in/bonnieawolfe
 Hyun Joo Sandy Oh | UX Research Co-Lead | www.linkedin.com/in/sandyoh
 Jessie Liu | UX Researcher | www.linkedin.com/in/yuehan-jessie-liu
-Minji Kim | UX/UI Designer | www.linkedin.com/in/meetminji/
+Minji Kim | UX/UI Designer | www.linkedin.com/in/meetminji
 Nino Dzotsenidze | UX researcher | www.linkedin.com/in/nino-dzotsenidze
 Priyanka Talwar | Product Manager | www.linkedin.com/in/priyankatalwar
 Yingjie Ou | UX Research Lead | www.linkedin.com/in/yingjieou
 Joshua Fishman | Product Manager - Engineering | www.linkedin.com/in/joshua-f
 Karina Sato | UX/UI Designer Lead | www.linkedin.com/in/satokarina
-Annie Sun | Product Manager | linkedin.com/in/annie-sun-1b2443170
-Emerald Woodward | UX Designer | linkedin.com/in/emerald-woodward
-Sarah Williams | Engineer | linkedin.com/in/sarjwilli
-Michael Morgan | UX/UI Designer | linkedin.com/in/mklmrgn
+Annie Sun | Product Manager | www.linkedin.com/in/annie-sun-1b2443170
+Emerald Woodward | UX Designer | www.linkedin.com/in/emerald-woodward
+Sarah Williams | Engineer | www.inkedin.com/in/sarjwilli
+Michael Morgan | UX/UI Designer | www.linkedin.com/in/mklmrgn
 
 
 ## Former Team members who have contributed to making the 2022 Internship happen
@@ -28,7 +28,7 @@ Alejandra Arevalo | UX/UI Designer | www.linkedin.com/in/alejandrarevalo
 Annie Truong | Product Manager | www.linkedin.com/in/annieandco
 Anuraj Dhillon | UX Researcher | www.linkedin.com/in/anuraj-dhillon
 Aparna Gopal | UX Researcher | www.linkedin.com/in/aparnagopal
-Asad Haider | UX researcher | linkedin.com/in/asadhaider333
+Asad Haider | UX researcher | www.linkedin.com/in/asadhaider333
 Ayah Abo-Basha | UX Researcher | www.linkedin.com/in/ayah-abo-basha
 Bilkish Gautham | Product Manager | -
 Brian Dick | UX Researcher | www.linkedin.com/in/brian-dick
@@ -65,8 +65,7 @@ Sophie Delsaux | UX researcher | https://www.linkedin.com/in/sophie-delsaux
 Susan Zhuang | UI Designer | www.linkedin.com/in/yuyingsusanz
 Tin Do | Data Analyst | www.linkedin.com/in/tin-do95
 Jason McGrath | Engineer | www.linkedin.com/in/jason-mcgrath21
-Kristin Stockley | Engineer | linkedin.com/in/kristin-stockley
-
+Kristin Stockley | Engineer | www.linkedin.com/in/kristin-stockley
 
 
 ## 2021 Summer Internship (inaugural class)
