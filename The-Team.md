@@ -17,6 +17,8 @@ Annie Sun | Product Manager | www.linkedin.com/in/annie-sun-1b2443170
 Emerald Woodward | UX Designer | www.linkedin.com/in/emerald-woodward
 Sarah Williams | Engineer | www.inkedin.com/in/sarjwilli
 Michael Morgan | UX/UI Designer | www.linkedin.com/in/mklmrgn
+Karen Chung | Product Manager - UX Research | www.linkedin.com/in/skarencphd
+
 
 
 ## Former Team members who have contributed to making the 2022 Internship happen
@@ -81,3 +83,20 @@ Kristin Stockley | Engineer | www.linkedin.com/in/kristin-stockley
 
 
 
+Name	Role	LinkedIn
+Andrew Salvatore	UX researcher	[www.linkedin.com/in/andrew-salvatore](https://www.linkedin.com/in/andrew-salvatore/)
+Angela Darosh	UX Researcher	[www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)
+Bonnie Wolfe	Portfolio Manager, Executive Director HfLA	[www.linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)
+Hyun Joo Sandy Oh	UX Research Co-Lead	[www.linkedin.com/in/sandyoh](https://www.linkedin.com/in/sandyoh/)
+Jessie Liu	UX Researcher	[www.linkedin.com/in/yuehan-jessie-liu](https://www.linkedin.com/in/yuehan-jessie-liu/)
+Minji Kim	UX/UI Designer	[www.linkedin.com/in/meetminji](https://www.linkedin.com/in/meetminji/)
+Nino Dzotsenidze	UX researcher	[www.linkedin.com/in/nino-dzotsenidze](https://www.linkedin.com/in/nino-dzotsenidze/)
+Priyanka Talwar	Product Manager	[www.linkedin.com/in/priyankatalwar](https://www.linkedin.com/in/priyankatalwar/)
+Yingjie Ou	UX Research Lead	[www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)
+Joshua Fishman	Product Manager - Engineering	[www.linkedin.com/in/joshua-f](https://www.linkedin.com/in/joshua-f/)
+Karina Sato	UX/UI Designer Lead	[www.linkedin.com/in/satokarina](https://www.linkedin.com/in/satokarina/)
+Annie Sun	Product Manager	[www.linkedin.com/in/annie-sun-1b2443170](https://www.linkedin.com/in/annie-sun-1b2443170/)
+Emerald Woodward	UX Designer	[www.linkedin.com/in/emerald-woodward](https://www.linkedin.com/in/emerald-woodward/)
+Sarah Williams	Engineer	[www.inkedin.com/in/sarjwilli](https://www.linkedin.com/in/sarjwilli/)
+Michael Morgan	UX/UI Designer	[www.linkedin.com/in/mklmrgn](https://www.linkedin.com/in/mklmrgn/)
+Karen Chung	Product Manager - UX Research	[www.linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)
