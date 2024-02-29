@@ -11,6 +11,7 @@
 - [Research Plan 6: Intern Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews)
 - [Research Plan 20: Intern Interaction with HfLA Teams](https://github.com/hackforla/internship/wiki/Research-Plan-20:-Intern-Interaction-with-HfLA-Teams)
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
+- [Research Plan 25: Negative Research Experiences Survey](https://github.com/hackforla/internship/wiki/Research-Plan-25:-Negative-Research-Experiences-Survey)
 
 #### Interview prep
 
