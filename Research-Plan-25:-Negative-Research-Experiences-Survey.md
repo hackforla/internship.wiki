@@ -1,7 +1,7 @@
 # Negative Research Experience Survey
 
 ## Proposed Research Agenda:
-- Research Year/Date:  2025
+- Research Year/Date:  2024
 - Participant Type: Volunteer
   - Participant Type Abbreviation: [Participant Type Abbreviation]
   - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
