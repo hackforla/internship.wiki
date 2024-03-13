@@ -69,10 +69,22 @@ Depending on the number of responses, additional Hack for LA researchers, extern
 - RP Folder: [RP025](https://drive.google.com/drive/folders/1CXhcmCV_g2ilUpxa853Ra8FgVScHQynl?usp=drive_link)
 
 ### Research Plan (including Audience Identification documentation)
-
+### Timeline
 ### Scripts
 [Share Your Story for the HfLA Research Ethics Handbook](https://forms.gle/n9UwCkoBuexrzvrX8)
-
+### Recruitment plan for participants
+### Identification of recruitment channels for participants
+### Messaging for each type of channel (i.e. Slack, social)
+### Interest forms for UXRs
+- TBD
+### Selection criteria for participants
+- Previous or current researcher at an institution. Participants will self-select their status.
+### Consent Plan for participants
+- Participants will provide consent through submitting a voluntary Google form.
+### Research Plan (external)
+- TBD
+### Consent Form
+- Participants will provide consent through submitting a voluntary Google form.
 ### Interview recordings & transcripts 
 - NA
 ### Synthesis (Miro or Figjam)
