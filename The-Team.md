@@ -13,7 +13,6 @@ Yingjie Ou | UX Research Lead | www.linkedin.com/in/yingjieou
 Joshua Fishman | Product Manager - Engineering | www.linkedin.com/in/joshua-f
 Karina Sato | UX/UI Designer Lead | www.linkedin.com/in/satokarina
 Annie Sun | Product Manager | www.linkedin.com/in/annie-sun-1b2443170
-Emerald Woodward | UX Designer | www.linkedin.com/in/emerald-woodward
 Sarah Williams | Engineer | www.inkedin.com/in/sarjwilli
 Michael Morgan | UX/UI Designer | www.linkedin.com/in/mklmrgn
 Karen Chung | Product Manager - UX Research | www.linkedin.com/in/skarencphd
@@ -68,7 +67,7 @@ Susan Zhuang | UI Designer | www.linkedin.com/in/yuyingsusanz
 Tin Do | Data Analyst | www.linkedin.com/in/tin-do95
 Jason McGrath | Engineer | www.linkedin.com/in/jason-mcgrath21
 Kristin Stockley | Engineer | www.linkedin.com/in/kristin-stockley
-
+Emerald Woodward | UX Designer | www.linkedin.com/in/emerald-woodward
 
 ## 2021 Summer Internship (inaugural class)
 ### HfLA Delivery Team
