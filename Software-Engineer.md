@@ -1,6 +1,6 @@
 ### Software Engineer Resources
 - Repository where we are working on the microsite: https://github.com/hackforla/internship-website-design-system
-- Internship Figma
+- Internship [Figma](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=3061%3A11211&mode=design&t=akaggyIrwm2M7Xpp-1)
   - Microsite page
   - Design Systems page
 - Find [all engineering issues on the project board](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22) 
