@@ -54,5 +54,5 @@ Our meeting times can be found on the [HfLA website, TechWorkExperience page](ht
 - [Design](https://github.com/hackforla/internship/wiki/Role:-Design)
 - [Product](https://github.com/hackforla/internship/wiki/Product)
 - [Business Analyst / Data Science](Business-Analyst-Data-Science)
-- Software Engineer
+- [Software Engineer](Software-Engineer)
 - [Marketing](Marketing)
