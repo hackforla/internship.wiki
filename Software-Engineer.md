@@ -1,7 +1,7 @@
 ### Software Engineer Resources
 - Repository where we are working on the microsite: https://github.com/hackforla/internship-website-design-system
 - Internship [Figma](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=3061%3A11211&mode=design&t=akaggyIrwm2M7Xpp-1)
-  - Microsite page
+  - [Microsite Templates](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=2-54&mode=design&t=s0Z1Ef1DX8ZsawMW-0)
   - Design Systems page
 - Find [all engineering issues on the project board](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22) 
   - new developers pick a [good first issue from the prioritized backlog](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22+label%3A%22good+first+issue%22#column-14736603), and after that is completed, choose issues of increasing complexity (small, medium, large, x-large).
