@@ -2,22 +2,22 @@
 
 Name | Role | LinkedIn
 -- | -- | --
-Andrew Salvatore | UX researcher | www.linkedin.com/in/andrew-salvatore
-Angela Darosh | UX Researcher | www.linkedin.com/in/angeladarosh
-Bonnie Wolfe | Portfolio Manager, Executive Director HfLA | www.linkedin.com/in/bonnieawolfe
-Hyun Joo Sandy Oh | UX Research Co-Lead | www.linkedin.com/in/sandyoh
-Minji Kim | UX/UI Designer | www.linkedin.com/in/meetminji
-Nino Dzotsenidze | UX researcher | www.linkedin.com/in/nino-dzotsenidze
-Priyanka Talwar | Product Manager | www.linkedin.com/in/priyankatalwar
-Yingjie Ou | UX Research Lead | www.linkedin.com/in/yingjieou
-Joshua Fishman | Product Manager - Engineering | www.linkedin.com/in/joshua-f
-Karina Sato | UX/UI Designer Lead | www.linkedin.com/in/satokarina
-Annie Sun | Product Manager | www.linkedin.com/in/annie-sun-1b2443170
-Sarah Williams | Engineer | www.inkedin.com/in/sarjwilli
-Michael Morgan | UX/UI Designer | www.linkedin.com/in/mklmrgn
-Karen Chung | Product Manager - UX Research | www.linkedin.com/in/skarencphd
-
-
+| Andrew Salvatore  | UX researcher                              | [www.linkedin.com/in/andrew-salvatore](https://www.linkedin.com/in/andrew-salvatore/)                    |
+| Angela Darosh     | UX Researcher                              | [www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                            |
+| Bonnie Wolfe      | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)                            |
+| Hyun Joo Sandy Oh | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh](https://www.linkedin.com/in/sandyoh/)                                      |
+| Minji Kim         | UX/UI Designer                             | [www.linkedin.com/in/meetminji](https://www.linkedin.com/in/meetminji/)                                  |
+| Nino Dzotsenidze  | UX researcher                              | [www.linkedin.com/in/nino-dzotsenidze](https://www.linkedin.com/in/nino-dzotsenidze/)                    |
+| Priyanka Talwar   | Product Manager                            | [www.linkedin.com/in/priyankatalwar](https://www.linkedin.com/in/priyankatalwar/)                        |
+| Yingjie Ou        | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                    |
+| Joshua Fishman    | Product Manager - Engineering              | [www.linkedin.com/in/joshua-f](https://www.linkedin.com/in/joshua-f/)                                    |
+| Karina Sato       | UX/UI Designer Lead                        | [www.linkedin.com/in/satokarina](https://www.linkedin.com/in/satokarina/)                                |
+| Annie Sun         | Product Manager                            | [www.linkedin.com/in/annie-sun-1b2443170](https://www.linkedin.com/in/annie-sun-1b2443170/)              |
+| Michael Morgan    | UX/UI Designer                             | [www.linkedin.com/in/mklmrgn](https://www.linkedin.com/in/mklmrgn/)                                      |
+| Karen Chung       | Product Manager - UX Research              | [www.linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)                                  |
+| Alex Constas      | Engineer                                   | [https://www.linkedin.com/in/alex-constas-4b82a9b7/](https://www.linkedin.com/in/alex-constas-4b82a9b7/) |
+| Tyler Bray        | Engineer                                   | [https://www.linkedin.com/in/tyler-hoyt-bray/](https://www.linkedin.com/in/tyler-hoyt-bray/)             |
+| Sana Tauqir       | Engineer                                   | [https://www.linkedin.com/in/sana-tauqir](https://www.linkedin.com/in/sana-tauqir)                       |
 
 ## Former Team members who have contributed to making the 2022 Internship happen
 Name | Role | LinkedIn
