@@ -70,11 +70,15 @@ Depending on the number of responses, additional Hack for LA researchers, extern
 
 ### Research Plan (including Audience Identification documentation)
 ### Timeline
+-
 ### Scripts
 [Share Your Story for the HfLA Research Ethics Handbook](https://forms.gle/n9UwCkoBuexrzvrX8)
 ### Recruitment plan for participants
+-
 ### Identification of recruitment channels for participants
+-
 ### Messaging for each type of channel (i.e. Slack, social)
+-
 ### Interest forms for UXRs
 - TBD
 ### Selection criteria for participants
@@ -88,10 +92,11 @@ Depending on the number of responses, additional Hack for LA researchers, extern
 ### Interview recordings & transcripts 
 - NA
 ### Synthesis (Miro or Figjam)
-
+-
 ### Presentation of Findings	
-
+-
 ### Action Items Spreadsheet
+-
 
 ---
 ### Related Wiki Pages
