@@ -5,6 +5,7 @@
 #### Wiki Templates
 - [WIKI Template for Research Plan](https://github.com/hackforla/internship/wiki/research-wiki-template)
 - [WIKI Template for Research Roadmap](https://github.com/hackforla/internship/wiki/research-roadmap-wiki-template)
+
 #### Google Doc Templates
 - [TWE: Template: Report Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
 - [TWE: Template: Research Roadmap](https://docs.google.com/document/d/1_4ihjsfKFiRNEZQnlihhRMYwPaM7WoSZNauY3GTbdpI/template/preview)
@@ -12,14 +13,25 @@
   - [TWE: How to use the Research Plan template](https://docs.google.com/document/d/1Cwc0w4ZPUI8989w3jU8BW2LzLK_Tl5gHdI0VxN5ej0o/preview)
 - [TWE: Template: Interview Instructions](https://docs.google.com/document/d/1YKJZHejAAvX19NfPh1AKC4k3CuX0nrJQq9N3BXBAB2U/template/preview)
 - [TWE: Template: Interview Summary Template](https://docs.google.com/document/d/1luEGeQCJEXX3p2li4ZL7UbPa1mwjc7X0Tnxh6Yhkfr8/template/preview)
+- [TWE: Template: Case Study Report](https://docs.google.com/document/d/13GBl5vmR6eeB69XgtM-vz2hvwbS--L27DbSbQ7BrLx0/template/preview)
+
+
 #### Google Sheet Templates
 - [TWE: Template: Generic Spreadsheet](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
+- [TWE: Template: Research Plans and Goals Chart Spreadsheet](https://docs.google.com/spreadsheets/d/1TA0AGHKFhb4b3IbylfGAytoHmaDmfjsSuPPuEVlqCF0/template/preview)
+- [TWE: Template: Timeline Table](https://docs.google.com/spreadsheets/d/1dOQ0l8n8uCWqQagke3JLQWehqKBonvNV31JsFD-87yE/template/preview)
 - [TWE: Template: Interview Session Roll Call Spreadsheet](https://docs.google.com/spreadsheets/d/1dmJJLaBDBiZWy4-dmdxG3XqP4OemR5aJTOScD_GsoLc/template/preview)
-- [TWE: Template: Interview Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview)
+- [TWE: Template: Interview Recordings and Transcriptions Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview)
 - [TWE: Template: Interview Matrix Analysis](https://docs.google.com/spreadsheets/d/14oYsDizKCsGN9gxw0wAlZvrrvbSul-INAtcxlOf7row/template/preview)
+- [TWE: Template: Action Steps](https://docs.google.com/spreadsheets/d/1BFmVBkkuRvDgBZkumXr5FPiLgdyPgr1KFUZ0rBTUsw0/template/preview)
+
+
 
 #### Google Form Templates
 - [TWE: Template: Research Form](https://docs.google.com/forms/d/1m0rTEzHg2BZcaSqy0rSUvHB5-Oqg2t8jaOimQPX9uVE/template/preview)
+
+#### Google Slide Templates
+- [TWE: Template: Generic Slides](https://docs.google.com/presentation/d/1m7cYJ9jeH-z6bUv9xiHOjxmBUmANZrKs7YtQbNVfqgY/template/preview)
 
 #### Issue Templates
 - [Research: Roadmap](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roadmap%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+0.50pt&template=research--roadmap.md&title=TWE%3A+Research+Roadmap+%5Bname+of+type%5D) The start of a new roadmap
