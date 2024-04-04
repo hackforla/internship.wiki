@@ -31,7 +31,7 @@ View the Brand [Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC
 
 ### Forms
 - [Generic Form Template](https://docs.google.com/forms/d/17EjOUj99cXfbWjG_7q4BzN63joMXUn1nWoAqrKBmlr4/template/preview)
--[Research Form Template](https://docs.google.com/forms/d/1m0rTEzHg2BZcaSqy0rSUvHB5-Oqg2t8jaOimQPX9uVE/template/preview)
+- [Research Form Template](https://docs.google.com/forms/d/1m0rTEzHg2BZcaSqy0rSUvHB5-Oqg2t8jaOimQPX9uVE/template/preview)
 #### Header for forms
 ![TWE_form_header](https://user-images.githubusercontent.com/37763229/173170669-7d738404-90af-4145-a9dd-e56f58ce9062.png)
 #### Color for forms
