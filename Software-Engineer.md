@@ -1,6 +1,7 @@
 ### Software Engineer Resources
-- Repository where we are working on the microsite: https://github.com/hackforla/internship-website-design-system
+- [Microsite Repo](https://github.com/hackforla/internship-website-design-system)
 - Internship [Figma](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=3061%3A11211&mode=design&t=akaggyIrwm2M7Xpp-1)
+
   - [Microsite Templates](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=2-54&mode=design&t=s0Z1Ef1DX8ZsawMW-0)
   - Design Systems page
   - Help files
@@ -27,5 +28,3 @@
   - [How to include snippets](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown-extensions/#snippets)
   - [Snippets Documentation](https://facelessuser.github.io/pymdown-extensions/extensions/snippets/)
 
-### Future links
-- [https://hackforla.github.io/internship-website-design-system/] Design system URL (currently not showing the design system)
