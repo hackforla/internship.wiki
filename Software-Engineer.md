@@ -9,7 +9,7 @@
 - Find [all engineering issues on the project board](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22) 
 
 
-###Getting Started
+### Getting Started
 - new developers pick a [good first issue from the prioritized backlog](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22+label%3A%22good+first+issue%22#column-14736603), and after that is completed, choose issues of increasing complexity (small, medium, large, x-large).
 - [How to Setup locally](https://github.com/hackforla/internship/wiki/Setup-the-Microsite-Locally-with-Docker)
  
