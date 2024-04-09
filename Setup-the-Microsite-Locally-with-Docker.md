@@ -7,8 +7,8 @@
 ### Setting up the development environment
 
 1. Fork and Clone this Repository (see **Working with forks and branches** below)
-   `git clone <your-forked-repository-url>`
-   `cd <repository-name>`
+   `git clone hackforla/internship-website-design-system`
+   `cd internship-website-design-system`
 2. Build the Docker image. `docker build -t mkdocs-site .`
    This command builds a Docker image named `mkdocs-site` from the Dockerfile in the current directory.
 3. Run the Docker container.
