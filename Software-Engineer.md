@@ -5,7 +5,6 @@
 - [Connect component in Figma to GitHub Files](Connect-component-in-Figma-to-GitHub-Files)
  - Help files
    - [How to develop microsite pages using Snippets](https://github.com/hackforla/internship/wiki/How-to-Create-a-Design-System-Microsite-Page-using-Snippets)
-   - [How to install the GitHub/Figma plugin for linking GitHub files in Figma](https://www.figma.com/community/plugin/1220512233196109878/github)
    - How to link Figma component to the SASS file on GitHub
 - Find [all engineering issues on the project board](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22) 
 
