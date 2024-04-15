@@ -2,6 +2,7 @@
 - [Microsite Repo](https://github.com/hackforla/internship-website-design-system)
 - Internship [Figma](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=3061%3A11211&mode=design&t=akaggyIrwm2M7Xpp-1)
 - [Microsite Templates](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?type=design&node-id=2-54&mode=design&t=s0Z1Ef1DX8ZsawMW-0)
+- [Connect component in Figma to GitHub Files]()
  - Help files
    - [How to develop microsite pages using Snippets](https://github.com/hackforla/internship/wiki/How-to-Create-a-Design-System-Microsite-Page-using-Snippets)
    - [How to install the GitHub/Figma plugin for linking GitHub files in Figma](https://www.figma.com/community/plugin/1220512233196109878/github)
