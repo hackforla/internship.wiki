@@ -7,7 +7,7 @@
    - [How to develop microsite pages using Snippets](https://github.com/hackforla/internship/wiki/How-to-Create-a-Design-System-Microsite-Page-using-Snippets)
    - How to link Figma component to the SASS file on GitHub
 - Find [all engineering issues on the project board](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22) 
-- [Javascript Hacks included in the Microsite](HACKS.md)
+- [Javascript Hacks included in the Design System](Design-system-javascript.md)
 
 
 ### Getting Started
