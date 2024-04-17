@@ -8,8 +8,8 @@
 - Interview/Survey Type: Intake and Exit Surveys
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: [Intern Research Overview]()
-- Roadmap document: [TWE: Research Roadmap: Interns]() 
+- Wiki page: [Intern Research Overview]
+- Roadmap document: [TWE: Research Roadmap: Interns]
 
 ## Summary of Research 
 
@@ -34,7 +34,7 @@ This study will only focus on the intern’s technical skills, such as coding.
 - No research has been completed for this RP.
 
 ## All Issues
-- Label: [Research: RP019]()
+- Label: [Research: RP019]
 
 ## Outstanding task items
 
