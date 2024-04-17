@@ -8,8 +8,8 @@
 - Interview/Survey Type: Intake and Exit Surveys
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
-- Roadmap document: [TWE: Research Roadmap: Interns](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit?usp=sharing) 
+- Wiki page: [Intern Research Overview]()
+- Roadmap document: [TWE: Research Roadmap: Interns]() 
 
 ## Summary of Research 
 
@@ -34,28 +34,15 @@ This study will only focus on the intern’s technical skills, such as coding.
 - No research has been completed for this RP.
 
 ## All Issues
-- Label: [Research: RP019](https://github.com/hackforla/internship/labels/Research%3A%20RP019)
+- Label: [Research: RP019]()
 
 ## Outstanding task items
-* Develop the research roadmap details
-* Create a full research plan
-* Research Plan (internal)
-* Timeline
-* Forms/Survey/Script
-* emails text (if required)
-* recruitment plan (if required)
-* identification of recruitment channels
-* messaging for each type of channel
-* interest forms
-* selection criteria
-* Consent Plan
-* Research Plan (external) - this is a subset of the internal
-* Consent Form
+
 
 ## Assets
 ### Google Drive folders
-- Type folder: [Intern](https://drive.google.com/drive/folders/1ngCaLZ0Ii4p9MN7Sg16dRW1iyKIeqQF-)
-- RP Folder: [RP19](https://drive.google.com/drive/folders/1L76hXf2YYcl21N27oL65QRJpp8lCRnGi)
+- Type folder: [Type]()
+- RP Folder: [RP000]()
 
 ### Research Plan (including Audience Identification documentation)
 
