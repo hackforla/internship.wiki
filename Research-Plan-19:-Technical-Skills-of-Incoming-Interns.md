@@ -34,7 +34,7 @@ This study will only focus on the intern’s technical skills, such as coding.
 - No research has been completed for this RP.
 
 ## All Issues
-- Label: [Research: RP019]
+- Label: [Feature: RP###]()
 
 ## Outstanding task items
 
@@ -42,7 +42,7 @@ This study will only focus on the intern’s technical skills, such as coding.
 ## Assets
 ### Google Drive folders
 - Type folder: [Type]()
-- RP Folder: [RP000]()
+- RP Folder: [RP###]()
 
 ### Research Plan (including Audience Identification documentation)
 
