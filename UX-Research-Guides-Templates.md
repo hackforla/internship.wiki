@@ -1,6 +1,3 @@
-### TWE Design Process Overview
-- [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
-
 ### TWE UX Research Guides & Templates
 #### Wiki Templates
 - [WIKI Template for Research Plan](https://github.com/hackforla/internship/wiki/research-wiki-template)
@@ -25,8 +22,6 @@
 - [TWE: Template: Interview Matrix Analysis](https://docs.google.com/spreadsheets/d/14oYsDizKCsGN9gxw0wAlZvrrvbSul-INAtcxlOf7row/template/preview)
 - [TWE: Template: Action Steps](https://docs.google.com/spreadsheets/d/1BFmVBkkuRvDgBZkumXr5FPiLgdyPgr1KFUZ0rBTUsw0/template/preview)
 
-
-
 #### Google Form Templates
 - [TWE: Template: Research Form](https://docs.google.com/forms/d/1m0rTEzHg2BZcaSqy0rSUvHB5-Oqg2t8jaOimQPX9uVE/template/preview)
 
@@ -48,6 +43,10 @@
 * [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
 * Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
 *  [ TWE: Naming Convention for Research Participants and UX Researchers](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744/edit?usp=share_link)
+
+### TWE Design Process Overview
+- [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
+
 
 ### External Resources
 * [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
