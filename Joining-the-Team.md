@@ -29,6 +29,7 @@ Our meeting times can be found on the [HfLA website, TechWorkExperience page](ht
   1. Only one person should be assigned to each issue (exception: multiple people can be assigned to an agenda)
   1. Only one issue should be assigned to a person (exception: you can be assigned also to agendas)
   1. All issues will have helpful links. When you are assigned to an issue, look for the Resources section.
+     1. Tip: Use two windows side by side. One with the issue open and the other one with resource links displayed to avoid back and forth. To prevent loss of work, refresh both windows after each edit.
   1. Any links to materials you create or find while working on the issue should be added to the Resources section. 
   1. If there are questions needed (i.e., you have a blocker, then you can put the issue in the questions and review column with a note about what you need as the last comment).  Please do not assign the person you need help from to the issue.  _This is how Bonnie got assigned to 100 issues. 💀_
   1. Provide weekly updates (in comments at the bottom of your issue) using this template
