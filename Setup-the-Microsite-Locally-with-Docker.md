@@ -12,7 +12,7 @@
 3. Build the Docker image. `docker build -t mkdocs-site .`
    This command builds a Docker image named `mkdocs-site` from the Dockerfile in the current directory.
 4. Run the Docker container.
-   `docker run -p 8000:8000 mkdocs-site`
+   `docker run -p 8000:8000 -v $(pwd):/app {your-project-name}`
    This command runs the `mkdocs-site` image as a container and maps the container's port 8000 to port 8000 on your host machine, allowing you to access the MkDocs server.
 
 ### Notes
