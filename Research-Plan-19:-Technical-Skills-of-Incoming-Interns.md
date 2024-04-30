@@ -34,7 +34,7 @@ This study will only focus on the intern’s technical skills, such as coding.
 - No research has been completed for this RP.
 
 ## All Issues
-- Label: [Feature: RP###]()
+- Label: [Feature: RP###](https://github.com/hackforla/internship/labels/Research%3A%20RP019)
 
 ## Outstanding task items
 
