@@ -42,7 +42,7 @@ This study will only focus on the intern’s technical skills, such as coding.
 ## Assets
 ### Google Drive folders
 - Type folder: [Type]([Intern](https://github.com/hackforla/internship/wiki/Intern-Research-Overview))
-- RP Folder: [RP###]()
+- RP Folder: [RP019]()
 
 ### Research Plan (including Audience Identification documentation)
 
