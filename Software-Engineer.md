@@ -12,6 +12,7 @@
 ### Getting Started
 - new developers pick a [good first issue from the prioritized backlog](https://github.com/hackforla/internship/projects/1?card_filter_query=label%3A%22role%3A+engineering%22+label%3A%22good+first+issue%22#column-14736603), and after that is completed, choose issues of increasing complexity (small, medium, large, x-large).
 - [How to Setup locally](https://github.com/hackforla/internship/wiki/Setup-the-Microsite-Locally-with-Docker)
+- How to set up locally (See [Contributing, How to set up locally ](https://github.com/hackforla/internship-website-design-system/blob/main/CONTRIBUTING.md#setup-locally))
  
 
 - [How to create a Design System Component using snippets to Template Code](https://github.com/hackforla/internship/wiki/How-to-Create-a-Design-System-Microsite-Page-using-Snippets)
