@@ -37,7 +37,22 @@ This study will only focus on the intern’s technical skills, such as coding.
 - Label: [Feature: RP019](https://github.com/hackforla/internship/labels/Research%3A%20RP019)
 
 ## Outstanding task items
-
+- Research Plan (internal)
+- Timeline
+- Forms/Survey/Script
+- Emails text to parents if participants are minor (if required)
+- Recruitment plan for extra UXRs (if required)
+- Selection criteria for UXRs (if required)
+- Identification of recruitment channels for UXRs (if required)
+- UXRs recruitment message draft for each type of channel (i.e. Slack, social) (if required)
+- Interest forms for UXRs (if required)
+- Recruitment plan for participants(if required)
+- Selection criteria participants (if required)
+- Identification of recruitment channels for participants (if required)
+- Participants recruitment message draft for each type of channel (i.e. Slack, social) (if required)
+ Consent Plan for participants
+ Research Plan (external) - this is a subset of the internal
+ Consent Form
 
 ## Assets
 ### Google Drive folders
