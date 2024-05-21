@@ -50,9 +50,9 @@ This study will only focus on the intern’s technical skills, such as coding.
 - Selection criteria participants (if required)
 - Identification of recruitment channels for participants (if required)
 - Participants recruitment message draft for each type of channel (i.e. Slack, social) (if required)
- Consent Plan for participants
- Research Plan (external) - this is a subset of the internal
- Consent Form
+-Consent Plan for participants
+-Research Plan (external) - this is a subset of the internal
+-Consent Form
 
 ## Assets
 ### Google Drive folders
