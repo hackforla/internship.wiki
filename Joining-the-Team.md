@@ -21,7 +21,7 @@ Our meeting times can be found on the [HfLA website, TechWorkExperience page](ht
 - Please note that any meetings that fall on the 1st through the 7th are leads only planning.
 
 ### How we work
-- our [GitHub project board](https://github.com/orgs/hackforla/projects/64) uses Kanban automation and methodology
+- our [GitHub project board](https://github.com/orgs/hackforla/projects/64/views/1) uses Kanban automation and methodology
 - Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
 - Follow these tips and guidelines
   1. Items in the prioritized backlog column are not assigned yet
