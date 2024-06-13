@@ -1,7 +1,5 @@
 ## Current Team 
 
- Outer pipes  Cell padding 
-No sorting
 | Name                 | Role                                       | LinkedIn                                                                                                         |
 | -------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
 | Angela Darosh        | UX Researcher                              | [www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                                    |
