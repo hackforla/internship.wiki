@@ -3,9 +3,9 @@
 # Research Plan 8 : Mentor Intake Interviews
 
 
-## Research Date: 
+## Research Plan Agenda: 
 This research needs to be conducted and completed in the first week of the mentorship program. 
-- Research Year: 2022 (The team decided not to conduct the mentor intake interviews in 2022 due to the compressed timeframe of this project and limited resources)
+- Research Year: TBD (The team decided not to conduct the mentor intake interviews in 2022 due to the compressed timeframe of this project and limited resources)
 - Participant Type: Mentor
   - Participant Type Abbreviation: M 
   - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
