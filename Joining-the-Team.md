@@ -15,13 +15,16 @@ Welcome to the internship team.  This guide will help get you up to speed on wha
    1. Adding you to Figma
    1. Adding you to 1Password if needed
 1. Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
+1. Learn how to write on GitHub if you haven't used Markdown language before 
+   1. [Quickstart for writing on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
+   1. [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ### Meeting Times
 Our meeting times can be found on the [HfLA website, TechWorkExperience page](https://www.hackforla.org/projects/tech-work-experience) 
 - Please note that any meetings that fall on the 1st through the 7th are leads only planning.
 
 ### How we work
-- our [GitHub project board](https://github.com/orgs/hackforla/projects/64/views/1) uses Kanban automation and methodology
+- Our [GitHub project board](https://github.com/orgs/hackforla/projects/64/views/1) uses Kanban automation and methodology
 - Read the [Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
 - Follow these tips and guidelines
   1. Items in the prioritized backlog column are not assigned yet
