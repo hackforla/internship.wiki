@@ -20,7 +20,7 @@
 | Muntaza Kehase       | UI/UX Research                             | [https://www.linkedin.com/in/munti/](https://www.linkedin.com/in/munti/)                                         |
 | Nate Floyd           | UX Research                                |                                                                                                                  |
 | Nikileshwari Prasadh | Engineer                                   | [www.linkedin.com/in/niki-prasadh](http://www.linkedin.com/in/niki-prasadh)                                      |
-| Sonalika Dammannapeta | Product Manager       | [https://www.linkedin.com/in/sonalika-d-27343ba4/(https://www.linkedin.com/in/sonalika-d-27343ba4)
+| Sonalika Dammannapeta | Product Manager       | [https://www.linkedin.com/in/sonalika-d-27343ba4/](https://www.linkedin.com/in/sonalika-d-27343ba4)
 
 
 ## Past Contributors
