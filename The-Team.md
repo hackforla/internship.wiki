@@ -20,7 +20,7 @@
 | Muntaza Kehase       | UI/UX Research                             | [https://www.linkedin.com/in/munti/](https://www.linkedin.com/in/munti/)                                         |
 | Nate Floyd           | UX Research                                |                                                                                                                  |
 | Nikileshwari Prasadh | Engineer                                   | [www.linkedin.com/in/niki-prasadh](http://www.linkedin.com/in/niki-prasadh)                                      |
-
+| Sonalika Dammannapeta | Product Manager       | [https://www.linkedin.com/in/sonalika-d-27343ba4/(https://www.linkedin.com/in/sonalika-d-27343ba4)
 
 
 ## Past Contributors
@@ -78,4 +78,4 @@
 | Emerald Woodward      | UX Designer           | [www.linkedin.com/in/emerald-woodward](https://www.linkedin.com/in/emerald-woodward/)                                                     |
 | Sarah Williams        | Engineer              | [www.inkedin.com/in/sarjwilli](https://www.linkedin.com/in/sarjwilli/)                                                                    |
 | Tyler Bray            | Engineer              | [https://www.linkedin.com/in/tyler-hoyt-bray/](https://www.linkedin.com/in/tyler-hoyt-bray/)                                              |
-| Sana Tauqir           | Engineer              | [https://www.linkedin.com/in/sana-tauqir](https://www.linkedin.com/in/sana-tauqir)                                                        | Sonalika Dammannapeta | Product Manager       | [https://www.linkedin.com/in/sonalika-d-27343ba4/(https://www.linkedin.com/in/sonalika-d-27343ba4)
+| Sana Tauqir           | Engineer              | [https://www.linkedin.com/in/sana-tauqir](https://www.linkedin.com/in/sana-tauqir)                                                        
