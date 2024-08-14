@@ -13,7 +13,7 @@
 | Annie Sun             | Product Manager                            | [www.linkedin.com/in/annie-sun-1b2443170](https://www.linkedin.com/in/annie-sun-1b2443170/)                      |
 | Michael Morgan        | UX/UI Designer                             | [www.linkedin.com/in/mklmrgn](https://www.linkedin.com/in/mklmrgn/)                                              |
 | Karen Chung           | Product Manager - UX Research              | [www.linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)                                          |
-| Jinyan Xiang          | UX Research                                | [https://www.linkedin.com/in/jinyanxiang/](https://www.linkedin.com/in/jinyanxiang/)                             |
+| Jinyan Xiang          | UX Research Co-Lead                        | [https://www.linkedin.com/in/jinyanxiang/](https://www.linkedin.com/in/jinyanxiang/)                             |
 | Salome M-Shieh        | UX Reseach / UX design                     | [(14) Salome Moshfegh-Shieh \| LinkedIn](https://www.linkedin.com/in/salome-moshfegh-shieh-3a34521b/)            |
 | Katya Khlystova       | UX Research                                | [https://www.linkedin.com/in/ekaterina-katya-khlystova/](https://www.linkedin.com/in/ekaterina-katya-khlystova/) |
 | Muntaza Kehase        | UI/UX Research                             | [https://www.linkedin.com/in/munti/](https://www.linkedin.com/in/munti/)                                         |
