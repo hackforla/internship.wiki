@@ -22,7 +22,6 @@ Welcome to the internship team.  This guide will help get you up to speed on wha
 ### Meeting Times
 Our meeting times can be found on:
 - [HfLA website, TechWorkExperience page](https://www.hackforla.org/projects/tech-work-experience) 
-- [Meeting Times](https://github.com/hackforla/internship/wiki/Meeting-Times)
 - Please note that any meetings that fall on the 1st through the 7th are leads only planning.
 
 ### How we work
