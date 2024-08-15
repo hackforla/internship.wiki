@@ -23,6 +23,7 @@
 ### ![HfLA Volunteers](https://user-images.githubusercontent.com/98001179/225410190-ef1094d7-b908-4016-a8bc-96780f72b562.png)
 - [Overview](https://github.com/hackforla/internship/wiki/Hack-for-LA-Volunteers)
 - [Research Plans and Goals](https://github.com/hackforla/internship/wiki/HfLA-Volunteers-Research-Plans-and-Goals)
+- [Recommended Books](https://github.com/hackforla/internship/wiki/Recommended-Books)
 
 ### TWE Team Members
 (People making the internship program happen)
