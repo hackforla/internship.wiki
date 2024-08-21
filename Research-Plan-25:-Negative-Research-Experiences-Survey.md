@@ -55,7 +55,7 @@ The window for collecting responses will cover a three-month period.
 The data collected here will serve as examples to ground analysis and provide guidelines for researchers to follow in the Hack for LA's Research Ethics Guide. The stories and information collected may be used for group discussions on teams that are preparing to start a research project.
 
 ## Current Status
-- Work in progress
+- The research plan has been created and is in progress. No data have been collected
 
 ## All Issues
 - Label: [Feature: RP025](https://github.com/hackforla/internship/labels/Research%3A%20RP025)
@@ -69,6 +69,7 @@ Depending on the number of responses, additional Hack for LA researchers, extern
 - RP Folder: [RP025](https://drive.google.com/drive/folders/1CXhcmCV_g2ilUpxa853Ra8FgVScHQynl?usp=drive_link)
 
 ### Research Plan (including Audience Identification documentation)
+- [TWE: IS24: RP025: Negative Research Experience Research Plan](https://docs.google.com/document/d/1C4wbihFYyD6wcQNZ1_MPjGtOkiKK3vkpzYtvL9IQuYM/edit?usp=drive_link)
 ### Timeline
 -
 ### Scripts
