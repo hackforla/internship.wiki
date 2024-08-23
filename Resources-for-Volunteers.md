@@ -5,11 +5,8 @@
 1. [How to format issues in GitHub project boards](https://docs.google.com/document/d/1tYJVRJHQ9juQC3bNMtwqt6Z8y1BYLfrtp6ejZI9TCF4/edit)
 1. [HOW TO KANBAN FOR SUCCESSFUL OPEN SOURCE PROJECTS](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4)
 1. [How to update your issue](How-to-give-updates-on-your-issues)
-
-##Additional Links
-1. [Intern Onboarding Deck](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.gd0de62c6b7_1_0)
 1. [Linkedin Workshop Deck - WIP](https://docs.google.com/presentation/d/1qEnWq4rPxZm0ZtEsa1T0HoNpjuLxvJU2SlweiLYugwo/edit#slide=id.ge1b9cfd85e_1_138)
-1. [Kanban Guide](https://docs.google.com/document/d/1ghc75Gio-Hfs_rpdSozOMmmdpdzFbze5ElLTvbrIS1U/edit#heading=h.nl3p4nf4eqb4)
+1. [Intern Onboarding Deck](https://docs.google.com/presentation/d/1w9086NcRYTGQeTjbp6F0F2YDVSSVDkCiPDkCYxuOloE/edit#slide=id.gd0de62c6b7_1_0)
 
 ### Project Resources
 - [Figma](https://www.figma.com/files/team/1022346700206546118/Internship?fuid=775836858007206739)
