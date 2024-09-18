@@ -1,7 +1,6 @@
 ## Current Team 
 
 | Name                  | Role                                       | LinkedIn                                                                                              
-|
 | --------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
 | Angela Darosh         | UX Researcher                              | [www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                            |
 | Bonnie Wolfe          | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)                            |
