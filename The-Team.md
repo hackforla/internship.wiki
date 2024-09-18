@@ -1,24 +1,25 @@
 ## Current Team 
 
 | Name                  | Role                                       | LinkedIn                                                                                              |
-| --------------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
-| Angela Darosh         | UX Researcher                              | [www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                         |
-| Bonnie Wolfe          | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)                         |
-| Hyun Joo Sandy Oh     | UX Research Co-Lead                        | [www.linkedin.com/in/sandyoh](https://www.linkedin.com/in/sandyoh/)                                   |
-| Priyanka Talwar       | Product Manager                            | [www.linkedin.com/in/priyankatalwar](https://www.linkedin.com/in/priyankatalwar/)                     |
-| Yingjie Ou            | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                 |
-| Joshua Fishman        | Product Manager - Engineering              | [www.linkedin.com/in/joshua-f](https://www.linkedin.com/in/joshua-f/)                                 |
-| Annie Sun             | Product Manager                            | [www.linkedin.com/in/annie-sun-1b2443170](https://www.linkedin.com/in/annie-sun-1b2443170/)           |
-| Michael Morgan        | UX/UI Designer                             | [www.linkedin.com/in/mklmrgn](https://www.linkedin.com/in/mklmrgn/)                                   |
-| Karen Chung           | Product Manager - UX Research              | [www.linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)                               |
-| Jinyan Xiang          | UX Research Co-Lead                        | [https://www.linkedin.com/in/jinyanxiang/](https://www.linkedin.com/in/jinyanxiang/)                  |
-| Salome M-Shieh        | UX Reseach / UX design                     | [(14) Salome Moshfegh-Shieh \| LinkedIn](https://www.linkedin.com/in/salome-moshfegh-shieh-3a34521b/) |
-| Muntaza Kehase        | UI/UX Research                             | [https://www.linkedin.com/in/munti/](https://www.linkedin.com/in/munti/)                              |
-| Nate Floyd            | UX Research                                |                                                                                                       |
-| Nikileshwari Prasadh  | Engineer                                   | [www.linkedin.com/in/niki-prasadh](http://www.linkedin.com/in/niki-prasadh)                           |
-| Sonalika Dammannapeta | Product Manager                            | [https://www.linkedin.com/in/sonalika-d-27343ba4/](https://www.linkedin.com/in/sonalika-d-27343ba4/)  |
-| sankshay pusa         | engineer                                   |              
-
+| --------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| Angela Darosh         | UX Researcher                              | [www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                            |
+| Bonnie Wolfe          | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)                            |
+| Priyanka Talwar       | Product Manager                            | [www.linkedin.com/in/priyankatalwar](https://www.linkedin.com/in/priyankatalwar/)                        |
+| Yingjie Ou            | UX Research Lead                           | [www.linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                    |
+| Joshua Fishman        | Product Manager - Engineering              | [www.linkedin.com/in/joshua-f](https://www.linkedin.com/in/joshua-f/)                                    |
+| Annie Sun             | Product Manager                            | [www.linkedin.com/in/annie-sun-1b2443170](https://www.linkedin.com/in/annie-sun-1b2443170/)              |
+| Michael Morgan        | UX/UI Designer                             | [www.linkedin.com/in/mklmrgn](https://www.linkedin.com/in/mklmrgn/)                                      |
+| Karen Chung           | Product Manager - UX Research              | [www.linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)                                  |
+| Jinyan Xiang          | UX Research Co-Lead                        | [https://www.linkedin.com/in/jinyanxiang/](https://www.linkedin.com/in/jinyanxiang/)                     |
+| Muntaza Kehase        | UI/UX Designer                             | [https://www.linkedin.com/in/munti/](https://www.linkedin.com/in/munti/)                                 |
+| Nate Floyd            | UX Research                                |                                                                                                          |
+| Nikileshwari Prasadh  | Engineer                                   | [www.linkedin.com/in/niki-prasadh](http://www.linkedin.com/in/niki-prasadh)                              |
+| Sonalika Dammannapeta | Product Manager                            | [https://www.linkedin.com/in/sonalika-d-27343ba4/](https://www.linkedin.com/in/sonalika-d-27343ba4/)     |
+| sankshay pusa         | engineer                                   |                                                                                                          |
+| Kevin Moutoucarpin    | UX Designer                                | [https://www.linkedin.com/in/kevinmoutoucarpin/](https://www.linkedin.com/in/kevinmoutoucarpin/)         |
+| Jovy Flagg            | UI/UX Designer                             | [https://www.linkedin.com/in/jovyflagg/](https://www.linkedin.com/in/jovyflagg/)                         |
+| Anam Nasim            | UX Research                                | [https://www.linkedin.com/in/anamnasim26](https://www.linkedin.com/in/anamnasim26)                       |
+| Joshua Cohen-Arcamone | UX Researcher                              | [https://www.linkedin.com/in/joshua-cohen-arcamone/](https://www.linkedin.com/in/joshua-cohen-arcamone/) |
 ## Past Contributors
 
 | Name                  | Role                  | LinkedIn                                                                                                                                  |
