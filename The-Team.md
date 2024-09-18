@@ -1,8 +1,7 @@
 ## Current Team 
 
-| Name                  | Role                                       | LinkedIn                                                                                              
-|
-| --------------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Name                  | Role                                       | LinkedIn                                                                                                 |
+| --------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
 | Angela Darosh         | UX Researcher                              | [www.linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                            |
 | Bonnie Wolfe          | Portfolio Manager, Executive Director HfLA | [www.linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)                            |
 | Priyanka Talwar       | Product Manager                            | [www.linkedin.com/in/priyankatalwar](https://www.linkedin.com/in/priyankatalwar/)                        |
@@ -21,6 +20,7 @@
 | Jovy Flagg            | UI/UX Designer                             | [https://www.linkedin.com/in/jovyflagg/](https://www.linkedin.com/in/jovyflagg/)                         |
 | Anam Nasim            | UX Research                                | [https://www.linkedin.com/in/anamnasim26](https://www.linkedin.com/in/anamnasim26)                       |
 | Joshua Cohen-Arcamone | UX Researcher                              | [https://www.linkedin.com/in/joshua-cohen-arcamone/](https://www.linkedin.com/in/joshua-cohen-arcamone/) |
+
 ## Past Contributors
 
 | Name                  | Role                  | LinkedIn                                                                                                                                  |
