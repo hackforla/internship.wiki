@@ -56,3 +56,4 @@ View the Brand [Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC
 
 ## Relevant Links:
 - [Website team figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3) - this team has a working design system and color palette
+- [TWE Internship team figma](https://www.figma.com/design/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?t=zuxZLGBVvGvww28n-0) 
