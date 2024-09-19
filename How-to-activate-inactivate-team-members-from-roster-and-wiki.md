@@ -13,7 +13,7 @@ Watch the video guide below, or you can follow the text instructions.
 4. Select all filled cells, including the heading row
 5. Copy cells
 6. Open a new browser window
-7. Open a `Google Sheets to markdown converter` program (if you don't know one, you can a search and choose an appropriate option, or here are possible options: [Option 1](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/), [Option 2](https://boost-tool.com/en/tools/md_table), [Option 3](https://tableconvert.com/#google_vignette)]
+7. Open a `Google Sheets to markdown converter` program (if you don't know one, you can a search and choose an appropriate option, or here are possible options: [Option 1](https://boost-tool.com/en/tools/md_table), [Option 2](https://tableconvert.com/#google_vignette), [Option 3](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/),]
 8. Follow the instructions on the markdown converter program to obtain the current team roster converted markdown format, it should instruct you to:
   * paste the active cells you copied from the "Current Team" sheet
   * choose "convert"
