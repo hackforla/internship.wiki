@@ -52,7 +52,6 @@ Survey: scaled and open-ended items
 
 ### Research Plan (including Audience Identification documentation)
 Internal: [TWE: Mentor Exit Surveys Research Plan Goals & Questions - 2022](https://docs.google.com/document/d/1bHYxFmFTX0px0XkgPCXU_FiOQ34v4WFpECpipYrM3vo/edit?usp=sharing)
-External: [TWE: Mentor Exit Surveys Research Plan Goals & Questions - 2022](https://docs.google.com/document/d/1OPpNYnRh6Dl1VyyQ6-QuPgUhgahgSX8_pwwh6Kg9ZQA/edit)
 
 ### Survey
 
