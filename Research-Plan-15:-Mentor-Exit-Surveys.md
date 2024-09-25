@@ -51,7 +51,8 @@ Survey: scaled and open-ended items
 - RP Folder: [RP15](https://drive.google.com/drive/folders/1j17obDS6E5OeFrisUJPcFE77pavg1GSP)
 
 ### Research Plan (including Audience Identification documentation)
-[Research Plan Google Doc](https://docs.google.com/document/d/1bHYxFmFTX0px0XkgPCXU_FiOQ34v4WFpECpipYrM3vo/edit?usp=sharing)
+Internal: [TWE: Mentor Exit Surveys Research Plan Goals & Questions - 2022](https://docs.google.com/document/d/1bHYxFmFTX0px0XkgPCXU_FiOQ34v4WFpECpipYrM3vo/edit?usp=sharing)
+External: [TWE: Mentor Exit Surveys Research Plan Goals & Questions - 2022](https://docs.google.com/document/d/1OPpNYnRh6Dl1VyyQ6-QuPgUhgahgSX8_pwwh6Kg9ZQA/edit)
 
 ### Survey
 
