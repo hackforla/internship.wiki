@@ -46,6 +46,7 @@
 - RP Folder: [RP18](https://drive.google.com/drive/folders/155vO6qxhhZHCXY0nOA_LZYM55Sprk_rb)
 
 ### Research Plan (including Audience Identification documentation)
+- External: [TWE: Mentor Exit Surveys Research Plan Goals & Questions - 2022](https://docs.google.com/document/d/1OPpNYnRh6Dl1VyyQ6-QuPgUhgahgSX8_pwwh6Kg9ZQA/edit)
 
 ### Scripts
 
