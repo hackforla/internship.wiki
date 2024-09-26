@@ -3,7 +3,7 @@
 - Person creating the template uses [feature: template creation (step 1)](https://github.com/hackforla/internship/issues?q=label%3A%22feature%3A+template+creation+%28step+1%29%22+is%3Aopen)
 Summary: issue to create a new template (see other labels with test in them)
 Details: This is the first step in a X step process to make a new template issue.  This issue is where a template that we need to create is specified and the draft started.
-- Person creates the testing template issue
+- Person creates the [testing template issue from template](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+missing%2C+feature%3A+research%2C+feature%3A+test+a+template+%28step+2a%29%2C+good+first+issue%2C+milestone%3A+missing%2C+Participant+Type%3A+TWE+Team+Member%2C+role%3A+UI%2FUX+research%2C+size%3A+3pt%2C+time+sensitive&projects=&template=research--test--issue-template.md&title=Research%3A+Test%3A+Issue+Template%3A+%5BReplace+with+NAME+OF+TEMPLATE%5D)
    - [status: template testing (step 2b)](https://github.com/hackforla/internship/issues?q=label%3A%22status%3A+template+testing+%28step+2b%29%22+is%3Aopen)
 Summary: added to the original template creation issue in the questions column after a test issue has been made/linked
 Details: a status label applied to the template draft so that we know we can ignore it when its in the questions column as its being testing via other issues.
