@@ -11,9 +11,6 @@
   - [Project Board filtered by UI/UX research label](https://github.com/orgs/hackforla/projects/64/views/3?filterQuery=label%3A%22PBV%3A+research%22+label%3A%22role%3A+UI%2FUX+research%22)
   - [Project Board filtered by UX research lead label](https://github.com/orgs/hackforla/projects/64/views/3?filterQuery=label%3A%22PBV%3A+research%22+label%3A%22role%3A+UX+research+lead%22)
 
----
-
-[TWE: Research: Outstanding items for Research Plans](https://docs.google.com/spreadsheets/d/1EYACJCWPRNp-ybnBuiYwrxMLcW9Lh8BtdVup5h3e9EY/edit?gid=491992055#gid=491992055)
 
 
 
