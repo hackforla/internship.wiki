@@ -3,6 +3,7 @@
   - Research Plan by Process: [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
   - Research Plan by Process: [Future Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-Future)
   - Research Plan by Number: [All Research Plans](https://github.com/hackforla/internship/wiki/Research:-Plans:-by-Number)
+  - [Outstanding Items for Research Plans](https://docs.google.com/spreadsheets/d/1EYACJCWPRNp-ybnBuiYwrxMLcW9Lh8BtdVup5h3e9EY/edit?usp=share_link)
 - [Google Drive, Research Folder](https://drive.google.com/drive/folders/1LLHYcQCRmpC3DX_ZMj4BXNCmb_XliUXd?usp=sharing)
 - [UX Research Guides and Templates for the TWE Team](UX-Research-Guides-Templates)
 - [Research Glossary](https://docs.google.com/spreadsheets/d/10omnFb1L8lM4n4Rz610UzI1E51ZMRG6tuVnphrYnay0/edit?usp=sharing)
