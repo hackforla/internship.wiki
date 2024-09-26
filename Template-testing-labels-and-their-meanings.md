@@ -3,8 +3,9 @@
 - Person creating the template uses [feature: template creation (step 1)](https://github.com/hackforla/internship/issues?q=label%3A%22feature%3A+template+creation+%28step+1%29%22+is%3Aopen)
 Summary: issue to create a new template (see other labels with test in them)
 Details: This is the first step in a X step process to make a new template issue.  This issue is where a template that we need to create is specified and the draft started.
+- Person creates the testing template issue
    - [status: template testing (step 2b)](https://github.com/hackforla/internship/issues?q=label%3A%22status%3A+template+testing+%28step+2b%29%22+is%3Aopen)
-Summary: added to issue in the questions column after a test issue has been made/linked
+Summary: added to the original template creation issue in the questions column after a test issue has been made/linked
 Details: a status label applied to the template draft so that we know we can ignore it when its in the questions column as its being testing via other issues.
 - person testing the template is assigned this issue from the prioritized backlog [feature: test a template (step 2a)](https://github.com/hackforla/internship/issues?q=label%3A%22feature%3A+test+a+template+%28step+2a%29%22+is%3Aopen)
 Summary: assigns a template from questions column to test and provides a checklist of how to test
