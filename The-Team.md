@@ -19,7 +19,7 @@
 | Kevin Moutoucarpin    | UX Designer                                | [https://www.linkedin.com/in/kevinmoutoucarpin/](https://www.linkedin.com/in/kevinmoutoucarpin/)         |
 | Jovy Flagg            | UI/UX Designer                             | [https://www.linkedin.com/in/jovyflagg/](https://www.linkedin.com/in/jovyflagg/)                         |
 | Anam Nasim            | UX Research                                | [https://www.linkedin.com/in/anamnasim26](https://www.linkedin.com/in/anamnasim26)                       |
-| Joshua Cohen-Arcamone | UX Researcher                              | [https://www.linkedin.com/in/joshua-cohen-arcamone/](https://www.linkedin.com/in/joshua-cohen-arcamone/) |
+| Mehdi Faraji          | UX Researcher                              | [https://www.linkedin.com/in/mehdi-f-379b08323/](https://www.linkedin.com/in/mehdi-f-379b08323/) |
 
 ## Past Contributors
 
@@ -49,6 +49,7 @@
 | Hyun Joo Sandy Oh     | UX Research Co-Lead    | [www.linkedin.com/in/sandyoh](https://www.linkedin.com/in/sandyoh/)                                                                       |
 | Jessie Liu            | UX Researcher          | [www.linkedin.com/in/yuehan-jessie-liu](https://www.linkedin.com/in/yuehan-jessie-liu/)                                                   |
 | Jiah Yoo              | UX researcher          | [www.linkedin.com/in/jiahyoo](http://www.linkedin.com/in/jiahyoo)                                                                         |
+| Joshua Cohen-Arcamone | UX Researcher          | [https://www.linkedin.com/in/joshua-cohen-arcamone/](https://www.linkedin.com/in/joshua-cohen-arcamone/)    |
 | Justin Lee            | UX Researcher          | [www.linkedin.com/in/justin-lee98](http://www.linkedin.com/in/justin-lee98)                                                               |
 | Kathleen Francois     | Product Manager        | [www.linkedin.com/in/kathleenmfrancois](https://www.linkedin.com/in/kathleenmfrancois/)                                                   |
 | Kathrin Gibson        | UX Researcher          | [www.linkedin.com/in/kathrin-gibson-879670218](https://www.linkedin.com/in/kathrin-gibson-879670218/)                                     |
