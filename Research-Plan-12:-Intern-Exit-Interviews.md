@@ -69,6 +69,7 @@ In-Progress. The data collection was done. Data needs to be transcribed, cleaned
 ### Interview recordings & Transcripts
 - [Intern Exit Interview Recordings Folder](https://drive.google.com/drive/folders/1MQ-w8LnADlgVqpZVYKMx0LHtzKm2f53Q)
 - [TWE: IS22: RP012: Intern Exit Interview Recording Upload Form](https://forms.gle/CQSYVL47XpcXd16F8)
+- [RP012 De-identified Transcripts](https://drive.google.com/drive/folders/1EtU3yUAHlwZrW2iPQjJruYqOtGrFwL48?usp=drive_link)
 
 ### Synthesis (Miro or Figjam)
 
