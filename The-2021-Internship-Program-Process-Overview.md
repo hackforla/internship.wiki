@@ -43,7 +43,7 @@
 ### What we will do to prepare for next year?
 * Have interns give feedback at the end of this year to be able to show to next year’s prospective interns -  completed
 * Develop calendar for running internship program
-* Publish internship details (including this FAQ) on a dedicated internship page
+* Publish internship details (including this [FAQ](https://docs.google.com/document/d/1v_ZUO0sK-CFkkOCcTA1MejDS-ohCHCzDFFG2bVciJQY/preview)) on a dedicated internship page
 * Add items to this list suggested by this year’s interns
 * Prepare the outreach materials for next year by evaluating what to reuse
 
