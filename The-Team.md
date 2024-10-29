@@ -12,13 +12,11 @@
 | Karen Chung           | Product Manager - UX Research              | [www.linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)                                  |
 | Jinyan Xiang          | UX Research Co-Lead                        | [https://www.linkedin.com/in/jinyanxiang/](https://www.linkedin.com/in/jinyanxiang/)                     |
 | Muntaza Kehase        | UI/UX Designer                             | [https://www.linkedin.com/in/munti/](https://www.linkedin.com/in/munti/)                                 |
-| Nate Floyd            | UX Research                                |                                                                                                          |
 | Nikileshwari Prasadh  | Engineer                                   | [www.linkedin.com/in/niki-prasadh](http://www.linkedin.com/in/niki-prasadh)                              |
 | Sonalika Dammannapeta | Product Manager                            | [https://www.linkedin.com/in/sonalika-d-27343ba4/](https://www.linkedin.com/in/sonalika-d-27343ba4/)     |
 | sankshay pusa         | engineer                                   |                                                                                                          |
 | Kevin Moutoucarpin    | UX Designer                                | [https://www.linkedin.com/in/kevinmoutoucarpin/](https://www.linkedin.com/in/kevinmoutoucarpin/)         |
 | Jovy Flagg            | UI/UX Designer                             | [https://www.linkedin.com/in/jovyflagg/](https://www.linkedin.com/in/jovyflagg/)                         |
-| Anam Nasim            | UX Research                                | [https://www.linkedin.com/in/anamnasim26](https://www.linkedin.com/in/anamnasim26)                       |
 | Mehdi Faraji          | UX Researcher                              | [https://www.linkedin.com/in/mehdi-f-379b08323/](https://www.linkedin.com/in/mehdi-f-379b08323/) |
 
 ## Past Contributors
@@ -28,6 +26,7 @@
 | Aditi Paul            | Co-lead UX Researcher  | [www.linkedin.com/in/draditipaul](https://www.linkedin.com/in/draditipaul/)                                                               
 | Alaisha Sayed         | UX Researcher          | [www.linkedin.com/in/alaisha](https://www.linkedin.com/in/alaisha/)                                                                       |
 | Alejandra Arevalo     | UX/UI Designer         | [www.linkedin.com/in/alejandrarevalo](https://www.linkedin.com/in/alejandrarevalo/)                                                       |
+| Anam Nasim            | UX Research            | [www.linkedin.com/in/anamnasim26](https://www.linkedin.com/in/anamnasim26)                       |
 | Andrew Salvatore      | UX researcher          | [www.linkedin.com/in/andrew-salvatore](https://www.linkedin.com/in/andrew-salvatore/)                                                     |
 | Andrew Wirth          | UX researcher          |                                                                                                                                           |
 | Annie Truong          | Product Manager        | [www.linkedin.com/in/annieandco](https://www.linkedin.com/in/annieandco/)                                                                 |
@@ -62,6 +61,7 @@
 | Minji Kim             | UX/UI Designer         | [www.linkedin.com/in/meetminji](https://www.linkedin.com/in/meetminji/)                                                                   |
 | Natalia Vechkutova    | UX Researcher          | [www.linkedin.com/in/natalia-v](https://www.linkedin.com/in/natalia-v/)                                                                   |
 | Natalie Aguilar       | UX/UI Designer         | [www.linkedin.com/in/natalie-a-aguilar](https://www.linkedin.com/in/natalie-a-aguilar/)                                                   |
+| Nate Floyd            | UX Research                                |                                                                                                          |
 | Nino Dzotsenidze      | UX researcher          | [www.linkedin.com/in/nino-dzotsenidze](https://www.linkedin.com/in/nino-dzotsenidze/)                                                     |
 | Prakhar Singh         | UX/UI Designer         | [www.linkedin.com/in/prakharsingh2209](https://www.linkedin.com/in/prakharsingh2209/)                                                     |
 | Rabia Shaikh          | Product Manager        | [www.linkedin.com/in/rabiashaikhs](https://www.linkedin.com/in/rabiashaikhs/)                                                             |
