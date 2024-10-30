@@ -1,7 +1,7 @@
 # Research Plan 23: Interns Application Interviews
 
 ## Proposed Research Agenda:
-- Research Year/Date: 2021 and 2022, and the data was consolidated in 2023
+- Research Year/Date: 2021 and 2022
 - Participant Type: I  
   - Participant Type Abbreviation: I
   - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
