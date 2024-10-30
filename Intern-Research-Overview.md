@@ -18,6 +18,7 @@
 * [Research Plan 17 - Activity Dashboard Interview](https://github.com/hackforla/internship/wiki/Research-Plan-17:-Activity-Dashboard-Interviews)
 * [Research Plan 19 - Technical Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 * [Research Plan 22 - Soft Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-22:-Soft-Skills-of-Incoming-Interns)
+* [Research Plan 23: Interns Application Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-23:-Interns-Application-Interviews)
 * [Research Plan 24 - LinkedIn of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-24:-LinkedIn-of-Incoming-Interns)
 
 
