@@ -26,6 +26,7 @@ please find our opportunities (if any) listed on the open roles pages (which you
 ## Learn more
 - [project one sheet](https://docs.google.com/document/d/1vovX2o0qiw4z9BUrH1Wb5RL9AzaveguQ1KMZ27nj11w/preview)
 - [Brand Book project](Internship-Brand-Book) - WIP
+- [SDGs for Tech Work Experience project](SDGs)
 
 ### Next steps for new team members
 - [Joining the Team](https://github.com/hackforla/internship/wiki/Joining-the-Team)
