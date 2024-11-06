@@ -78,7 +78,7 @@ Currently, the analysis is on hold until we reorganize the wiki pages and collec
 
 ### Interview recordings & Transcripts
 - [TWE: IS22: RP006: Intern Intake Interview Recording Upload Form](https://forms.gle/mb9TR7gttQpRcsUi8)
-- https://github.com/hackforla/internship/issues/642
+- [RP006 De-identified Transcripts](https://github.com/hackforla/internship/issues/642)
 
 ### Consent
 We created a new section on the website for Parents/Guardians.  All the intern consent info can be found on this page https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals
