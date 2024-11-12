@@ -39,6 +39,7 @@
 ### Scripts
 
 ### Interview recordings & transcripts 
+- [RP023 De-identified Transcripts](https://drive.google.com/drive/folders/1noJKI7lYFBTKbcfuT79I9qzFH2kyw-Z_?usp=drive_link)
 
 ### Synthesis (Miro or Figjam)
 
