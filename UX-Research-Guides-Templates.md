@@ -25,7 +25,8 @@
 
 #### Google Form Templates
 - [TWE: Template: Research Form](https://docs.google.com/forms/d/1m0rTEzHg2BZcaSqy0rSUvHB5-Oqg2t8jaOimQPX9uVE/template/preview)
-- [TWE: Template: Interview Recording Upload Form](https://docs.google.com/forms/d/1P-pVycbrwwnf1KM0QH1MPkxvkBAUYNnADbchik0IbdI/template/preview) 
+- [TWE: Template: Interview Recording Upload Form](https://docs.google.com/forms/d/1P-pVycbrwwnf1KM0QH1MPkxvkBAUYNnADbchik0IbdI/template/preview)  -- This upload form is only accessible from internship-ux@hackforla.org's Google account
+    - [TWE: Interview Recording Upload Form (responder link)](https://docs.google.com/forms/d/e/1FAIpQLSfyNm3yoIe4nyzzxFF7vnzqRtzYwh-v-2w4JJ1wZeBz8B0iaA/viewform?usp=sharing)
 
 #### Google Slide Templates
 - [TWE: Template: Generic Slides](https://docs.google.com/presentation/d/1m7cYJ9jeH-z6bUv9xiHOjxmBUmANZrKs7YtQbNVfqgY/template/preview)
