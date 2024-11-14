@@ -13,4 +13,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 ```
 
 ### Records
-https://github.com/hackforla/internship/wiki/DR:-Transcription-software-choice
+[DR: Transcription software choice](https://github.com/hackforla/internship/wiki/DR:-Transcription-software-choice)
