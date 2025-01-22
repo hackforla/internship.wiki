@@ -11,13 +11,15 @@
 |Jovy Flagg|UI/UX Designer|linkedin.com/in/jovyflagg|
 |Karen Chung|Product Manager - UX Research|linkedin.com/in/skarencphd|
 |Kevin Moutoucarpin|UX Designer|linkedin.com/in/kevinmoutoucarpin|
-|Mehdi Faraji|UX Researcher|linkedin.com/in/mehdi-f-379b08323|
 |Michael Morgan|UX/UI Designer|linkedin.com/in/mklmrgn|
-|Muntaza Kehase|UI/UX Designer|linkedin.com/in/munti|
 |Priyanka Talwar|Product Manager|linkedin.com/in/priyankatalwar|
 |Siyun Feng|engineer|linkedin.com/in/siyunfeng|
 |Sonalika Dammannapeta|Product Manager|linkedin.com/in/sonalika-d-27343ba4|
 |Yingjie Ou|UX Research Lead|linkedin.com/in/yingjieou|
+|Juan Luis Ramirez|UI/UX Designer|https://www.linkedin.com/in/juan-luis-ramirez/|
+|Mica Smith|UX Research|https://www.linkedin.com/in/micasmith|
+|Yrenia Yang|UI/UX Designer|https://www.linkedin.com/in/yrenia-yang/|
+|Neil deng|UX Research| |
 
 
 ## Past Contributors
@@ -66,8 +68,10 @@
 |Maria Sailo|Co-lead UX Researcher|linkedin.com/in/maria-s-3318b58|
 |Maricel Dizon|UX Researcher|linkedin.com/in/mariceldizon|
 |Martha Alter Hines|UX Researcher|linkedin.com/in/martha-alter-hines-uxdesign|
+|Mehdi Faraji|UX Researcher|linkedin.com/in/mehdi-f-379b08323|
 |Michelle Tran|UX Designer|linkedin.com/in/michelle-tran-664523131|
 |Minji Kim|UX/UI Designer|linkedin.com/in/meetminji|
+|Muntaza Kehase|UI/UX Designer|linkedin.com/in/munti|
 |Natalia Vechkutova|UX Researcher|linkedin.com/in/natalia-v|
 |Natalie Aguilar|UX/UI Designer|linkedin.com/in/natalie-a-aguilar|
 |Nate Floyd|UX Research|linkedin.com/in/nate-floyd|
