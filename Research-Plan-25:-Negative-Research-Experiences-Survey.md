@@ -42,7 +42,7 @@ If you would like to receive updates on the progress of this project and publica
 Did you have a negative and/or triggering moment as an interviewer? 
 
 ### Purpose
-Our goals include teaching researchers how to ethically conduct research, handle negative and/or triggering moments while collecting data, and provide insights for organizations to better protect their researchers in these situations.
+Deliver a survey which will provide real-life examples to inform the analysis and contribute to the development of guidelines in Hack for LA's Research Ethics Guide. Additionally, the stories and experiences shared may be utilized in group discussions for research teams preparing to initiate new projects, helping to foster ethical and thoughtful research practices.
 
 We intend to author a Researcher's Bill of Rights at the conclusion of this project.
 
@@ -50,7 +50,8 @@ We intend to author a Researcher's Bill of Rights at the conclusion of this proj
 - Other, External Researchers
 
 ### Methods
-This is a voluntary, anonymous, open-ended, qualitative survey. None of the questions are required. Participants can answer the questions they wish.
+Data will be collected using a voluntary, anonymous, open-ended qualitative survey. Participants will have the flexibility to respond only to the questions they choose, as none of the questions are mandatory. The survey will remain open for a three-month period to allow ample time for participants to provide their responses.
+
 
 The window for collecting responses will cover a three-month period.
 
