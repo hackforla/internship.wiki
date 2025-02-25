@@ -39,7 +39,13 @@ The Research Ethics Handbook will be published in open-source format.
 If you would like to receive updates on the progress of this project and publication, please bookmark this page and check in periodically.
 
 ### Question
-Did you have a negative and/or triggering moment as an interviewer? 
+What are common negative or triggering experiences researchers encounter while conducting qualitative research?
+What advice would researchers recommend to their peers to navigate and manage similar negative or triggering research experiences?
+What kind of organizational support (past, current, or future) would researchers desire to protect them from such negative or triggering experiences? 
+How old were the researchers when the negative or triggering experience happened?
+How many years of experience in research interviews have the researchers had when the negative or triggering experience happened?
+How have researchers' perspectives changed since the negative or triggering experience happened?
+Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
 
 ### Purpose
 Deliver a survey which will provide real-life examples to inform the analysis and contribute to the development of guidelines in Hack for LA's Research Ethics Guide. Additionally, the stories and experiences shared may be utilized in group discussions for research teams preparing to initiate new projects, helping to foster ethical and thoughtful research practices.
@@ -53,9 +59,7 @@ Deliver a survey which will provide real-life examples to inform the analysis an
 Data will be collected using a voluntary, anonymous, open-ended qualitative survey. Participants will have the flexibility to respond only to the questions they choose, as none of the questions are mandatory. The survey will remain open for a three-month period to allow ample time for participants to provide their responses.
 
 
-The window for collecting responses will cover a three-month period.
 
-The data collected here will serve as examples to ground analysis and provide guidelines for researchers to follow in the Hack for LA's Research Ethics Guide. The stories and information collected may be used for group discussions on teams that are preparing to start a research project.
 
 ## Current Status
 - The research plan has been created and is in progress. No data have been collected
