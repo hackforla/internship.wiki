@@ -40,11 +40,17 @@ If you would like to receive updates on the progress of this project and publica
 
 ### Question
 What are common negative or triggering experiences researchers encounter while conducting qualitative research?
+
 What advice would researchers recommend to their peers to navigate and manage similar negative or triggering research experiences?
+
 What kind of organizational support (past, current, or future) would researchers desire to protect them from such negative or triggering experiences? 
+
 How old were the researchers when the negative or triggering experience happened?
+
 How many years of experience in research interviews have the researchers had when the negative or triggering experience happened?
+
 How have researchers' perspectives changed since the negative or triggering experience happened?
+
 Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
 
 ### Purpose
