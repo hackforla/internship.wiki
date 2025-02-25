@@ -44,7 +44,7 @@ Did you have a negative and/or triggering moment as an interviewer?
 ### Purpose
 Deliver a survey which will provide real-life examples to inform the analysis and contribute to the development of guidelines in Hack for LA's Research Ethics Guide. Additionally, the stories and experiences shared may be utilized in group discussions for research teams preparing to initiate new projects, helping to foster ethical and thoughtful research practices.
 
-We intend to author a Researcher's Bill of Rights at the conclusion of this project.
+
 
 ### Participant Type
 - Other, External Researchers
