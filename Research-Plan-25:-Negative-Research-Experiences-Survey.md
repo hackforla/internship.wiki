@@ -72,7 +72,18 @@ Data will be collected using a voluntary, anonymous, open-ended qualitative surv
 - Label: [Feature: RP025](https://github.com/hackforla/internship/labels/Research%3A%20RP025)
 
 ## Outstanding task items
-Depending on the number of responses, additional Hack for LA researchers, external to the Internship team may perform some of the data analysis. TBD.
+
+Timeline
+
+Consent Plan for participants
+
+Research Plan (external if needed) - this is a subset of the internal
+
+Data Collection
+
+Data Analysis and Synthesis
+
+Reporting
 
 ## Assets
 ### Google Drive folders
