@@ -73,17 +73,17 @@ Data will be collected using a voluntary, anonymous, open-ended qualitative surv
 
 ## Outstanding task items
 
-Timeline
+- Timeline
 
-Consent Plan for participants
+- Consent Plan for participants
 
-Research Plan (external if needed) - this is a subset of the internal
+- Research Plan (external if needed) - this is a subset of the internal
 
-Data Collection
+- Data Collection
 
-Data Analysis and Synthesis
+- Data Analysis and Synthesis
 
-Reporting
+- Reporting
 
 ## Assets
 ### Google Drive folders
