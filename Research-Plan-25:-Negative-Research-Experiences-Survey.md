@@ -66,7 +66,7 @@ Data will be collected using a voluntary, anonymous, open-ended qualitative surv
 
 
 ## Current Status
-- TWE: the next steps for the Research Plan 025 [Research Ethics Guide: How to Conduct Research Ethically: Draft #514](https://github.com/hackforla/internship/issues/514)
+- the next steps for the Research Plan 025 TWE: [Research Ethics Guide: How to Conduct Research Ethically: Draft #514](https://github.com/hackforla/internship/issues/514)
 
 ## All Issues
 - Label: [Feature: RP025](https://github.com/hackforla/internship/labels/Research%3A%20RP025)
