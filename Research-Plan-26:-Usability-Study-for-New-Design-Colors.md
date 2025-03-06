@@ -31,23 +31,17 @@ Set-up
 - Label: [Feature: RP026](https://github.com/hackforla/internship/issues?q=state%3Aopen%20label%3A%22Research%3A%20RP026%22)
 
 ## Outstanding task items
-- Develop the research roadmap details
-- Create a full research plan
+- Research Roadmap
 - Research Plan (internal)
 - Timeline
 - Forms/Survey/Script
-- Recruitment plan (if required)
-  - Identification of recruitment channels
-  - messaging for each type of channel
-  - interest forms
-  - selection criteria
-- Consent Plan
+- Recruitment plan for participants
+- Selection Criteria for participants
+- Identification of recruitment channels
+- Participants recruitment message draft for each type of channel (i.e. Slack, social)
+- Consent Plan for participants
 - Research Plan (external) - this is a subset of the internal
 - Consent Form
-- Data collection
-- Data cleaning
-- Data analysis
-- Reporting
 
 ## Assets
 ### Google Drive folders
