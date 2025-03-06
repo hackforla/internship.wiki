@@ -11,6 +11,7 @@ This page will house all the research done by the Internship team.  It's current
    - [Guardians]  (Abbreviation: G)
    - [Outside Researchers]  (Abbreviation: OR): Researchers outside Hack for LA
    - [Internal Researchers]  (Abbreviation: IR): Researchers who are members of Hack for LA but not on the TWE Team
+   - [HfLA members] (Abbreviation: HM): Current or past Hack for LA members and/or contributors  
 
 ## Research Plan By Status 
 - [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
