@@ -13,8 +13,7 @@
 * [Research Plan 5: Brand / website Audience Alignment](https://github.com/hackforla/internship/wiki/Research-Plan-5:-Brand---website-Audience-Alignment)
 * [Research Plan 21: Personas, Reasons, Targets](https://github.com/hackforla/internship/wiki/Research-Plan-21:-Personas,-targets,-reasons)
 * [Research Plan 25: Negative Research Experiences Survey](https://github.com/hackforla/internship/wiki/Research-Plan-25:-Negative-Research-Experiences-Survey)
-* [Research Plan 26: Usability Study for New Design Colors]
-(https://github.com/hackforla/internship/wiki/Research-Plan-26:-Usability-Study-for-New-Design-Colors)
+* [Research Plan 26: Usability Study for New Design Colors](https://github.com/hackforla/internship/wiki/Research-Plan-26:-Usability-Study-for-New-Design-Colors)
 
 ### Related but under a different overview
 * [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
