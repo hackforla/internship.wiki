@@ -1,38 +1,58 @@
-# [Name of Research]
+# Usability Testing for New Design Colors
 
 ## Proposed Research Agenda:
-- Research Year/Date:  
-- Participant Type: [Participant Type]  
-  - Participant Type Abbreviation: [Participant Type Abbreviation]
-  - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
-  - For more naming convention info, please see issue [#347](https://github.com/hackforla/internship/issues/347) and [the naming convention sheet](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744)
-- [Research Method] Type: [For examples, Exit Interview, Intake Survey]
+- Research Year/Date: 2025-03-06
+- Participant Type: Other 
+  - Participant Type Abbreviation: HM
+- Research Method Type: Usability Study
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: 
-- Roadmap document: 
+- Wiki page: https://github.com/hackforla/internship/wiki/Other-Research-Overview
+- Roadmap document: https://docs.google.com/document/d/1j0FOrYd6eyoSb3u8Ek0QDZeFq9_9Qecz8JtUG021ZoA/edit?tab=t.0
 
 ## Summary of Research 
 
 ### Question
+Which design colors should the Design team choose to represent our team for our platform on HfLA? 
 
 ### Purpose
+Conduct usability testing for newly proposed Design colors for the TWE project so that we can pick the version that best aligns with our Brand.
 
 ### Participant Type
+General HfLA members and contributors
 
 ### Methods
+Unmoderated Usability Study
 
 ## Current Status
+Set-up
 
 ## All Issues
-- Label: [Feature: RP###]()
+- Label: [Feature: RP026]()
 
 ## Outstanding task items
+- Develop the research roadmap details
+- Create a full research plan
+- Research Plan (internal)
+- Timeline
+- Forms/Survey/Script
+- Recruitment plan (if required)
+  - Identification of recruitment channels
+  - messaging for each type of channel
+  - interest forms
+  - selection criteria
+- Consent Plan
+- Research Plan (external) - this is a subset of the internal
+- Consent Form
+- Data collection
+- Data cleaning
+- Data analysis
+- Reporting
 
 ## Assets
 ### Google Drive folders
-- Type folder: [TYPE]()
-- RP Folder: [RP###]()
+- Type folder: [Other](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
+- RP Folder: [RP026](https://drive.google.com/drive/folders/1oiC1p9mglQQ0Hq_RWtwLspyuK6rBh2yt)
 
 ### Research Plan (including Audience Identification documentation)
 
