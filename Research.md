@@ -10,7 +10,7 @@
 ### Research Assets
 - [Google Drive, Research Folder](https://drive.google.com/drive/folders/1LLHYcQCRmpC3DX_ZMj4BXNCmb_XliUXd?usp=sharing)
 - [UX Research Guides and Templates for the TWE Team](UX-Research-Guides-Templates)
-   - [Spreadsheet with status of all templates](TWE: Research: Outstanding items for Research Plans)
+   - [TWE: Research: Outstanding items for Research Plans](https://docs.google.com/spreadsheets/d/1EYACJCWPRNp-ybnBuiYwrxMLcW9Lh8BtdVup5h3e9EY)
 - [Research Glossary](https://docs.google.com/spreadsheets/d/10omnFb1L8lM4n4Rz610UzI1E51ZMRG6tuVnphrYnay0/edit?usp=sharing)
 
 
