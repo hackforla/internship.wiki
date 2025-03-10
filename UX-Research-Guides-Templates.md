@@ -64,12 +64,12 @@ For details about the labels used on the template issues, see [Template testing 
    * [Guide: How to Clean and Destroy Data](https://docs.google.com/document/d/1SzdgtHARZO7t5vmdzXiXSq2zy04QCMznItNuY0-C8A4/edit?tab=t.0#heading=h.c8tc614ce3iu)
     * [Guide: How to Validate Research](https://docs.google.com/document/d/1I0iA5zY87qiYAQ5CPv3yVFclimVpOSsCgMGCs0bAgjU/edit?usp=share_link)
    * [Guide: How to Work with Vulnerable Populations](https://docs.google.com/document/d/1JLt2Fl06LqBZZwTcOqqA6mzq9avnWcBeay-HnXAFU2Y/edit?usp=share_link)
-   * [Guide: How to Turn Triggering Moments into Insights]()
-   * [Guide: How to Present Data]()
+   * [Guide: How to Turn Triggering Moments into Insights]
+   * [Guide: How to Present Data]
    * [Guide: How to Apply Reflexive Methdological Practices - draft](https://docs.google.com/document/d/1-HshfoYLxChoRtK1B-3BoFvCmYsY107Li6axXZk4_rY/edit?tab=t.0#heading=h.c8tc614ce3iu)
-   * [Guide: How to Create a Data Storage, Destruction and Dissemination Plan]()
-   * [Guide: How to Collect Data]()
-   * [Guide: How to Write an Interview Script]()
+   * [Guide: How to Create a Data Storage, Destruction and Dissemination Plan]
+   * [Guide: How to Collect Data]
+   * [Guide: How to Write an Interview Script]
 
 ### TWE Design Process Overview
 - [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
