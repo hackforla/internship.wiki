@@ -58,6 +58,7 @@ For details about the labels used on the template issues, see [Template testing 
 * Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
 *  [ TWE: Naming Convention for Research Participants and UX Researchers](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744/edit?usp=share_link)
 * [Guide: How to Conduct Research Ethically](https://docs.google.com/document/d/1ZsEYL3JQdG6fQoWwUZOmKxhcd_Kt3d12j6VNozwyA2c/edit?tab=t.0#heading=h.c8tc614ce3iu)
+   * [Guide: How to Store Research Data](https://docs.google.com/document/d/1nXrhxXGQ90EBvqwRGyjFryj3B9Pup9N1dPTLtem2a94/edit?usp=share_link)
 
 ### TWE Design Process Overview
 - [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
