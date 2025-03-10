@@ -8,7 +8,7 @@
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: https://github.com/hackforla/internship/wiki/Other-Research-Overview
-- Roadmap document: https://docs.google.com/document/d/1j0FOrYd6eyoSb3u8Ek0QDZeFq9_9Qecz8JtUG021ZoA/edit?tab=t.0
+- Roadmap document: [TWE: Research Roadmap: Other](https://docs.google.com/document/d/1j0FOrYd6eyoSb3u8Ek0QDZeFq9_9Qecz8JtUG021ZoA/)
 
 ## Summary of Research 
 
