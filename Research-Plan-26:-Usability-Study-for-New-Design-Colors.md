@@ -13,10 +13,10 @@
 ## Summary of Research 
 
 ### Question
-Which design colors should the Design team choose to represent our team for our platform on HfLA? 
+Which colors should we use to represent the Tech Work Experience project
 
 ### Purpose
-Conduct usability testing for newly proposed Design colors for the TWE project so that we can pick the version that best aligns with our Brand.
+Conduct usability testing for newly proposed colors for the TWE project so that we can pick the version that best aligns with our Brand Values and Personality as communicated in the [TWE Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC32VBuN4QpZCJTI2Pb/view?usp=sharing)
 
 ### Participant Type
 General HfLA members and contributors
@@ -34,14 +34,13 @@ Set-up
 - Research Roadmap
 - Research Plan (internal)
 - Timeline
-- Forms/Survey/Script
+- Forms/Survey/Script, likely using https://lyssna.com
 - Recruitment plan for participants
 - Selection Criteria for participants
 - Identification of recruitment channels
 - Participants recruitment message draft for each type of channel (i.e. Slack, social)
 - Consent Plan for participants
-- Research Plan (external) - this is a subset of the internal
-- Consent Form
+
 
 ## Assets
 ### Google Drive folders
