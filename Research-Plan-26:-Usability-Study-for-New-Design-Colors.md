@@ -46,6 +46,7 @@ Set-up
 ### Google Drive folders
 - Type folder: [Other](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
 - RP Folder: [RP026](https://drive.google.com/drive/folders/1oiC1p9mglQQ0Hq_RWtwLspyuK6rBh2yt)
+- Images: [png of images to test](https://drive.google.com/drive/folders/1XHUQLj9B1jHAGQTPKwN8HZUyYMHPFfYO)
 
 ### Research Plan (including Audience Identification documentation)
 
@@ -54,6 +55,7 @@ Set-up
 ### Interview recordings & transcripts 
 
 ### Synthesis (Miro or Figjam)
+- [Images for research, original figma file](https://www.figma.com/design/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?t=12vWxiHL5uwi7gj8-0)
 
 ### Presentation of Findings	
 
