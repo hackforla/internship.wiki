@@ -3,7 +3,7 @@
 ## Proposed Research Agenda:
 - Research Year/Date: 2025-03-06
 - Participant Type: Other 
-  - Participant Type Abbreviation: HM
+  - Participant Type Abbreviation: HFLAV
 - Research Method Type: Usability Study
 
 ## Research Roadmap (this research is a subset of this roadmap)
