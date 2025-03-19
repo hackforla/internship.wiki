@@ -11,7 +11,7 @@ This page is a work in progress, we document the work we have done, as we do it.
 - Research Method: Unmoderated qualitative survey
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: https://github.com/hackforla/internship/wiki/Other-Research-Overview
+- Wiki page: [Other Research Overview](https://github.com/hackforla/internship/wiki/Other-Research-Overview)
 - Roadmap document: [TWE: Research Roadmap: Other](https://docs.google.com/document/d/1j0FOrYd6eyoSb3u8Ek0QDZeFq9_9Qecz8JtUG021ZoA)
 
 ## Summary of Research 
