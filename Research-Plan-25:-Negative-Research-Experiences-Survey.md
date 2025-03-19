@@ -59,7 +59,7 @@ Deliver a survey which will provide real-life examples to inform the analysis an
 
 
 ### Participant Type
-- Other, External Researchers
+- Other: Outside Researchers
 
 ### Methods
 Data will be collected using a voluntary, anonymous, open-ended qualitative survey. Participants will have the flexibility to respond only to the questions they choose, as none of the questions are mandatory. The survey will remain open for a three-month period to allow ample time for participants to provide their responses.
