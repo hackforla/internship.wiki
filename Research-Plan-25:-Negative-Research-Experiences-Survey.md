@@ -77,18 +77,14 @@ This research cannot progress until either
 ## Outstanding task items
 
 - Timeline
-
 - Consent Plan for participants
-
+  - Review potential additions to consent forms RE: emotional distress [RP25 Comment Discussing This](https://github.com/hackforla/internship/issues/614#issuecomment-2741123524)
 - Research Plan (external if needed) - this is a subset of the internal
-
 - Data Collection
-
 - Data Analysis and Synthesis
-
 - Reporting
 
--Review potential additions to consent forms RE: emotional distress [RP25 Comment Discussing This](https://github.com/hackforla/internship/issues/614#issuecomment-2741123524)
+
 
 ## Assets
 ### Google Drive folders
