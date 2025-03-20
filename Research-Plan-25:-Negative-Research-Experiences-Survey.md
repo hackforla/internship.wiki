@@ -88,6 +88,8 @@ This research cannot progress until either
 
 - Reporting
 
+-Review potential additions to consent forms RE: emotional distress [RP25 Comment Discussing This](https://github.com/hackforla/internship/issues/614#issuecomment-2741123524)
+
 ## Assets
 ### Google Drive folders
 - Type folder: [Other](https://drive.google.com/drive/folders/1Vb9TVPskfealzK2skTk5R6uN_RqKsodO)
