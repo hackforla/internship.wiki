@@ -68,7 +68,7 @@ Data will be collected using a voluntary, anonymous, open-ended qualitative surv
 ## Current Status
 This research cannot progress until either
 1. We decide we are publishing with a let us know if you are interested form or 
-2. We have finished the guides (we are two weeks away from finishing the draft guides, as of 2025-02-27, but have identified two more guides that need to be created).
+2. We have still working on the guides and will probably be done by 2025-04-02
 - TWE: [Research Ethics Guide: How to Conduct Research Ethically: Draft #514](https://github.com/hackforla/internship/issues/514)
 
 ## All Issues
