@@ -14,7 +14,6 @@
 |Michael Morgan|UX/UI Designer|linkedin.com/in/mklmrgn|
 |Priyanka Talwar|Product Manager|linkedin.com/in/priyankatalwar|
 |Siyun Feng|engineer|linkedin.com/in/siyunfeng|
-|Sonalika Dammannapeta|Product Manager|linkedin.com/in/sonalika-d-27343ba4|
 |Yingjie Ou|UX Research Lead|linkedin.com/in/yingjieou|
 |Juan Luis Ramirez|UI/UX Designer|https://www.linkedin.com/in/juan-luis-ramirez/|
 |Mica Smith|UX Research|https://www.linkedin.com/in/micasmith|
@@ -88,6 +87,7 @@
 |Sarah Williams|Engineer|linkedin.com/in/sarjwilli|
 |Sharon Gupta|Product Manager|-Shima Houshyar|UX Researcher|linkedin.com/in/shima-houshyar|
 |Snigdha Behara|UX Researcher|linkedin.com/in/snigbehara|
+|Sonalika Dammannapeta|Product Manager|linkedin.com/in/sonalika-d-27343ba4|
 |Sophie Delsaux|UX researcher|linkedin.com/in/sophie-delsaux|
 |Susan Zhuang|UI Designer|linkedin.com/in/yuyingsusanz|
 |Tin Do|Data Analyst|linkedin.com/in/tin-do95|
