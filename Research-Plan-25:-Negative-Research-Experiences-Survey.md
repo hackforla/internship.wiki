@@ -95,6 +95,7 @@ This research cannot progress until either
 
 ### Scripts
 [Share Your Story for the HfLA Research Ethics Handbook](https://forms.gle/n9UwCkoBuexrzvrX8)
+[Design: Create an Image for RP025 Participant Recruitment Ads #627](https://github.com/hackforla/internship/issues/627）
 
 ### Recruitment plan for participants
 -
