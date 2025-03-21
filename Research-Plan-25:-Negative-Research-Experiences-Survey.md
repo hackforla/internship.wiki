@@ -39,19 +39,15 @@ We invite you to contribute by sharing some of your stories of negative and/or t
     - If you would like to receive updates on the progress of this project and publication, please bookmark this page and check in periodically.
 
 ### Question
-- What are common negative or triggering experiences researchers encounter while conducting qualitative research?
+- Feedback
+You indicated you did not wish to take this survey, if there is something you would like to share with us about that, please add it here (this is completely optional and will be used by the research team to understand any concerns people have about the survey itself). If you leave us a response below, you are consenting for us to read, review and analyze your response to improve the quality of our survey.
 
-- What advice would researchers recommend to their peers to navigate and manage similar negative or triggering research experiences?
+- Additional Information - story
+Please provide any other information that gives the story you provided more context.
 
-- What kind of organizational support (past, current, or future) would researchers desire to protect them from such negative or triggering experiences? 
+- Additional Information - other
+Please provide any comments you have about this survey, our messaging, etc.
 
-- How old were the researchers when the negative or triggering experience happened?
-
-- How many years of experience in research interviews have the researchers had when the negative or triggering experience happened?
-
-- How have researchers' perspectives changed since the negative or triggering experience happened?
-
-- Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
 
 ### Purpose
 Deliver a survey which will provide real-life examples to inform the analysis and contribute to the development of guidelines in Hack for LA's Research Ethics Guide. Additionally, the stories and experiences shared may be utilized in group discussions for research teams preparing to initiate new projects, helping to foster ethical and thoughtful research practices.
