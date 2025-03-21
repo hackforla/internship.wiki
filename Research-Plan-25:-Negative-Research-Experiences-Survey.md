@@ -106,8 +106,7 @@ This research cannot progress until either
 
 ### Messaging for each type of channel (i.e. Slack, social)
 - the wiki should have details about the social media messaging and images
-
-  -see this wiki page for example of messaging https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews#uxr-recruitment
+  - see this wiki page for example of messaging https://github.com/hackforla/internship/wiki/Research-Plan-6:-Intern-Intake-Interviews#uxr-recruitment
 
 
 ### Interest forms for UXRs
