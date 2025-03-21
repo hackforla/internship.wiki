@@ -39,14 +39,11 @@ We invite you to contribute by sharing some of your stories of negative and/or t
     - If you would like to receive updates on the progress of this project and publication, please bookmark this page and check in periodically.
 
 ### Question
-- Feedback
-You indicated you did not wish to take this survey, if there is something you would like to share with us about that, please add it here (this is completely optional and will be used by the research team to understand any concerns people have about the survey itself). If you leave us a response below, you are consenting for us to read, review and analyze your response to improve the quality of our survey.
+- You indicated you did not wish to take this survey, if there is something you would like to share with us about that, please add it here (this is completely optional and will be used by the research team to understand any concerns people have about the survey itself). If you leave us a response below, you are consenting for us to read, review and analyze your response to improve the quality of our survey.
 
-- Additional Information - story
-Please provide any other information that gives the story you provided more context.
+- Please provide any other information that gives the story you provided more context.
 
-- Additional Information - other
-Please provide any comments you have about this survey, our messaging, etc.
+- Please provide any comments you have about this survey, our messaging, etc.
 
 
 ### Purpose
