@@ -76,6 +76,9 @@ This research cannot progress until either
 - Data Collection
 - Data Analysis and Synthesis
 - Reporting
+- Making missing issues
+- Reviewing the Google Drive for PII Removal https://github.com/hackforla/internship/issues/590
+
 
 
 
