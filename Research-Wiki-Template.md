@@ -12,8 +12,8 @@
 - [Research Method] Type: [For examples, Exit Interview, Intake Survey]
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: 
-- Roadmap document: 
+- Wiki page: [[Participant Type] Research Overview](URL)
+- Roadmap document: [TWE: Research Roadmap: [Participant Type]](URL)
 
 ## Summary of Research 
 
@@ -28,9 +28,21 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP###]()
+- Label: [Feature: RP###](URL)
 
 ## Outstanding task items
+- Research Structure Set-up
+- Research Roadmap
+- Research Plan (internal)
+- Research Plan ((external if needed) - this is a subset of the internal)
+- Making Missing Issues
+- Reviewing the Google Drive for PII Removal
+- Timeline
+- Data Collection
+- Data Cleaning
+- Data Analysis and Synthesis
+- Reporting 
+- Reviewing the Google Drive for PII Removal
 
 ## Assets
 ### Google Drive folders
@@ -52,4 +64,5 @@
 ---
 ### Related Wiki Pages
 - [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
 ```
