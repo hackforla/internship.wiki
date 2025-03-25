@@ -39,11 +39,31 @@ We invite you to contribute by sharing some of your stories of negative and/or t
     - If you would like to receive updates on the progress of this project and publication, please bookmark this page and check in periodically.
 
 ### Question
-- You indicated you did not wish to take this survey, if there is something you would like to share with us about that, please add it here (this is completely optional and will be used by the research team to understand any concerns people have about the survey itself). If you leave us a response below, you are consenting for us to read, review and analyze your response to improve the quality of our survey.
+- Q Title: Share the story
+ - What are common negative or triggering experiences researchers encounter while conducting qualitative research?
 
-- Please provide any other information that gives the story you provided more context.
+- Q Title: Advice
+ - What advice would researchers recommend to their peers to navigate and manage similar negative or triggering research experiences?
 
-- Please provide any comments you have about this survey, our messaging, etc.
+- Q Title: Organizational Support
+ - What kind of organizational support (past, current, or future) would researchers desire to protect them from such negative or triggering experiences?
+
+- Q Title: Age 
+ - How old were the researchers when the negative or triggering experience happened?
+
+- Q Title: Years of Experience
+ - How many years of experience in research interviews have the researchers had when the negative or triggering experience happened? 
+
+- Q Title: Perspective
+ - How have researchers' perspectives changed since the negative or triggering experience happened?
+
+- Q Titles: from Race and Ethnicity to ESL/Multilingual Speaker
+ - Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
+
+
+
+
+
 
 
 ### Purpose
