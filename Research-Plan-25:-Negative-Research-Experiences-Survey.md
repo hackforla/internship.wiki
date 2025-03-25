@@ -40,25 +40,25 @@ We invite you to contribute by sharing some of your stories of negative and/or t
 
 ### Question
 - Q Title: Share the story
- - What are common negative or triggering experiences researchers encounter while conducting qualitative research?
+  - What are common negative or triggering experiences researchers encounter while conducting qualitative research?
 
 - Q Title: Advice
- - What advice would researchers recommend to their peers to navigate and manage similar negative or triggering research experiences?
+  - What advice would researchers recommend to their peers to navigate and manage similar negative or triggering research experiences?
 
 - Q Title: Organizational Support
- - What kind of organizational support (past, current, or future) would researchers desire to protect them from such negative or triggering experiences?
+  - What kind of organizational support (past, current, or future) would researchers desire to protect them from such negative or triggering experiences?
 
 - Q Title: Age 
- - How old were the researchers when the negative or triggering experience happened?
+  - How old were the researchers when the negative or triggering experience happened?
 
 - Q Title: Years of Experience
- - How many years of experience in research interviews have the researchers had when the negative or triggering experience happened? 
+  - How many years of experience in research interviews have the researchers had when the negative or triggering experience happened? 
 
 - Q Title: Perspective
- - How have researchers' perspectives changed since the negative or triggering experience happened?
+  - How have researchers' perspectives changed since the negative or triggering experience happened?
 
 - Q Titles: from Race and Ethnicity to ESL/Multilingual Speaker
- - Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
+  - Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
 
 
 
