@@ -61,7 +61,8 @@ We invite you to contribute by sharing some of your stories of negative and/or t
   - Does the researchers' racial or ethnic identity, gender and gender expression, sexuality, religious identity, and expression, dis/ability status/ status as an ESL (English as the second language) or Multilingual Speaker factor in their negative or triggering experience? If so, what roles did these factors play in the experience?
 
 - Q Titles: Feedback
-  -You indicated that you did not wish to take this survey. If there is something you would like to share with us about that, please add it here. (This is completely optional and will be used by the research team to understand any concerns people have about the survey itself.) If you leave us a response below, you are consenting to us reading, reviewing, and analyzing your response to improve the quality of our survey
+  - You indicated that you did not wish to take this survey. If there is something you would like to share with us about that, please add it here. (This 
+is completely optional and will be used by the research team to understand any concerns people have about the survey itself.) If you leave us a response below, you are consenting to us reading, reviewing, and analyzing your response to improve the quality of our survey
 
 - Q Titles: Additional Information - story
   - Please provide any other information that gives the story you provided more context.
