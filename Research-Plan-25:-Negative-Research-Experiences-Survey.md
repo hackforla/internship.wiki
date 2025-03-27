@@ -135,7 +135,25 @@ This research cannot progress until either
 -
 
 ### Messaging for each type of channel (i.e. Slack, social)
+<details>
+<summary>Recruitment message for channels outside of Hack for LA</summary>
 
+![image](file://ad.monash.edu/home/User029/xden0009/Desktop/379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb.png)
+</details>
+
+
+
+```
+Share your story for the Hack for LA Research Ethics Handbook!
+:😫 Working as a researcher can be stressful. As individuals invested in learning more about human experiences, we must remain flexible and open to spontaneous interactions. While the data collection process can be fascinating and engaging, it is not always a smooth process.
+:🔴 Unfortunately, sometimes our work leaves researchers vulnerable to negative experiences such as racism and other forms of harassment.
+:💡 In efforts to advocate for, suggest, and provide better organizational policies and protocols to support and protect researchers, we are collecting stories of any negative and/or triggering moments you experienced during the data collection process.
+:✍ If this is a topic that you feel comfortable sharing anonymously, we invite you to contribute your story.
+:🙊Identifying information such as names or email addresses will not be collected. All responses will be anonymous. 
+:⏰ This survey should take approximately 15 minutes of your time.
+
+
+```
 
 
 ### Interest forms for UXRs
