@@ -138,7 +138,8 @@ This research cannot progress until either
 <details>
 <summary>Recruitment message for channels outside of Hack for LA</summary>
 
-![379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb](https://github.com/user-attachments/assets/f7e24d7c-0e4f-4bc1-a560-3baf4853d115)
+![image](https://user-images.githubusercontent.com/37763229/173421001-515a76a8-8b43-4623-b2b1-1b5d54038ef4.png)
+</details>
 
 
 
