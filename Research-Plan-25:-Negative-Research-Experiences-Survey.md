@@ -135,7 +135,6 @@ This research cannot progress until either
 -
 
 ### Messaging for each type of channel (i.e. Slack, social)
-<d
 <summary>Recruitment message for channels outside of Hack for LA</summary>
 
 ![image](https://github.com/user-attachments/assets/086db9ae-ba94-4074-96f3-24cc6aad0ab7)
