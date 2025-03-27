@@ -135,13 +135,12 @@ This research cannot progress until either
 -
 
 ### Messaging for each type of channel (i.e. Slack, social)
-<details>
+<d
 <summary>Recruitment message for channels outside of Hack for LA</summary>
 
-![image](file://ad.monash.edu/home/User029/xden0009/Desktop/379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb.png)
+![image](https://github.com/user-attachments/assets/086db9ae-ba94-4074-96f3-24cc6aad0ab7)
 </details>
 
-![Uploading 379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb.png…]()
 
 ```
 Share your story for the Hack for LA Research Ethics Handbook!
