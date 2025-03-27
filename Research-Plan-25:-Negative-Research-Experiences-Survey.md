@@ -142,7 +142,6 @@ This research cannot progress until either
 </details>
 
 
-
 ```
 Share your story for the Hack for LA Research Ethics Handbook!
 :😫 Working as a researcher can be stressful. As individuals invested in learning more about human experiences, we must remain flexible and open to spontaneous interactions. While the data collection process can be fascinating and engaging, it is not always a smooth process.
