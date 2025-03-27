@@ -135,28 +135,34 @@ This research cannot progress until either
 -
 
 ### Messaging for each type of channel (i.e. Slack, social)
-- 📣 Share your story for the Hack for LA Research Ethics Handbook!
+<details>
+<summary>Recruitment message for channels outside of Hack for LA</summary>
+
+![379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb](https://github.com/user-attachments/assets/ecec5b1c-8b11-4b38-a242-4790cb5c07b7)
+
+```
+📣 Share your story for the Hack for LA Research Ethics Handbook!
 
 
-- 😫 Working as a researcher can be stressful. As individuals invested in learning more about human experiences, we must remain flexible and open to spontaneous interactions. While the data collection process can be fascinating and engaging, it is not always a smooth process.
+😫 Working as a researcher can be stressful. As individuals invested in learning more about human experiences, we must remain flexible and open to spontaneous interactions. While the data collection process can be fascinating and engaging, it is not always a smooth process.
 
 
-- 🔴 Unfortunately, sometimes our work leaves researchers vulnerable to negative experiences such as racism and other forms of harassment.
+🔴 Unfortunately, sometimes our work leaves researchers vulnerable to negative experiences such as racism and other forms of harassment.
 
 
-- 💡  In efforts to advocate for, suggest, and provide better organizational policies and protocols to support and protect researchers, we are collecting stories of any negative and/or triggering moments you experienced during the data collection process.
+💡  In efforts to advocate for, suggest, and provide better organizational policies and protocols to support and protect researchers, we are collecting stories of any negative and/or triggering moments you experienced during the data collection process.
 
 
-- ✍ If this is a topic that you feel comfortable sharing anonymously, we invite you to contribute your story.
+✍ If this is a topic that you feel comfortable sharing anonymously, we invite you to contribute your story.
 
 
-- 🙊Identifying information such as names or email addresses will not be collected. All responses will be anonymous. 
+🙊Identifying information such as names or email addresses will not be collected. All responses will be anonymous. 
 
 
-- ⏰ This survey should take approximately 15 minutes of your time.
+⏰ This survey should take approximately 15 minutes of your time.
 
-![379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb](https://github.com/user-attachments/assets/1077bc82-32ea-4f57-a1e5-52204722c3f4)
 
+```
 
 
 ### Interest forms for UXRs
