@@ -103,7 +103,7 @@ We created a new section on the website for Parents/Guardians.  All the intern c
 <details>
 <summary>Recruitment message for channels outside of Hack for LA</summary>
 
-![image](file://ad.monash.edu/home/User029/xden0009/Desktop/379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb.png)
+![image](https://user-images.githubusercontent.com/37763229/173421001-515a76a8-8b43-4623-b2b1-1b5d54038ef4.png)
 </details>
 
 
