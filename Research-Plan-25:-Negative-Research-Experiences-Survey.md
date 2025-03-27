@@ -141,6 +141,7 @@ This research cannot progress until either
 ![image](file://ad.monash.edu/home/User029/xden0009/Desktop/379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb.png)
 </details>
 
+![Uploading 379857903-036cdcab-7ac7-4ac6-841b-0ece948686cb.png…]()
 
 ```
 Share your story for the Hack for LA Research Ethics Handbook!
