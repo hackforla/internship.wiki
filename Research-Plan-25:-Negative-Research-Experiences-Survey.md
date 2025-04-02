@@ -141,7 +141,7 @@ This research cannot progress until either
 ![image](https://github.com/user-attachments/assets/086db9ae-ba94-4074-96f3-24cc6aad0ab7)
 </details>
 
-<summary>Research participant recruitment message</summary>
+-Research participant recruitment message
 
 ```
 Share your story for the Hack for LA Research Ethics Handbook!
