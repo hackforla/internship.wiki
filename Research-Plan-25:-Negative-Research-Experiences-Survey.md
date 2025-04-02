@@ -136,10 +136,10 @@ This research cannot progress until either
 
 ### Messaging for each type of channel (i.e. Slack, social)
 <details>
-<summary>Research participant recruitment image</summary>
+  <summary>Research participant recruitment image</summary>
 
-![image](https://github.com/user-attachments/assets/086db9ae-ba94-4074-96f3-24cc6aad0ab7)
-</details>
+  ![image](https://github.com/user-attachments/assets/086db9ae-ba94-4074-96f3-24cc6aad0ab7)
+  </details>
 
 - Research participant recruitment message
 ```
