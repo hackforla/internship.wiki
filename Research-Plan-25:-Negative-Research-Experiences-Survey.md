@@ -141,8 +141,8 @@ This research cannot progress until either
 ![image](https://github.com/user-attachments/assets/086db9ae-ba94-4074-96f3-24cc6aad0ab7)
 </details>
 
+<summary>Research participant recruitment message</summary>
 
-  <summary>Research participant recruitment message</summary>
 ```
 Share your story for the Hack for LA Research Ethics Handbook!
 :😫 Working as a researcher can be stressful. As individuals invested in learning more about human experiences, we must remain flexible and open to spontaneous interactions. While the data collection process can be fascinating and engaging, it is not always a smooth process.
