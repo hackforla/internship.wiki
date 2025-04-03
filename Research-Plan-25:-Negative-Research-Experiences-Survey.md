@@ -91,8 +91,8 @@ Data will be collected using a voluntary, anonymous, open-ended qualitative surv
 ## Current Status
 This research cannot progress until either
 1. We decide we are publishing with a let us know if you are interested form or 
-2. We have still working on the guides and will probably be done by 2025-04-02
-- TWE: [Research Ethics Guide: How to Conduct Research Ethically: Draft #514](https://github.com/hackforla/internship/issues/514)
+2. We have still working on the guides and will probably be done by April/May, 2025.
+See issue [TWE: Research Ethics Guide: How to Conduct Research Ethically: Draft #514](https://github.com/hackforla/internship/issues/514)
 
 ## All Issues
 - Label: [Feature: RP025](https://github.com/hackforla/internship/labels/Research%3A%20RP025)
@@ -107,9 +107,7 @@ This research cannot progress until either
 - Data Analysis and Synthesis
 - Reporting
 - Making missing issues
-- Reviewing the Google Drive for PII Removal https://github.com/hackforla/internship/issues/590
-
-
+- Reviewing the Google Drive for PII Removal [RP025: List of PII](https://github.com/hackforla/internship/issues/590)
 
 
 ## Assets
@@ -121,7 +119,7 @@ This research cannot progress until either
 - [TWE: IS24: RP025: Negative Research Experience Research Plan](https://docs.google.com/document/d/1C4wbihFYyD6wcQNZ1_MPjGtOkiKK3vkpzYtvL9IQuYM/edit?usp=drive_link)
 
 ### Timeline
--
+
 
 ### Scripts
 [Share Your Story for the HfLA Research Ethics Handbook](https://forms.gle/n9UwCkoBuexrzvrX8)
@@ -142,6 +140,7 @@ This research cannot progress until either
   </details>
 
 - Research participant recruitment message
+
 ```
 Share your story for the Hack for LA Research Ethics Handbook!
 :😫 Working as a researcher can be stressful. As individuals invested in learning more about human experiences, we must remain flexible and open to spontaneous interactions. While the data collection process can be fascinating and engaging, it is not always a smooth process.
@@ -150,8 +149,6 @@ Share your story for the Hack for LA Research Ethics Handbook!
 :✍ If this is a topic that you feel comfortable sharing anonymously, we invite you to contribute your story.
 :🙊Identifying information such as names or email addresses will not be collected. All responses will be anonymous. 
 :⏰ This survey should take approximately 15 minutes of your time.
-
-
 ```
 
 
