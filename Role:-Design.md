@@ -1,6 +1,7 @@
 # Role Design
 Our design principles serve as a foundation for creating a visually engaging and user-friendly website for our volunteer organization focused on placing high school students in STEM internships. These principles ensure a consistent and cohesive visual identity across all design elements, enhancing the user experience and reflecting our brand's mission and values.
 
+### Design General
 - [Design Glossary](https://github.com/hackforla/internship/wiki/Design-Glossary)
 - [Design Elements for use by all team members](https://github.com/hackforla/internship/wiki/Design-Process-Overview)
 - [Figma](https://www.figma.com/file/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file)
