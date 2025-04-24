@@ -50,6 +50,8 @@ The research plan has been created. No data have been collected
 
 ### Research Plan (including Audience Identification documentation)
 
+[TWE: IS25: RP026: Usability Testing for New Design Colors Research Plan](https://docs.google.com/document/d/19PZ6gy3BB8tE9j5bjpHkOM4shdZLM7zQVyXBPuccO-s/edit?usp=sharing)
+
 ### Scripts
 
 ### Interview recordings & transcripts 
