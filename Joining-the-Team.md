@@ -26,7 +26,7 @@ Our meeting times can be found on:
 
 ### How we work
 - Our [GitHub project board](https://github.com/orgs/hackforla/projects/64/views/1) uses Kanban automation and methodology
-- Read the ~[Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)~
+- Read the ~[Guide: Kanban for Successful Open Source Projects (WIP)](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)~ <--Note: This doc is currently missing, but follow the guidelines below and note the descriptions at the top of each column. [Here's another place](https://kanbanguides.org/english/) to read up on Kanban.
 - Follow these tips and guidelines
   1. Items in the prioritized backlog column are not assigned yet
   1. Items that are assigned should be in the In progress column
