@@ -40,7 +40,7 @@ View the Brand [Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC
 ```
 ### Documents
 - [Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
-- Screenshot ![image](https://user-images.githubusercontent.com/37763229/184222300-0e427ad9-5b3c-4b3f-ab23-09ffa6dfdfd0.png)
+- ![Image](https://github.com/user-attachments/assets/e614218c-0daf-422f-8b0b-9e4c9987f434)
 
 ### Spreadsheets
 - [Template](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
