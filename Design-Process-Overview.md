@@ -27,7 +27,7 @@ View the Brand [Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC
 
 ### Letterhead
 - [Template](https://docs.google.com/document/d/1_VHFlyJTXOI628GCymnKE6UBoILK50WHHKUV-nBdBMQ/template/preview)
-- ![image](https://user-images.githubusercontent.com/37763229/184547052-2f83c953-fc60-4491-9032-95e206eb8c56.png)
+- ![Image](https://github.com/user-attachments/assets/a8e00044-7841-4825-85b3-20d4cc81ca8f)
 
 ### Forms
 - [Generic Form Template](https://docs.google.com/forms/d/17EjOUj99cXfbWjG_7q4BzN63joMXUn1nWoAqrKBmlr4/template/preview)
