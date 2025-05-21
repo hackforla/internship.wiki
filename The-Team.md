@@ -1,25 +1,29 @@
 ## Current Team
 
-|Name|Role|LinkedIn|
-|:----|:----|:----|
-|Angela Darosh|UX Researcher|linkedin.com/in/angeladarosh|
-|Annie Sun|Product Manager|linkedin.com/in/annie-sun-1b2443170|
-|Bonnie Wolfe|Portfolio Manager, Executive Director HfLA|linkedin.com/in/bonnieawolfe|
-|Jaime Cucalon|UI/UX Designer|linkedin.com/in/jaimecucalon|
-|Jinyan Xiang|UX Research Co-Lead|linkedin.com/in/jinyanxiang|
-|Joshua Fishman|Product Manager - Engineering|linkedin.com/in/joshua-f|
-|Jovy Flagg|UI/UX Designer|linkedin.com/in/jovyflagg|
-|Karen Chung|Product Manager - UX Research|linkedin.com/in/skarencphd|
-|Kevin Moutoucarpin|UX Designer|linkedin.com/in/kevinmoutoucarpin|
-|Michael Morgan|UX/UI Designer|linkedin.com/in/mklmrgn|
-|Priyanka Talwar|Product Manager|linkedin.com/in/priyankatalwar|
-|Siyun Feng|engineer|linkedin.com/in/siyunfeng|
-|Yingjie Ou|UX Research Lead|linkedin.com/in/yingjieou|
-|Juan Luis Ramirez|UI/UX Designer|https://www.linkedin.com/in/juan-luis-ramirez/|
-|Mica Smith|UX Research|https://www.linkedin.com/in/micasmith|
-|Yrenia Yang|UI/UX Designer|https://www.linkedin.com/in/yrenia-yang/|
-|Neil deng|UX Research| |
-
+| Name                    | Role                                       | LinkedIn                                                                                                                      |
+| ----------------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| Angela Darosh           | UX Researcher                              | [linkedin.com/in/angeladarosh](https://www.linkedin.com/in/angeladarosh/)                                                     |
+| Annie Sun               | Product Manager                            | [linkedin.com/in/annie-sun-1b2443170](https://www.linkedin.com/in/annie-sun-1b2443170/)                                       |
+| Bonnie Wolfe            | Portfolio Manager, Executive Director HfLA | [linkedin.com/in/bonnieawolfe](https://www.linkedin.com/in/bonnieawolfe/)                                                     |
+| Jinyan Xiang            | UX Research Co-Lead                        | [linkedin.com/in/jinyanxiang](https://www.linkedin.com/in/jinyanxiang/)                                                       |
+| Joshua Fishman          | Product Manager - Engineering              | [linkedin.com/in/joshua-f](https://www.linkedin.com/in/joshua-f/)                                                             |
+| Jovy Flagg              | UI/UX Designer                             | [linkedin.com/in/jovyflagg](https://www.linkedin.com/in/jovyflagg/)                                                           |
+| Karen Chung             | Product Manager - UX Research              | [linkedin.com/in/skarencphd](http://www.linkedin.com/in/skarencphd)                                                           |
+| Michael Morgan          | UX/UI Designer                             | [linkedin.com/in/mklmrgn](https://www.linkedin.com/in/mklmrgn/)                                                               |
+| Priyanka Talwar         | Product Manager                            | [linkedin.com/in/priyankatalwar](https://www.linkedin.com/in/priyankatalwar/)                                                 |
+| Siyun Feng              | engineer                                   | [linkedin.com/in/siyunfeng](https://www.linkedin.com/in/siyunfeng/)                                                           |
+| Yingjie Ou              | UX Research Lead                           | [linkedin.com/in/yingjieou](http://www.linkedin.com/in/yingjieou)                                                             |
+| Yrenia Yang             | UI/UX Designer                             | [https://www.linkedin.com/in/yrenia-yang/](https://www.linkedin.com/in/yrenia-yang/)                                          |
+| Neil deng               | UX Research                                |                                                                                                                               |
+| Jennifer Regis          | UI/UX Designer                             | [https://www.linkedin.com/in/jennifer-regis/](https://www.linkedin.com/in/jennifer-regis/)                                    |
+| Toni Bigsby             | UI/UX Designer                             | [https://www.linkedin.com/in/victoria-bigsby/](https://www.linkedin.com/in/victoria-bigsby/)                                  |
+| Erin Ryan/Ryan          | Research?                                  | [https://www.linkedin.com/in/erin-ryan-phd/](https://www.linkedin.com/in/erin-ryan-phd/)                                      |
+| Kristin Dailey          | Engineer                                   | [www.linkedin.com/in/kristindailey](http://www.linkedin.com/in/ruchirarajage)                                                 |
+| Liisa Caimano-Blackwell | UX Research/Knowledge Base?                | [https://www.linkedin.com/in/liisa-caimano-blackwell-95891477](https://www.linkedin.com/in/liisa-caimano-blackwell-95891477/) |
+| Reema Gadiyar           | UX Research                                | [https://www.linkedin.com/in/reema-gadiyar-b28717267/](https://www.linkedin.com/in/reema-gadiyar-b28717267/)                  |
+| Rick Bradley            | UX Designer                                | [www.linkedin.com/in/rick-bradley44](http://www.linkedin.com/in/rick-bradley44)                                               |
+| Sara Chen               | UX Research                                | [https://www.linkedin.com/in/schen23/](https://www.linkedin.com/in/schen23/)                                                  |
+| Deepika Kalanadhabhatla | UX Research                                | [https://www.linkedin.com/in/kdeepika](https://www.linkedin.com/in/kdeepika)                                                  |
 
 ## Past Contributors
 
