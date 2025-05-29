@@ -101,4 +101,4 @@
 | Juan Luis Ramirez       | UI/UX Designer              | [https://www.linkedin.com/in/juan-luis-ramirez/](https://www.linkedin.com/in/juan-luis-ramirez/)                                                              |
 | Mica Smith              | UX Research                 | [https://www.linkedin.com/in/micasmith](https://www.linkedin.com/in/micasmith)                                                                                |
 | Ruchira Rajage          | UX Research                 | [www.linkedin.com/in/ruchirarajage](http://www.linkedin.com/in/ruchirarajage)                                                                                 |
-| Deepika Kalanadhabhatla | UX Research                 | [https://www.linkedin.com/in/kdeepika](https://www.linkedin.com/in/kdeepika)                                                                                  |
+| Deepika Kalanadhabhatla | UX Research                 | [https://www.linkedin.com/in/kdeepika](https://www.linkedin.com/in/kdeepika)                                                                                  |                                                          |
