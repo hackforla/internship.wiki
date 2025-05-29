@@ -23,7 +23,6 @@
 | Reema Gadiyar           | UX Research                                | [https://www.linkedin.com/in/reema-gadiyar-b28717267/](https://www.linkedin.com/in/reema-gadiyar-b28717267/)                  |
 | Rick Bradley            | UX Designer                                | [www.linkedin.com/in/rick-bradley44](http://www.linkedin.com/in/rick-bradley44)                                               |
 | Sara Chen               | UX Research                                | [https://www.linkedin.com/in/schen23/](https://www.linkedin.com/in/schen23/)                                                  |
-| Deepika Kalanadhabhatla | UX Research                                | [https://www.linkedin.com/in/kdeepika](https://www.linkedin.com/in/kdeepika)                                                  |
 
 ## Past Contributors
 
