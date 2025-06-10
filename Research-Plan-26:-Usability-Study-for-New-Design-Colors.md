@@ -16,31 +16,24 @@
 Which colors should we use to represent the Tech Work Experience project
 
 ### Purpose
-Conduct usability testing for newly proposed colors for the TWE project so that we can pick the version that best aligns with our Brand Values and Personality as communicated in the [TWE Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC32VBuN4QpZCJTI2Pb/view?usp=sharing)
+Conduct a preference test for newly proposed colors for the TWE project so that we can pick the version that best aligns with our Brand Values and Personality as communicated in the [TWE Brand Book PDF](https://drive.google.com/file/d/1v257uSAW8CdJamC32VBuN4QpZCJTI2Pb/view?usp=sharing)
 
 ### Participant Type
-General HfLA members and contributors
+Mostly general HfLA members and contributors, but anyone is welcome to take the survey
 
 ### Methods
-Unmoderated Usability Study
+Preference test via a survey
 
 ## Current Status
-The research plan has been created. No data have been collected
+The research plan has been created. The survey has been finalized, approved, and tested internally. Currently, we are ready to distribute the survey as of 06/10/2025.
 
 ## All Issues
 - Label: [Feature: RP026](https://github.com/hackforla/internship/issues?q=state%3Aopen%20label%3A%22Research%3A%20RP026%22)
 
 ## Outstanding task items
-- Research Roadmap
-- Research Plan (internal)
-- Timeline
-- Forms/Survey/Script, likely using https://lyssna.com
-- Recruitment plan for participants
-- Selection Criteria for participants
-- Identification of recruitment channels
-- Participants recruitment message draft for each type of channel (i.e. Slack, social)
-- Consent Plan for participants
-
+- Data Collection
+- Data Analysis
+- Reporting and Synthesis
 
 ## Assets
 ### Google Drive folders
@@ -49,12 +42,10 @@ The research plan has been created. No data have been collected
 - Images: [png of images to test](https://drive.google.com/drive/folders/1XHUQLj9B1jHAGQTPKwN8HZUyYMHPFfYO)
 
 ### Research Plan (including Audience Identification documentation)
-
-[Research Plan](https://docs.google.com/document/d/19PZ6gy3BB8tE9j5bjpHkOM4shdZLM7zQVyXBPuccO-s/edit?usp=sharing)
+- [Research Plan](https://docs.google.com/document/d/19PZ6gy3BB8tE9j5bjpHkOM4shdZLM7zQVyXBPuccO-s/edit?usp=sharing)
 
 ### Scripts
-
-### Interview recordings & transcripts 
+- [RP026: Color Preference Test - Preview Mode](https://docs.google.com/forms/d/19uXm_HduYvPxZTUXTCWY6RFrYADOiPYLvUYbnmUFZz0/preview)
 
 ### Synthesis (Miro or Figjam)
 - [Images for research, original figma file](https://www.figma.com/design/TTRS2FWXsrymHYpPJL1IdH/Internship-Team-Main-file?t=12vWxiHL5uwi7gj8-0)
