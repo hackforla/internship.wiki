@@ -4,7 +4,7 @@
 - Research Year/Date: 2025-03-06
 - Participant Type: Other 
   - Participant Type Abbreviation: HFLAV
-- Research Method Type: Usability Study
+- Research Method Type: Preference Test
 
 ## Research Roadmap (this research is a subset of this roadmap)
 - Wiki page: https://github.com/hackforla/internship/wiki/Other-Research-Overview
