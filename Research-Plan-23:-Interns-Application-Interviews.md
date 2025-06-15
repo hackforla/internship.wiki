@@ -25,7 +25,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP###]()
+- Label: [Feature: RP023](https://github.com/hackforla/internship/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP023%22)
 
 ## Outstanding task items
 
