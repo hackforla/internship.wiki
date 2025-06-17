@@ -23,6 +23,8 @@
 ### Methods
 
 ## Current Status
+- The data has been collected, however, the data collection (interviews) were conducted before the IS22 program was kicked off, so no research roadmap, research plan, or research questions has been drafted yet.
+- For RP023, the research process will be done retroactively.
 
 ## All Issues
 - Label: [Feature: RP023](https://github.com/hackforla/internship/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP023%22)
