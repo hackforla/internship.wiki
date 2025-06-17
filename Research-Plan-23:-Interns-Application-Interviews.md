@@ -9,8 +9,8 @@
 - Interview Type: Application interviews, which include interviews with interns from the 2022 cohort when they applied to HfLA TWE project.
 
 ## Research Roadmap (this research is a subset of this roadmap)
-- Wiki page: https://github.com/hackforla/internship/wiki/Intern-Research-Overview
-- Roadmap document: 
+- Wiki page: [Intern Research Overview](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
+- Roadmap document: [TWE: Research Roadmap: Interns](https://docs.google.com/document/d/1BKFiKRcqDovcaKsEqtWMPU8vUs_Mq3gjNYLU6A5E7dQ/edit?usp=sharing)
 
 ## Summary of Research 
 
