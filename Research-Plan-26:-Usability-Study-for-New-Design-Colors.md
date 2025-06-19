@@ -25,7 +25,9 @@ Mostly general HfLA members and contributors, but anyone is welcome to take the 
 Preference test via a survey
 
 ## Current Status
-The research plan has been created. The survey has been finalized, approved, and tested internally. Currently, we are ready to distribute the survey as of 06/10/2025.
+The research plan has been created. 
+The survey has been finalized, approved, and tested internally. 
+Survey was distributed on 6/11/25 to begin data collection. 
 
 ## All Issues
 - Label: [Feature: RP026](https://github.com/hackforla/internship/issues?q=state%3Aopen%20label%3A%22Research%3A%20RP026%22)
