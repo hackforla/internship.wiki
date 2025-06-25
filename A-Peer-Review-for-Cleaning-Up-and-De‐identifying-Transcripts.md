@@ -25,9 +25,9 @@ We need a round of review on [[Replace PARTICIPANT NUMBER] De-identified Transcr
      - [ ] Review the de-identified transcript against the interview recording file (linked in the Resources # 2.08)
      - [ ] Install [LanguageTool Chrome Extension](https://chrome.google.com/webstore/detail/grammar-checker-paraphras/oldceeleldhonbafppcapldpdifcinji) to clean up the punctuation and verbal ticks in the transcript.
      - [ ] A few guidelines on the transcript formatting:
-         1. Use the 'in-line' format as seen [here in Intern 001's transcript](https://docs.google.com/document/d/1C8-qEAot7Sw5rhpfuplP0D0SLxypdChUigC1u7LCWJA/edit)
+         1. Use the 'in-line' format as seen [here in RP012 Intern 008's transcript](https://docs.google.com/document/d/1yE3M29L0EvjsgawxA6QTijM3diLQpviT-RSk2WgGdM4/edit?usp=sharing)
          1. Use 6 digit format for all the timestamps, for example, 01:01:01 as hour one/minute one/second one
-         1. Use "Interviewer" (or "UXR ###" if available) and "Intern ###" throughout the transcript. See an example [here in Intern 001's transcript](https://docs.google.com/document/d/1C8-qEAot7Sw5rhpfuplP0D0SLxypdChUigC1u7LCWJA/edit).
+         1. Use "Interviewer" (or "UXR ###" if available) and "Intern ###" throughout the transcript. See an example [here in RP012 Intern 008's transcript](https://docs.google.com/document/d/1yE3M29L0EvjsgawxA6QTijM3diLQpviT-RSk2WgGdM4/edit?usp=sharing).
             - If there were more than two people recorded on the transcript, name the third person based on the interview set-up or context, such as Program Manager, Notetaker, etc. If you are not sure what to name them, ask leads on the project to clarify.
 - [ ] Provide feedback
      - [ ] Add feedback in the form of (1) questions and/or (2) explicit instructions for how the content should be improved. Feedback in a Google Doc should be given in the form of document comments. 
