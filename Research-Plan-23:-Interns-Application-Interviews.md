@@ -30,6 +30,14 @@
 - Label: [Feature: RP023](https://github.com/hackforla/internship/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Research%3A%20RP023%22)
 
 ## Outstanding task items
+**With interviews happened already, the rest of RP023 needs to happen retroactively.**
+- Create Research Roadmap
+- Create Research Plan
+- Interview Transcript and Issues Cleaning-up and De-identification
+  - [All Completed Interview Issues](https://github.com/hackforla/internship/issues?q=label%3A%22Research%3A+RP023%22+is%3Aclosed+label%3A%22feature%3A+interview%28s%29%22+) - might need to be de-identified
+- Data Analysis
+- Data Presentation
+- Updating this wiki page
 
 ## Assets
 ### Google Drive folders
