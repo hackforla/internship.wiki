@@ -9,6 +9,8 @@
 
 #### Individual research plans
 * [Research Plan 7: Onboarding TWE team volunteers](https://github.com/hackforla/internship/wiki/Research-Plan-7:-Onboarding-TWE-Team-volunteers)
+* [Research Plan 19: Technical Skills of Incoming Interns]
+(https://github.com/hackforla/internship/wiki/Research-Plan-19:-Technical-Skills-of-Incoming-Interns)
 
 ### Related but under a different overview
 - [Research Plan 2: Hack for LA volunteers transferrable skills](https://github.com/hackforla/internship/wiki/Research-Plan-2:-Hack-for-LA-volunteers-transferrable-skills)
