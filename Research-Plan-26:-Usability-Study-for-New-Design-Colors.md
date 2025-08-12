@@ -28,12 +28,12 @@ Preference test via a survey
 The research plan has been created. 
 The survey has been finalized, approved, and tested internally. 
 Survey was distributed on 6/11/25 to begin data collection. 
+Data Collection was completed. 
 
 ## All Issues
 - Label: [Feature: RP026](https://github.com/hackforla/internship/issues?q=state%3Aopen%20label%3A%22Research%3A%20RP026%22)
 
 ## Outstanding task items
-- Data Collection
 - Data Analysis
 - Reporting and Synthesis
 
