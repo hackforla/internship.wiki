@@ -16,7 +16,6 @@ Welcome to the internship team.  This guide will help get you up to speed on wha
    1. Adding you to 1Password if needed
 1. Review our [Standard Issue Format](https://github.com/hackforla/product-management/wiki/Issue-Formatting), so that you know how to read issues
 1. Learn how to write on GitHub if you haven't used Markdown language before 
-   1. [Quickstart for writing on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
    1. [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ### Meeting Times
