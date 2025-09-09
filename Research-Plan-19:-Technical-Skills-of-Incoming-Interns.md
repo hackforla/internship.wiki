@@ -40,7 +40,6 @@ This study will only focus on the intern’s technical skills, such as coding.
 - Research Plan (internal)
 - Timeline
 - Forms/Survey/Script
-- Emails text to parents if participants are minor (if required)
 - Emails text to parents if participants are minor (required)
 - Recruitment plan for extra UXRs (if required)
 - Selection criteria for UXRs (if required)
