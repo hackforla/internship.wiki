@@ -1,5 +1,5 @@
 
-### Research Roadmaps & Research Plans WIKI pages (start here to find details about specific research)
+### Research Roadmaps & Research Plans Wiki Pages (start here to find details about specific research)
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
   - Research Overviews by: [Participant type](https://github.com/hackforla/internship/wiki/Research-Output-Overview#research-documents-by-overview-type)
   - Research Plan by Process: [Current Research](https://github.com/hackforla/internship/wiki/Research:-Plan:-By-Process:-Current-Research)
