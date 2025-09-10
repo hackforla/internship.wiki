@@ -50,8 +50,6 @@ This study will only focus on the intern’s technical skills, such as coding.
 - Selection criteria participants (if required)
 - Identification of recruitment channels for participants (not required)
 - Participants recruitment message draft for each type of channel (i.e. Slack, social) (not required because the intern recruitment process happens before this research is delivered, or it's part of the application process)
-- Identification of recruitment channels for UXRs (required)
-- Interest forms for UXRs (required)
 - Consent Plan for participants
 - Research Plan (external) - this is a subset of the internal
 - Consent Form
