@@ -42,7 +42,7 @@ We received parental consent from the following underage interns:
 
 All other interns were 18 years of age or older and provided informed consent to being interviewed and recorded.
 
-Currently, the analysis is on hold until we reorganize the wiki pages and collect data on the HfLA team volunteers who interacted with the interns.
+Currently, the data has been collected via interviews. We will be working on the de-identification, data analysis, data synthesis, and reporting.
 
 ## All Issues
 - Label: [Research: RP006](https://github.com/hackforla/internship/labels/Research%3A%20RP006)
