@@ -41,18 +41,13 @@ This study will only focus on the intern’s technical skills, such as coding.
 - Timeline
 - Forms/Survey/Script
 - Emails text to parents if participants are minor (required)
-- Recruitment plan for extra UXRs (if required)
-- Selection criteria for UXRs (if required)
-- Identification of recruitment channels for UXRs (if required)
-- UXRs recruitment message draft for each type of channel (i.e. Slack, social) (if required)
-- Interest forms for UXRs (if required)
-- Recruitment plan for participants (if required)
-- Selection criteria participants (if required)
-- Identification of recruitment channels for participants (not required)
-- Participants recruitment message draft for each type of channel (i.e. Slack, social) (not required because the intern recruitment process happens before this research is delivered, or it's part of the application process)
 - Consent Plan for participants
 - Research Plan (external) - this is a subset of the internal
 - Consent Form
+- Data collection
+- Data cleaning
+- Data analysis
+- Data synthesis and reporting
 
 ## Assets
 ### Google Drive folders
