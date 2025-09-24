@@ -48,6 +48,7 @@ This study will only focus on the intern’s technical skills, such as coding.
 - Data cleaning
 - Data analysis
 - Data synthesis and reporting
+- Reviewing the Google Drive for PII removal
 
 ## Assets
 ### Google Drive folders
