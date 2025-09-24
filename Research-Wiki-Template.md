@@ -32,7 +32,6 @@
 
 ## Outstanding task items
 - Research structure set-up
-- Issues creation
 - Research roadmap
 - Research plan (internal)
 - Research plan ((external if needed) - this is a subset of the internal)
