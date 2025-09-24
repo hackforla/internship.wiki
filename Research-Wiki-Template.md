@@ -63,7 +63,7 @@
 
 ---
 ### Related Wiki Pages
-- [Research Home page](Research)
-- [Research Output Overview](Research-Output-Overview)
+- [Research Home page](research)
+- [Research Output Overview](research-output-overview)
 - [WIKI Template for Research](research-wiki-template)
 ```
