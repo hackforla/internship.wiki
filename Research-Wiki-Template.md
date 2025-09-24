@@ -32,10 +32,10 @@
 
 ## Outstanding task items
 - Research Structure Set-up
+- Issues Creation
 - Research Roadmap
 - Research Plan (internal)
 - Research Plan ((external if needed) - this is a subset of the internal)
-- Making Missing Issues
 - Reviewing the Google Drive for PII Removal
 - Timeline
 - Data Collection
@@ -65,4 +65,5 @@
 ### Related Wiki Pages
 - [Research Home page](Research)
 - [Research Output Overview](Research-Output-Overview)
+- [WIKI Template for Research](research-wiki-template)
 ```
