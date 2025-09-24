@@ -70,4 +70,4 @@ This study will only focus on the intern’s technical skills, such as coding.
 ### Related Wiki Pages
 - [Research Home page](https://github.com/hackforla/internship/wiki/Research-Plan-19%3A-Technical-Skills-of-Incoming-Interns/Research)
 - [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
-- [WIKI Template for Research](https://github.com/hackforla/internship/wiki/research-wiki-template)
+- [WIKI Template for Research](research-wiki-template)
