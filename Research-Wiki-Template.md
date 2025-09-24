@@ -31,18 +31,32 @@
 - Label: [Feature: RP###](URL)
 
 ## Outstanding task items
-- Research Structure Set-up
-- Issues Creation
-- Research Roadmap
-- Research Plan (internal)
-- Research Plan ((external if needed) - this is a subset of the internal)
-- Reviewing the Google Drive for PII Removal
+- Research structure set-up
+- Issues creation
+- Research roadmap
+- Research plan (internal)
+- Research plan ((external if needed) - this is a subset of the internal)
+- Reviewing the Google Drive for PII removal (a research audit for existing research plans)
 - Timeline
-- Data Collection
-- Data Cleaning
-- Data Analysis and Synthesis
+- Forms/Survey/Script
+- Recruitment plan for participants (if non captive user groups)
+- Selection criteria for participants (if non captive user groups)
+- Identification of recruitment channels for participants (if non captive user groups)
+- Participants recruitment message draft for each type of channel (i.e. Slack, social) (if non captive user groups)
+- Consent plan for participants
+- Consent form/documents
+- Email/Communication to parents if participants are minor (if required) 
+- Recruitment plan for extra UXRs (if required)
+- Selection criteria for UXRs (if required)
+- Identification of recruitment channels for UXRs (required)
+- UXRs recruitment message draft for each type of channel (i.e. Slack, social) (required)
+- Interest forms for UXRs (if required)
+- Data collection
+- Data cleaning
+- Data analysis 
+- Data synthesis
 - Reporting 
-- Reviewing the Google Drive for PII Removal
+- Reviewing the Google Drive for PII removal
 
 ## Assets
 ### Google Drive folders
