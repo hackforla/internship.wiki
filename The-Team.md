@@ -9,7 +9,6 @@
 |Karen Chung|Product Manager - UX Research|linkedin.com/in/skarencphd|
 |Yingjie Ou|UX Research Lead|linkedin.com/in/yingjieou|
 |Yrenia Yang|UI/UX Designer|linkedin.com/in/yrenia-yang/|
-|Jennifer Regis|UI/UX Designer|linkedin.com/in/jennifer-regis/|
 |Erin Ryan/Ryan|Research?|linkedin.com/in/erin-ryan-phd/|
 |Liisa Caimano-Blackwell|UX Research/Knowledge Base?|linkedin.com/in/liisa-caimano-blackwell-95891477|
 |Reema Gadiyar|UX Research|linkedin.com/in/reema-gadiyar-b28717267/|
@@ -110,3 +109,4 @@
 |Timothy Gitzen|UX Researcher|linkedin.com/in/timothygitzen|
 |Eric Vennemeyer|Full Stack Developer|linkedin.com/in/eric-vennemeyer-11453612|
 |Anthony Jung|Back-end Developer, Front End Developer, Full Stack Developer|https://www.linkedin.com/in/junganthonyy|
+|Jennifer Regis|UI/UX Designer|linkedin.com/in/jennifer-regis/|
