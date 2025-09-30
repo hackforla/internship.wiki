@@ -18,7 +18,7 @@ We need a round of peer review on [[Replace PARTICIPANT NUMBER] De-identified Tr
      - [ ] Read the issue overview to learn about why this document was created.
      - [ ] Locate draft of the document in the Resources.
 - [ ] Review resources in 1.04 (see Resources section in the top comment) for easy reference on how to clean up the interview transcripts (those resources are listed below for easier access)
-     - [ ] 1.04.01 [Guidelines to Interviews Page 8](https://drive.google.com/open?id=19580_-BXfHPC9gTcAj35O2nzAtdNwTxp&disco=AAAA_U2KB_A)
+     - [ ] 1.04.01 [Guidelines to Interviews Page 8-10](https://drive.google.com/open?id=19580_-BXfHPC9gTcAj35O2nzAtdNwTxp&disco=AAAA_U2KB_A)
      - [ ] 1.04.02 [Video folder](https://drive.google.com/drive/folders/1WPzYSrhWYluIqigjsHKpSYIhpQf7XcM5)
      - [ ] 1.04.03 [Cleaning Up Zoom Transcriptions for Qualitative Research](https://crdpala.org/2022/10/05/cleaning-up-zoom-transcriptions-for-qualitative-research/)
      - [ ] 1.04.04 [Determining Best Practice for Filler Words in Captions and Transcripts](https://blogs.vcu.edu/birdlab/2020/01/09/determining-best-practice-for-filler-words-in-captions-and-transcripts/)
