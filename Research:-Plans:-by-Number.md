@@ -25,6 +25,7 @@
 - [Research Plan 24: LinkedIn of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-24:-LinkedIn-of-Incoming-Interns)
 - [Research Plan 25: Negative Research Experiences Survey](https://github.com/hackforla/internship/wiki/Research-Plan-25:-Negative-Research-Experiences-Survey)
 - [Research Plan 26: Usability Study for New Design Colors](https://github.com/hackforla/internship/wiki/Research-Plan-26:-Usability-Study-for-New-Design-Colors)
+- [Research Plan 27 - Intern Technical Skill Post‐program Comparison](https://github.com/hackforla/internship/wiki/Research-Plan-27:-Intern-Technical-Skill-Post%E2%80%90program-Comparison)
 
 
 ---
