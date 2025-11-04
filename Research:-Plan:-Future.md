@@ -14,6 +14,7 @@
 ### WIKI
 - [Research Plan 22: Soft Skills of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-22:-Soft-Skills-of-Incoming-Interns)
 - [Research Plan 24: LinkedIn of Incoming Interns](https://github.com/hackforla/internship/wiki/Research-Plan-24:-LinkedIn-of-Incoming-Interns)
+- [Research Plan 27 - Intern Technical Skill Post‐program Comparison](https://github.com/hackforla/internship/wiki/Research-Plan-27:-Intern-Technical-Skill-Post%E2%80%90program-Comparison)
 
 ### Setup
 - [Research Plan 8: Mentor Intake Interviews](https://github.com/hackforla/internship/wiki/Research-Plan-8-:-Mentor-Intake-Interviews)
