@@ -25,7 +25,7 @@
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP###](URL)
+- Label: [Feature: RP027](https://github.com/hackforla/internship/issues?q=state%3Aopen%20label%3A%22Research%3A%20RP027%22)
 
 ## Outstanding task items
 - Research structure set-up
