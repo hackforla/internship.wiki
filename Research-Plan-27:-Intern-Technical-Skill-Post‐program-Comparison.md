@@ -56,7 +56,7 @@
 
 ## Assets
 ### Google Drive folders
-- Type folder: [TYPE]()
+- Type folder: [Intern](https://github.com/hackforla/internship/wiki/Intern-Research-Overview)
 - RP Folder: [RP###]()
 
 ### Research Plan (including Audience Identification documentation)
