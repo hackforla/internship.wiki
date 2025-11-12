@@ -139,10 +139,17 @@ Looking to build up your resume as a UI/UX researcher with hands-on experience c
 
 ### Easy Retro
 - From the training
-  - [TWE: UXR Intake Interview Instructions Q&A](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/3f10c27c-eb1f-4d6f-91ec-5ca0cc1b7c8e)
-  - [TWE: UXR Interview Practice Q&A](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/f0870d06-9ad8-4f19-88f8-fd7d34c61c9b)
-- Use on Monday, June 20th during interviews with Interns
-  - [TWE: UXR Interview Clarifications](https://easyretro.io/publicboard/Mnp86bSJqeYqvY8Gpu2QdfXYxfe2/b3edd739-b713-4513-8480-88c9c03067ae)
+  <details><summary>TWE: RP6: UXR Intern Intake Interview Instructions Q&A</summary>
+  <img width="1920" alt="image" src="https://github.com/user-attachments/assets/c3aa7008-ffe4-435a-9993-153ef1b5e748" />
+  </details>
+  <details><summary>TWE: RP6: UXR Intern Intake Interview Practice Q&A</summary>
+  <img width="1907" alt="image" src="https://github.com/user-attachments/assets/346e2ab4-ab65-4bf6-bb1e-79ca06766b9d" />
+  </details>
+- Used on Monday, June 20th during interviews with Interns
+  <details><summary>TWE: RP6: UXR Intern Intake Interview Clarifications</summary>
+  <img width="951" alt="image" src="https://github.com/user-attachments/assets/32c9fb48-9fad-4a0f-9f0f-941fb863de10" />
+  </details>
+
 
 ## Interviews
 ### Who interviewed Who
