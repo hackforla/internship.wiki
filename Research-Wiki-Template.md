@@ -66,7 +66,7 @@
 
 ### Scripts
 
-### Interview recordings & transcripts 
+### Interview Recordings & Transcripts 
 
 ### Synthesis (Miro or Figjam)
 
