@@ -40,9 +40,10 @@ We need to identify any content in the Research folder with personal identifiabl
 - [ ] Identify the participant type associated with this research plan.
 - [ ] Choose the gear to update the participant type in the Labels section of this issue.
   - For example, RP001 is associated with Interns, then choose `Participant Type: Intern`.
-<img width="200" height="118" alt="Screenshot 2025-11-18 at 6 54 30 PM" src="https://github.com/user-attachments/assets/cef52434-d27b-4167-9a57-cf0afefb81f9" />
+<img width="256" height="118" alt="Screenshot 2025-11-18 at 7 55 54 PM" src="https://github.com/user-attachments/assets/28a6317c-c1ff-4919-9a06-650cd4a8c969" />
 
-- [ ] After assigning the correct participant type, remove the `Participant Type: missing` label.
+- [ ] Choose the corresponding research plan label in the Labels section of this issue
+- [ ] After assigning the correct participant type and research plan labels, remove the `Participant Type: missing` label and `Research 000: missing` label.
 - [ ] Go to the research by plan number in Resources 1.02.
 - [ ] Locate the research plan folder indicated in the title of this issue. 
   - For example, if it says RP001, it refers to Research Plan 1, then locate the folder for RP001 in the Google Drive.
