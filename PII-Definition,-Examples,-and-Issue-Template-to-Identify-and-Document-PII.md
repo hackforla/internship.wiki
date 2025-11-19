@@ -7,7 +7,7 @@
   - [Department of Education](https://studentprivacy.ed.gov/content/personally-identifiable-information-pii)
   - [National Institute of Standards and Technology](https://csrc.nist.gov/glossary/term/PII)
 
-## Examples of PII: 
+## Examples of PII
 - School names, country names, company and organization names (other than Hack for LA because the research is about Hack for LA in this case), locations, zip codes, person's names, genders, racial identities, GPAs, photos, videos, voice recordings, or anything that can potentially identify anyone, including our own team members.  
   - Here is an example:  One survey response contained the name. <img width="500" alt="Screenshot 2024-05-28 at 8 04 28 PM" src="https://github.com/hackforla/internship/assets/57029070/f52a5b02-1ae4-4543-9264-a9f072385a29">
 
