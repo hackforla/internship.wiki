@@ -1,4 +1,5 @@
-# A template for identifying PII in a research plan folder
+# PII Definition, Examples, and Issue Template
+
 
 ## Definition of PII
 - Please refer to the following sources for the definition of PII
@@ -10,7 +11,7 @@
 - School names, locations, zip codes, person's names, genders, racial identities, GPAs, photos, videos, or voice recordings, etc. 
 
 
-## Issue template to identify and document PII in a research plan folder
+## Issue template to identify and document PII in a research plan folder 
 - Please copy and paste the following text box to create a new issue to identify and document PII content in a research plan folder when needed.
 - Customize the template when needed.
 - Apply the following labels to the new issue.
