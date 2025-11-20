@@ -1,7 +1,7 @@
 # Research Plan 27: Intern Technical Skill Post‐Program Comparison
 
 ## Proposed Research Agenda: 
-- Research Year/Date: 2026 (Placeholder year)  
+- Research Year/Date: 2027 (Placeholder year)  
 - Participant Type: Intern
   - Participant Type Abbreviation: I
   - Participant type and their abbreviation is listed under `Research Documents by User Type` on [Research Output Overview wiki page](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
