@@ -97,4 +97,3 @@ We need to identify any content in the Research folder with personal identifiabl
 ### Related Wiki Pages
 - [Research Home page](research)
 - [Research Output Overview](research-output-overview)
-- [WIKI Template for Research](research-wiki-template)
